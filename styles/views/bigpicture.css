@@ -1,0 +1,125 @@
+/* Big Picture. Only paint opaque routes, keeping overlay and movie layers clear. */
+.GamepadMode ._3LYP1SIxyoky-yW9Ug_1fq.b084mAvY8rgVMr3H04g9g,
+.GamepadMode .ZBBhezbBR4VJYysmVhF3_ {
+  background: radial-gradient(ellipse at top left, var(--sb-soft), var(--sb-background) 72%);
+}
+.GamepadMode ._1E_SL1bTibeQ3PQRBZoS_-,
+.GamepadMode ._3T1iFy2maYycwqgFuzERyf {
+  background: var(--sb-lift), var(--sb-chrome);
+  color: var(--sb-text);
+  box-shadow: var(--sb-shadow);
+  font-family: var(--sb-font);
+}
+.GamepadMode ._1E_SL1bTibeQ3PQRBZoS_- :is(._1HhLUvHH6BZLIOyOE80TVh, ._3R23Zh_IoYHoxE3y8T4O0X, ._2HnVd7wV6yVaTiXfrBe3gq),
+.GamepadMode ._3T1iFy2maYycwqgFuzERyf :is(.MbyhbxIetM7FOAmCQSW83, ._31JnnWnVv7U4VrSuta5yWO) {
+  color: var(--sb-text);
+  text-shadow: none;
+}
+.GamepadMode ._1KKWf5v5FhqL_NrtrGZPzG,
+.GamepadMode ._3CKjiR7-fuBPyKZKpPI6UZ,
+.GamepadMode ._1CmuxC6KBmGPJ77aSRQfEq {
+  color: var(--sb-text);
+  background: var(--sb-lift), var(--sb-panel);
+  border-radius: var(--sb-pill);
+  font-family: var(--sb-font);
+  font-weight: var(--sb-weight);
+  padding: 3px 12px;
+  text-shadow: none;
+}
+.GamepadMode ._30D-80Lg-Luy-KxOumBlaY { opacity: .58; }
+.GamepadMode :is(.WYgDg9NyCcMIVuMyZ_NBC, .WYgDg9NyCcMIVuMyZ_NBC ._13w3SEbKLJRUhSyoGQZze8, .WYgDg9NyCcMIVuMyZ_NBC ._2IYf7aM4eYQ2Oh-ntmzHbm, ._1HIFNGSxh4-jOhPiDynR4C) {
+  border-radius: var(--sb-card);
+}
+.GamepadMode .WYgDg9NyCcMIVuMyZ_NBC {
+  box-shadow: var(--sb-shadow);
+}
+.GamepadMode :is(.WYgDg9NyCcMIVuMyZ_NBC.gpfocus, ._3YYQ98HSj-wh5uljwl12bW.gpfocus .WYgDg9NyCcMIVuMyZ_NBC) {
+  outline: 3px solid var(--sb-accent);
+  outline-offset: 3px;
+}
+.GamepadMode ._19z_50-qWZWxcgXfWNtSWb ._3eEbSktrstBdLk0dVpnKVI {
+  border-radius: var(--sb-pill);
+  color: var(--sb-text);
+  background: var(--sb-panel);
+  font-family: var(--sb-font);
+}
+.GamepadMode ._19z_50-qWZWxcgXfWNtSWb ._3eEbSktrstBdLk0dVpnKVI :is(._1nq0ibcuVEbRv0z_wk9pIQ, ._1ui4IlLDo2hf32UFCezr1t) { color: inherit; }
+.GamepadMode ._19z_50-qWZWxcgXfWNtSWb ._3eEbSktrstBdLk0dVpnKVI:is(._3Gp1bACHx__POxmy6Gd3kG, .gpfocus, :hover) {
+  color: var(--sb-on-selection);
+  background: var(--sb-action-shade), var(--sb-selection);
+  box-shadow: var(--sb-shadow);
+}
+.GamepadMode .s1FCUcjnu-HHPONgHERgk,
+.GamepadMode .V0cr-SAnDhzAWmPZdrJQJ {
+  background: var(--sb-lift), var(--sb-panel);
+  border-radius: var(--sb-card);
+  color: var(--sb-text);
+  box-shadow: var(--sb-shadow);
+}
+.GamepadMode .s1FCUcjnu-HHPONgHERgk .o4dc4YuFACmgE_eLORMo1 {
+  border-radius: var(--sb-pill);
+  color: var(--sb-text);
+}
+.GamepadMode .s1FCUcjnu-HHPONgHERgk .o4dc4YuFACmgE_eLORMo1 :is(.j1fPwA0STDiBrqrWB1APC, ._2V7aUmIJkMuVFY_gKYFuJf) {
+  color: inherit;
+  font-family: var(--sb-font);
+}
+.GamepadMode .s1FCUcjnu-HHPONgHERgk .o4dc4YuFACmgE_eLORMo1:is(.gpfocus, :hover, ._1U3OjZG3cOt5OhO_lKAXI0),
+.GamepadMode ._3rjuhFM0LL6GjUamku12u6 ._1S76C3gQf4oOTbLdTMVH0m:is(._2QHMua1-KysYKpszTPAW_O, .gpfocus) {
+  background: var(--sb-action-shade), var(--sb-selection);
+  color: var(--sb-on-selection);
+  border-radius: var(--sb-pill);
+}
+.GamepadMode ._3fp5y6tdU77MdrCQZt_aS9 ._2Gj21aHb49txPLFed_iV9M {
+  background: var(--sb-lift), var(--sb-panel);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-shadow);
+}
+/* Native title and playtime set their own white foreground over artwork. */
+.GamepadMode .ZkD6We6MqGbOsa9K3yiY3 ._3CKjiR7-fuBPyKZKpPI6UZ {
+  flex-grow: 0;
+  max-width: 92%;
+  border-radius: var(--sb-card);
+}
+.GamepadMode .ZkD6We6MqGbOsa9K3yiY3 ._3CKjiR7-fuBPyKZKpPI6UZ :is(div, span),
+.GamepadMode ._1E_SL1bTibeQ3PQRBZoS_- ._2HnVd7wV6yVaTiXfrBe3gq svg {
+  color: var(--sb-text);
+  text-shadow: none;
+}
+.GamepadMode ._3YYQ98HSj-wh5uljwl12bW ._1HIFNGSxh4-jOhPiDynR4C img,
+.GamepadMode .WYgDg9NyCcMIVuMyZ_NBC img {
+  border-radius: var(--sb-card);
+}
+/* The gamepad feed has its own capsules in sp.css. Keep white summaries over dimmed art. */
+.GamepadMode .B1DxY2t9t_oR_fXgqs7Dj ._3FDPeEvssr8wktS3dWB-RO,
+.GamepadMode ._3OC7iN2ubQiHWLB7r6Bugz {
+  background: var(--sb-panel);
+  border-radius: 0 0 var(--sb-card) var(--sb-card);
+  color: var(--sb-text);
+}
+.GamepadMode ._2DwCtjG1aNwF90x5KQcPtO:hover ._3FDPeEvssr8wktS3dWB-RO,
+.GamepadMode .gpfocus ._3FDPeEvssr8wktS3dWB-RO {
+  background: var(--sb-hover);
+  box-shadow: inset 0 -3px var(--sb-text);
+}
+.GamepadMode .B1DxY2t9t_oR_fXgqs7Dj ._1OhUuSP_fufxyh1k3PnYpA,
+.GamepadMode ._3fDIRGKWUAQUCORORZWL_f .NhBU2IYSxZT2-iO1G3ntz,
+.GamepadMode ._2RTo4iH5C026PtVTtWrBK3 ._1EIQLhLAPTMft0B_erQdI-,
+.GamepadMode .rvYRfhjWoi57GShuRcAwP :is(.xpRXvu3-lbtUHYWgwJCiJ, ._1NGCb5dnOeNqGTXnXXpqul, ._1QCdVPE6SnEroj8IEUN0zX, ._3_vx-2pckAt12-i-bUFMDj),
+.GamepadMode ._1UEO4DxAwxOkoh8USUci9W ._1EjjeGgUBbobayGTmtKTUv,
+.GamepadMode ._2--N_0Jb34zE-aHkedJVON ._2r7cQk8w-M3B3FgxFKmCHu {
+  color: var(--sb-text);
+  text-shadow: none;
+}
+.GamepadMode ._1xu4iu0Qa3cGcIr-rZAsVb,
+.GamepadMode ._2hemZcvJgBSV9YvlToW1Zv ._11NNMU7s1rEnvE2bfegIiX,
+.GamepadMode ._3OC7iN2ubQiHWLB7r6Bugz ._1wLpmwH1g8b3Xra-xAL-iK,
+.GamepadMode ._1wLpmwH1g8b3Xra-xAL-iK .TH3M8HDaCIzFH0ZswR_Lh {
+  color: var(--sb-muted);
+}
+.GamepadMode ._1E_SL1bTibeQ3PQRBZoS_- ._17M8gvakqjyaw_cLo6ntdl :is(._1Ka4TMacsEnWHBXCx3gp52, ._2Ya83QVfgqLema1GlOi9_C, svg, svg path) {
+  color: var(--sb-text);
+  fill: currentColor;
+}
+
+

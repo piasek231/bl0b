@@ -1,0 +1,31 @@
+@keyframes sb-typing {
+  0%,100% { box-shadow: -6px -3px currentColor, 6px 0 currentColor; }
+  33% { translate: 0 -3px; box-shadow: -6px 3px currentColor, 6px 3px currentColor; }
+  66% { translate: 0 0; box-shadow: -6px 0 currentColor, 6px -3px currentColor; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @container style(--motion-enabled: yes) and style(--motion-reduce: no) {
+    .friendsListContainer .friend, .friend .avatar, .friend .labelHolder, .friend .avatarHolder {
+      transition: background-color 150ms, translate 180ms, scale 260ms var(--motion-ease), box-shadow 180ms;
+    }
+    .friendsListContainer .friend:hover .labelHolder { translate: 3px 0; }
+    .friendsListContainer .friend:hover .avatar { scale: 1.065; }
+    @container style(--motion-glow: yes) {
+      .friend:is(.online,.in-game,.ingame):hover .avatarHolder { box-shadow: 0 0 10px var(--sb-selection); }
+      .friend:is(.in-game,.ingame):hover .avatarHolder { box-shadow: 0 0 9px rgb(70 195 113 / 45%); }
+    }
+    @container style(--motion-pages: yes) {
+      .chatWindow .ChatMessageBlock:last-child .msg:last-child .msgText,
+      .chatWindow .ChatMessageBlock:last-child .msg:last-child .msgText > .emoticon { animation: sb-enter 200ms ease-out; }
+      .chatWindow .FriendChatTypingNotification { animation: sb-fade 160ms ease-out; }
+    }
+    @container style(--motion-icons: yes) {
+      .FriendChatHeaderUnreadCount, .chatTabUnreadBadge, .chatUnreadCircle { animation: sb-pulse 300ms var(--motion-ease); }
+      .FriendChatTypingNotification.FriendIsTyping::after {
+        display: inline-block; vertical-align: middle;
+        content: ""; width: 3px; height: 3px; background: currentColor; border-radius: 50%; margin-left: 12px;
+        animation: sb-typing 1s ease-in-out infinite;
+      }
+    }
+  }
+}

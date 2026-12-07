@@ -1,0 +1,33 @@
+/* Steam CLSTAMP 11229305: SuperNavBar, BottomBar and library containers. */
+body ._3Z3ohQ8-1NKnCZkbS6fvy,
+body ._3vCzSrrXZzZjVJFZNg9SGu {
+  background: var(--sb-chrome);
+}
+/* BottomBar: Add Game, Friends and the download queue. */
+body ._3vCzSrrXZzZjVJFZNg9SGu :is(._2foCkpRXhqq0UGVE50BWqj, ._1TdaAqMFadi0UTqilrkelR):not(._2Sdix9OOEHP6z_b4W2oaU9) ._3OhUxFVlQYr9W5ThxstR8k,
+body ._3vCzSrrXZzZjVJFZNg9SGu .ip-YZhijAMZcuRoXBGiye :is(._1sCy-pm412Smb0wJx0W-4, ._3wJnTtcTLEp0R7eQj_mK8Y) {
+  color: var(--sb-text);
+}
+body ._3xRRJfD2xy95i9NhJxLTp0 {
+  background: var(--sb-background);
+}
+._2D64jIEK7wpUR_NlObDW76 ._7AlhCx3XGzBeIrQaCneUD:not(._2cO0HdvLEGAdhosLekWsmo) ._19axKcqYRuaJ8vdYKYmtTQ {
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+  font-weight: var(--sb-weight);
+  border-radius: var(--sb-pill);
+  padding-inline: var(--sb-gap);
+  text-shadow: none;
+}
+._2D64jIEK7wpUR_NlObDW76 ._7AlhCx3XGzBeIrQaCneUD:not(._2cO0HdvLEGAdhosLekWsmo):hover ._19axKcqYRuaJ8vdYKYmtTQ {
+  background: var(--sb-hover);
+}
+._2D64jIEK7wpUR_NlObDW76 ._7AlhCx3XGzBeIrQaCneUD._1gqEjB5QsKT_NftD1dEsdZ:not(._2cO0HdvLEGAdhosLekWsmo) ._19axKcqYRuaJ8vdYKYmtTQ {
+  background: var(--sb-action-shade), var(--sb-selection);
+  color: var(--sb-on-selection);
+  box-shadow: var(--sb-shadow);
+  font-weight: var(--sb-weight);
+}
+._2D64jIEK7wpUR_NlObDW76 ._7AlhCx3XGzBeIrQaCneUD._1gqEjB5QsKT_NftD1dEsdZ:not(._2cO0HdvLEGAdhosLekWsmo) ._19axKcqYRuaJ8vdYKYmtTQ::after {
+  display: none;
+}

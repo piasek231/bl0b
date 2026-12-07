@@ -1,0 +1,17 @@
+@import "../colors/presets.css";
+@import "../styles/tokens.css";
+
+:root {
+  --sb-background: var(--sb-active-dark-background, var(--sb-preset-dark-background));
+  --sb-chrome: var(--sb-active-dark-chrome, var(--sb-preset-dark-chrome));
+  --sb-panel: var(--sb-active-dark-panel, var(--sb-preset-dark-panel));
+  --sb-surface: var(--sb-active-dark-surface, var(--sb-preset-dark-surface));
+  --sb-text: var(--sb-active-dark-text, var(--sb-preset-dark-text));
+  --sb-muted: var(--sb-active-dark-muted, var(--sb-preset-dark-muted));
+  --sb-border: var(--sb-active-dark-border, var(--sb-preset-dark-border));
+  --sb-accent: var(--sb-active-dark-accent, var(--sb-preset-dark-accent));
+  --sb-on-accent: var(--sb-active-dark-on-accent, var(--sb-preset-dark-on-accent));
+  --sb-selection: var(--sb-accent);
+  --sb-on-selection: var(--sb-on-accent);
+  color-scheme: dark;
+}

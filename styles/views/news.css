@@ -1,0 +1,15 @@
+/* News capsules shared with Big Picture. */
+:is(._2gSXCB6PbOlMxslr8hm6dm, .GamepadMode) ._1Gu1U2_kcg3AWLrXQgX5S6 div.DVBcpUzJ0x6kaRMfug0OJ,
+:is(._2gSXCB6PbOlMxslr8hm6dm, .GamepadMode) ._3_xMyCJAh_Dv99KgZ54P3j ._28IqrZIgxpqkUQyhdaLDUN {
+  color: var(--sb-text);
+  font-weight: 500;
+  text-shadow: none;
+}
+:is(._2gSXCB6PbOlMxslr8hm6dm, .GamepadMode) ._3_xMyCJAh_Dv99KgZ54P3j {
+  background: var(--sb-soft);
+  border-radius: var(--sb-pill);
+}
+:is(._2gSXCB6PbOlMxslr8hm6dm, .GamepadMode) :is(._2rlKqvybYupc-uk64cdQ8D, ._3OSZu24hLN7YKjqGi7I2Xp) {
+  color: var(--sb-muted);
+  font-weight: 500;
+}

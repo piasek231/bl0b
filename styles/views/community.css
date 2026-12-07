@@ -1,0 +1,139 @@
+/* Community activity and game hubs. Steam positions the cards, including lazy loads. */
+body.responsive_page:not(.v6):has(.apphub_background),
+body.responsive_page:not(.v6) .apphub_background,
+body.responsive_page .apphub_background .community_home_header_bg {
+  color: var(--sb-text);
+  background: var(--sb-background);
+}
+body.responsive_page .apphub_background :is(.community_home_title, .apphub_AppName, .community_home_header .appHubShortcut_Title) {
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+  font-weight: var(--sb-weight);
+  text-shadow: none;
+}
+body.responsive_page .apphub_background :is(.community_home_subtitle, .community_home_search_title, .community_home_app_shortcuts_list_header, .new_items_text, .new_items_num, .community_home_sort_options) {
+  color: var(--sb-muted);
+  text-shadow: none;
+}
+body.responsive_page .community_home_header :is(.community_home_app_shortcuts, .community_home_search_box, .community_home_login) {
+  background: var(--sb-lift), var(--sb-panel);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-shadow);
+  color: var(--sb-text);
+}
+body.responsive_page .community_home_header :is(.community_home_shortcut_content, .community_home_search_content, .community_home_login_content) { background: transparent; }
+body.responsive_page .community_home_header .appHubShortcut :is(a, a:visited) { color: var(--sb-text); }
+body.responsive_page .community_home_header .appHubShortcut:hover {
+  background: var(--sb-hover);
+  border-radius: 9px;
+}
+body.responsive_page .community_home_header :is(.community_home_search_apps, .community_home_search_players) {
+  background: var(--sb-raised);
+  border: 1px solid var(--sb-border);
+  border-radius: var(--sb-pill);
+  box-shadow: var(--sb-edge);
+}
+body.responsive_page .community_home_header input:is(.community_home_search_app_input, .community_home_search_players_input) {
+  background: transparent;
+  color: var(--sb-text);
+  border-radius: var(--sb-pill);
+  padding-inline-start: 9px;
+  box-sizing: border-box;
+}
+body.responsive_page .community_home_header .community_home_search_divider { background: var(--sb-border); box-shadow: none; }
+body.responsive_page:has(#AppHubCards) .apphub_sectionTabs .apphub_sectionTab {
+  background: var(--sb-surface);
+  color: var(--sb-text);
+  border-radius: var(--sb-pill);
+  border-color: transparent;
+  padding-inline: 9px;
+  font-weight: var(--sb-weight);
+  text-shadow: none;
+  box-shadow: var(--sb-edge);
+}
+body.responsive_page:has(#AppHubCards) .apphub_sectionTabs .apphub_sectionTab:is(.active, :hover) {
+  background: var(--sb-action-shade), var(--sb-selection);
+  color: var(--sb-on-selection);
+  box-shadow: var(--sb-shadow);
+}
+body.responsive_page #AppHubCards .apphub_Card,
+body.responsive_page #AppHubCards .apphub_Card .apphub_CardBG {
+  background: var(--sb-raised);
+  color: var(--sb-text);
+  border-radius: var(--sb-card);
+  border-color: var(--sb-border);
+}
+body.responsive_page #AppHubCards .apphub_Card {
+  box-shadow: var(--sb-shadow);
+  overflow: hidden;
+}
+body.responsive_page #AppHubCards .apphub_Card:hover { border-color: var(--sb-selection); }
+body.responsive_page .apphub_Cards .apphub_Card :is(.apphub_CardContentTitle, .apphub_CardContentDiscussionTitle, .apphub_CardContentGuideTitle, .apphub_CardContentAuthorName, .apphub_CardContentAuthorName a, .apphub_CardTextContent, .apphub_CardMetaData, .apphub_CardContentNewsDesc, .apphub_CardContentDiscussionText, .apphub_CardContentGuideDesc) {
+  color: var(--sb-text);
+  text-shadow: none;
+  background-color: transparent;
+}
+body.responsive_page .apphub_Cards .apphub_Card :is(.apphub_CardContentAuthorBlock, .apphub_CardContentDiscussionAuthorBlock, .apphub_CardControls) {
+  background: var(--sb-panel);
+  color: var(--sb-muted);
+}
+body.responsive_page .apphub_Cards .apphub_Card .apphub_CardContentPreviewImageBorder { border-radius: 13px; overflow: hidden; }
+/* Steam assigns the page art inline after load. Tint it below the text. */
+body.responsive_page #ModalContentContainer .apphub_background:has(.community_home_header) {
+  box-shadow: inset 0 0 0 100vmax color-mix(in srgb, var(--sb-background) 96%, transparent);
+}
+body.responsive_page .community_home_sort_options .community_home_sort_buttons a {
+  background: var(--sb-raised);
+  color: var(--sb-text);
+  border-radius: var(--sb-pill);
+  box-shadow: var(--sb-shadow);
+}
+body.responsive_page .community_home_sort_options .community_home_sort_buttons a:is(.btn_darkblue_white_innerfade, :hover) {
+  background: var(--sb-selection);
+  color: var(--sb-on-selection);
+}
+body.responsive_page .community_home_sort_options .community_home_sort_buttons a > span {
+  color: var(--sb-text);
+  -webkit-text-fill-color: var(--sb-text);
+  background: transparent;
+  text-shadow: none;
+}
+body.responsive_page .community_home_sort_buttons a:is(.btn_darkblue_white_innerfade, :hover) > span {
+  -webkit-text-fill-color: var(--sb-on-selection);
+}
+body.responsive_page #AppHubCards .apphub_Card .apphub_CardContentMain :is(.apphub_CardContentGuideTitle, .apphub_CardContentGuideDesc, .apphub_CardContentGuideForApp, .apphub_CardContentType.guide, .apphub_CardContentDiscussionText, .apphub_CardContentNewsDesc, .apphub_CardTextContent, .apphub_CardContentTitle, .apphub_CardTextContent a, .apphub_CardContentGuideTitle a, .whiteLink) {
+  color: var(--sb-text);
+  text-shadow: none;
+}
+body.responsive_page .apphub_Card .apphub_CardContentType.guide {
+  background: var(--sb-panel);
+  color: var(--sb-text);
+  text-shadow: none;
+}
+body.responsive_page .apphub_Card :is(.apphub_CardContentAuthorBlock, .apphub_CardContentDiscussionAuthorBlock, .apphub_CardControls) a {
+  color: var(--sb-text);
+}
+body.apphub_blue.responsive_page:has(#AppHubCards) .apphub_HomeHeader {
+  background: var(--sb-lift), var(--sb-panel);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-shadow);
+}
+body.apphub_blue.responsive_page:has(#AppHubCards) :is(.apphub_AppName, .apphub_AllContentText) {
+  color: var(--sb-text);
+  text-shadow: none;
+}
+body.responsive_page #AppHubCards .apphub_Card .apphub_CardRating,
+body.responsive_page #AppHubCards .apphub_Card .apphub_CardContentDiscussionText {
+  color: var(--sb-text);
+  background: var(--sb-panel);
+  border-color: var(--sb-border);
+}
+body.responsive_page #AppHubCards .apphub_Card :is(.apphub_CardContentDiscussionDate, .apphub_CardContentDiscussionType) {
+  color: var(--sb-muted);
+  text-shadow: none;
+}
+body.apphub_blue.responsive_page:has(#AppHubCards) .apphub_HeaderTop {
+  padding-inline: 10px;
+}
+
+

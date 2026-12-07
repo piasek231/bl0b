@@ -1,0 +1,13 @@
+:root {
+  --sb-active-dark-background: var(--sb-clouds-background);
+  --sb-active-dark-chrome: var(--sb-clouds-chrome);
+  --sb-active-dark-panel: var(--sb-clouds-panel);
+  --sb-active-dark-surface: var(--sb-clouds-surface);
+  --sb-active-dark-text: var(--sb-clouds-text);
+  --sb-active-dark-muted: var(--sb-clouds-muted);
+  --sb-active-dark-border: var(--sb-clouds-border);
+  --sb-active-dark-accent: var(--sb-clouds-accent);
+  --sb-active-dark-on-accent: var(--sb-clouds-on-accent);
+  --sb-active-dark-selection: var(--sb-clouds-selection);
+  --sb-active-dark-on-selection: var(--sb-clouds-on-selection);
+}

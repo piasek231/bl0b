@@ -1,0 +1,63 @@
+/* Only the overlay is masked. Steam stays visible and interactive underneath. */
+.sb-startup { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  @container style(--motion-enabled: yes) and style(--motion-reduce: no) and style(--motion-startup: yes) {
+    .sb-startup {
+      display: grid;
+      place-items: center;
+      position: fixed;
+      inset: 0;
+      z-index: 2147483646;
+      overflow: hidden;
+      pointer-events: none;
+      user-select: none;
+      contain: strict;
+    }
+    .sb-startup::before {
+      content: "";
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      border-radius: 50%;
+      box-shadow: 0 0 0 160vmax var(--sb-background);
+      animation: sb-reveal 1350ms cubic-bezier(.16,.74,.21,1) both;
+    }
+    .sb-startup .sb-bubble {
+      position: absolute;
+      width: clamp(104px, 22vmin, 240px);
+      aspect-ratio: 1;
+      border-radius: 54% 46% 42% 58% / 60% 41% 59% 40%;
+      background: radial-gradient(ellipse at 68% 16%, var(--sb-accent), transparent 28%),
+        radial-gradient(at 32% 24%, var(--sb-surface), var(--sb-panel) 48%, var(--sb-background) 82%);
+      box-shadow: inset -5px 9px 15px var(--sb-accent), inset 8px -12px 24px rgb(0 0 0 / 65%),
+        0 12px 50px color-mix(in srgb, var(--sb-accent) 15%, transparent);
+      animation: sb-inflate 910ms ease-in-out both;
+    }
+    .sb-startup i {
+      position: absolute;
+      width: clamp(8px, 2vmin, 24px);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: radial-gradient(at 34% 18%, var(--sb-accent) 12%, var(--sb-background) 100%);
+      animation: sb-burst 530ms 795ms cubic-bezier(.15,.65,.25,1) both;
+    }
+  }
+}
+@keyframes sb-inflate {
+  0% { transform: translateY(9vmin) scale(.15); opacity: 0; }
+  28% { transform: translateY(-2vmin) rotate(-20deg) scale(1.06,.93); opacity: 1; }
+  52% { transform: translateY(1vmin) rotate(18deg) scale(.91,1.07); border-radius: 38% 62% 65% 35% / 42% 52% 48% 58%; }
+  73% { transform: rotate(-7deg) scale(1.14,.91); }
+  87% { transform: scale(1.35); border-radius: 50%; opacity: 1; }
+  100% { transform: scale(1.68); opacity: 0; }
+}
+@keyframes sb-reveal {
+  0%, 59% { width: 1px; height: 1px; }
+  60% { width: 18vmin; height: 18vmin; }
+  100% { width: 150vmax; height: 150vmax; }
+}
+@keyframes sb-burst {
+  0% { opacity: 0; transform: rotate(var(--angle)) translateY(-10vmin) scale(.1); }
+  15% { opacity: 1; transform: rotate(var(--angle)) translateY(-16vmin) scale(.75,1.35); }
+  100% { opacity: 0; transform: rotate(var(--angle)) translateY(calc(-1 * var(--flight))) scale(.1); }
+}

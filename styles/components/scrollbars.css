@@ -1,0 +1,29 @@
+/* Chromium ignores thumb radii when the standard scrollbar-color is non-auto. */
+@supports selector(::-webkit-scrollbar-thumb) {
+  html:root, html:root body, html:root body * { scrollbar-color: auto; }
+  html:root::-webkit-scrollbar, html:root body ::-webkit-scrollbar, html:root body::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+    background: transparent;
+  }
+  html:root ::-webkit-scrollbar-track, html:root::-webkit-scrollbar-track,
+  html:root ::-webkit-scrollbar-corner, html:root::-webkit-scrollbar-corner {
+    background: transparent;
+    box-shadow: none;
+  }
+  html:root::-webkit-scrollbar-thumb, html:root body::-webkit-scrollbar-thumb,
+  html:root body :is(*, .friendlistListContainer, .ChatRoomList)::-webkit-scrollbar-thumb {
+    background: var(--sb-accent) padding-box;
+    border: 3px solid transparent;
+    border-radius: var(--sb-pill);
+    box-shadow: none;
+  }
+  html:root::-webkit-scrollbar-thumb:hover, html:root body::-webkit-scrollbar-thumb:hover,
+  html:root body :is(*, .friendlistListContainer, .ChatRoomList)::-webkit-scrollbar-thumb:hover {
+    background-color: color-mix(in srgb, var(--sb-accent) 86%, white);
+    border-width: 2px;
+  }
+}
+@supports not selector(::-webkit-scrollbar-thumb) {
+  html:root { scrollbar-color: var(--sb-accent) transparent; }
+}

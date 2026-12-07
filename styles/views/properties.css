@@ -1,0 +1,26 @@
+/* AppProperties. Preserve Steam's validation, warnings and disabled states. */
+body ._1FyBL6obxHQ2Z2CsaV2Gbz :is(._3zuICQ63IRympzZ6qgs-5O, .b5YdRXAobg5HWhcfAlIeZ, ._1ZX8p4hKneOBDiOe7DXSDY, ._117yWVAiYag3hN6KkovMci, .a19KifKnB2YZP_hYoFsar, .WEjcU-Zvpzye9I-5xpf0L) {
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+}
+body ._1FyBL6obxHQ2Z2CsaV2Gbz :is(.xaKMOMnrD4cxBofrqNxTd, .HxqeaLbjhdRiSTK8ZFwxJ, .t4XYbyKAM5Yz-nmWNHSLB, ._2Dfy8vuNMdABIKGO2KHbVF, ._3sCkhDJ57IT9iI8VuF4bSe, ._3OwCSCZC5BPFq4X7PLVzKp) {
+  color: var(--sb-muted);
+}
+body ._1FyBL6obxHQ2Z2CsaV2Gbz :is(.vgVsCDEci0IK6JY9IrT9w, ._3lj3-GDYOlcoIFB3fFo1ko, ._1SKB0Xc7OpWlOlr-wSi8ho, .X3pN_ESh0aoxmm2nK65Hu) {
+  background: var(--sb-lift), var(--sb-panel);
+  border-radius: 12px;
+  box-shadow: var(--sb-edge);
+}
+body ._1FyBL6obxHQ2Z2CsaV2Gbz :is(._1KAp5PPYG7si-T_66zNEcU, input.DialogTextInputBase, textarea.DialogTextInputBase) {
+  background: var(--sb-raised);
+  color: var(--sb-text);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-shadow);
+}
+body ._1FyBL6obxHQ2Z2CsaV2Gbz ._1KAp5PPYG7si-T_66zNEcU:hover { background: var(--sb-hover); }
+body ._1FyBL6obxHQ2Z2CsaV2Gbz .r3hOLjghfVd2FkvKjlsrO { border-color: var(--sb-border); }
+body ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody .F0RwwSil7eAxsLls7SH-E ._2Dfy8vuNMdABIKGO2KHbVF ._1KmR8MOpvgQ9OO2AmwOCca {
+  color: var(--sb-text);
+  font-weight: 600;
+}
+

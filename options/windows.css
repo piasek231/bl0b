@@ -1,0 +1,16 @@
+/* Millennium injects the Windows accent unless a global override is configured.
+   Specificity keeps the source deterministic even as links are reloaded. */
+html:root:root {
+  --sb-accent: var(--SystemAccentColor, var(--sb-active-dark-accent, var(--sb-preset-dark-accent)));
+  --sb-selection: var(--sb-accent);
+  --sb-on-selection: var(--sb-on-accent);
+  --sb-on-accent: var(--sb-active-dark-on-accent, var(--sb-preset-dark-on-accent));
+  --sb-action-shade: linear-gradient(transparent, transparent);
+}
+@supports (color: color(from red srgb-linear r g b)) {
+  html:root:root {
+    /* Choose white below the WCAG black/white crossover, black above. */
+    --cloud-ink: clamp(0, (0.17913 - r * .2126 - g * .7152 - b * .0722) * 100000, 1);
+    --sb-on-accent: color(from var(--sb-accent) srgb-linear var(--cloud-ink) var(--cloud-ink) var(--cloud-ink));
+  }
+}

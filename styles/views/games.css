@@ -1,0 +1,140 @@
+/* Preserve the virtual list's measured item heights and the resize handle. */
+body ._3xRRJfD2xy95i9NhJxLTp0 {
+  background: var(--sb-background);
+  color: var(--sb-text);
+}
+._3xRRJfD2xy95i9NhJxLTp0 ._34CqrAnD-hs0Fl08rfvoF5 { background: transparent; }
+._3xRRJfD2xy95i9NhJxLTp0 ._276E6ijBpjMA2_iTxNhhjc { background: transparent; }
+._3xRRJfD2xy95i9NhJxLTp0 ._3x1HklzyDs4TEjACrRO2tB {
+  background: var(--sb-lift), var(--sb-panel);
+  border-radius: var(--sb-panel-radius);
+  box-shadow: var(--sb-shadow);
+  font-family: var(--sb-font);
+  margin: 2px 4px 5px;
+  height: calc(100% - 7px);
+  overflow: hidden;
+}
+._3x1HklzyDs4TEjACrRO2tB ._2TKEazUUS3TlniZfpc8OOe,
+._3x1HklzyDs4TEjACrRO2tB ._3pSPluBgf0NeR1kkCLWMhR,
+._3x1HklzyDs4TEjACrRO2tB ._2sYIghGVXJr6tsQVvcryy8 {
+  background: transparent;
+  box-shadow: none;
+}
+._3x1HklzyDs4TEjACrRO2tB ._3pSPluBgf0NeR1kkCLWMhR ._1ooROmAgkhoBH_o65yl9dJ { opacity: .18; }
+._3x1HklzyDs4TEjACrRO2tB ._3pSPluBgf0NeR1kkCLWMhR ._3O48LaKWcabKx07xdrt1TH,
+._3x1HklzyDs4TEjACrRO2tB ._1ZS_xta5HMXzR8JgxDH6n7 ._2PF_m-I5yte3WnQhpcz8RC {
+  color: var(--sb-text);
+  font: 650 14px var(--sb-font);
+}
+._3x1HklzyDs4TEjACrRO2tB ._1ZS_xta5HMXzR8JgxDH6n7 { padding: 2px 10px; }
+._3x1HklzyDs4TEjACrRO2tB ._1ZS_xta5HMXzR8JgxDH6n7 ._2PF_m-I5yte3WnQhpcz8RC,
+._3x1HklzyDs4TEjACrRO2tB ._20QAC4WMXm8qFE8waUT5oo ._12vo5L1hsNGdao6_ssuirS,
+._3x1HklzyDs4TEjACrRO2tB ._30KGSfPjPskFlnrSxBfkiK {
+  background: var(--sb-raised);
+  border-radius: var(--sb-pill);
+  box-shadow: var(--sb-shadow);
+}
+._3x1HklzyDs4TEjACrRO2tB ._20QAC4WMXm8qFE8waUT5oo {
+  margin-inline: 10px;
+  background: transparent;
+}
+._3x1HklzyDs4TEjACrRO2tB ._12vo5L1hsNGdao6_ssuirS input.DialogTextInputBase {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+}
+._3x1HklzyDs4TEjACrRO2tB ._1ZS_xta5HMXzR8JgxDH6n7 ._2PF_m-I5yte3WnQhpcz8RC:hover,
+._3x1HklzyDs4TEjACrRO2tB ._3pSPluBgf0NeR1kkCLWMhR:hover { background-color: var(--sb-hover); }
+._3x1HklzyDs4TEjACrRO2tB ._3cV3O8FnPQqpJO5kIMUlLX,
+._3x1HklzyDs4TEjACrRO2tB ._2mZ8LlvoUiyeEUtIWuTri {
+  color: var(--sb-text);
+  font: 800 14px/16px var(--sb-font);
+  letter-spacing: .35px;
+}
+._3x1HklzyDs4TEjACrRO2tB ._29uten9Yy8q-n7woDEOXVF { color: var(--sb-muted); }
+._3x1HklzyDs4TEjACrRO2tB ._1PxXcZNpN0cCxbnjEoTdYT { background: transparent; }
+._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ {
+  color: var(--sb-text);
+  margin-inline: 5px;
+  border-radius: var(--sb-pill);
+  font: 600 13px/20px var(--sb-font);
+}
+._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ .ga1hyw11cdBVodrCAidPF { border-radius: 6px; margin-inline-end: 10px; }
+._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ:is(._10GdoB3tQXXGFToQ3yY_SK, ._1LVQp3h_vGOZ8TuDUEge0k) { color: var(--sb-text); text-decoration: underline; }
+._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ:hover { background: var(--sb-hover); color: var(--sb-text); }
+/* Plain names are bare spans. Both name layouts inherit the row color. */
+._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ._5YTBr7WwIfzVU_3nUtAph {
+  color: color-mix(in srgb, var(--sb-muted) 78%, var(--sb-panel));
+}
+._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ._5YTBr7WwIfzVU_3nUtAph:hover { color: var(--sb-muted); }
+body ._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ._1UBpAXP408Ez_L_mXhW5Q9,
+body ._3x1HklzyDs4TEjACrRO2tB ._1UBpAXP408Ez_L_mXhW5Q9 ._2-O4ZG0KrnSrzISHBKctFQ,
+._3x1HklzyDs4TEjACrRO2tB ._2sYIghGVXJr6tsQVvcryy8.sXMOsx8OIRalBMxO9yFY5 {
+  background: var(--sb-action-shade), var(--sb-selection);
+  color: var(--sb-on-selection);
+  box-shadow: var(--sb-edge);
+}
+
+._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ._1UBpAXP408Ez_L_mXhW5Q9:hover,
+._3x1HklzyDs4TEjACrRO2tB ._1UBpAXP408Ez_L_mXhW5Q9 ._2-O4ZG0KrnSrzISHBKctFQ:hover {
+  background: var(--sb-selection);
+  color: var(--sb-on-selection);
+}
+._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ._1UBpAXP408Ez_L_mXhW5Q9 :hover,
+._3x1HklzyDs4TEjACrRO2tB ._1UBpAXP408Ez_L_mXhW5Q9 ._2-O4ZG0KrnSrzISHBKctFQ :hover { background-color: transparent; }
+._3x1HklzyDs4TEjACrRO2tB ._1vO6BoiVslZgs1kqDGdUs8 img { border-radius: 6px; }
+._3x1HklzyDs4TEjACrRO2tB ._3cV3O8FnPQqpJO5kIMUlLX svg { fill: var(--sb-muted); }
+body ._3x1HklzyDs4TEjACrRO2tB ._2sYIghGVXJr6tsQVvcryy8.sXMOsx8OIRalBMxO9yFY5 {
+  border-radius: var(--sb-pill);
+}
+body ._3x1HklzyDs4TEjACrRO2tB ._2sYIghGVXJr6tsQVvcryy8.sXMOsx8OIRalBMxO9yFY5
+  :is(._3cV3O8FnPQqpJO5kIMUlLX, ._2mZ8LlvoUiyeEUtIWuTri, ._29uten9Yy8q-n7woDEOXVF, svg) {
+  color: var(--sb-on-selection);
+  fill: currentColor;
+}
+._3x1HklzyDs4TEjACrRO2tB ._2CEKFex6JMsAse2lqMMjUp svg,
+._3x1HklzyDs4TEjACrRO2tB ._2TKEazUUS3TlniZfpc8OOe button:not(:disabled) svg {
+  color: var(--sb-muted);
+  fill: currentColor;
+  opacity: 1;
+}
+/* Steam keeps this state after the pointer enters the floating menu. */
+body ._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ:is(._3km84Vscc0uS91f0RN_30C, ._3cMVyOc-9F9Jvp3uKF7_xj),
+body ._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ._3km84Vscc0uS91f0RN_30C:hover {
+  background: var(--sb-selection);
+  color: var(--sb-on-selection);
+  border-color: var(--sb-muted);
+}
+body ._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ:is(._3km84Vscc0uS91f0RN_30C, ._3cMVyOc-9F9Jvp3uKF7_xj) ._2SXJM0PeFEi3gbC7V3S5pE {
+  color: var(--sb-on-selection);
+}
+
+/* Keep the collection grid centered inside Steam's measured Home row. */
+body ._3x1HklzyDs4TEjACrRO2tB ._2TKEazUUS3TlniZfpc8OOe {
+  padding-inline-end: 14px;
+  align-items: center;
+}
+body ._3x1HklzyDs4TEjACrRO2tB ._2CEKFex6JMsAse2lqMMjUp ._30KGSfPjPskFlnrSxBfkiK {
+  border-radius: 12px;
+  background: var(--sb-raised);
+  color: var(--sb-text);
+  box-shadow: var(--sb-shadow);
+}
+._3x1HklzyDs4TEjACrRO2tB ._2CEKFex6JMsAse2lqMMjUp .nC-pL16iUnIRcaj1UVnwq {
+  width: 32px;
+  height: 32px;
+  padding: 7px;
+  grid-template: repeat(2, 1fr) / repeat(2, 1fr);
+  gap: 3px;
+}
+._3x1HklzyDs4TEjACrRO2tB ._2CEKFex6JMsAse2lqMMjUp .nC-pL16iUnIRcaj1UVnwq ._2tyaVs9BpqcW068aaOrO56 {
+  background: currentColor;
+  border-radius: 1.5px;
+}
+body ._3x1HklzyDs4TEjACrRO2tB ._2CEKFex6JMsAse2lqMMjUp ._30KGSfPjPskFlnrSxBfkiK:is(:hover, :focus-within, .eNLOx4LVceeMwRvTVWh3) {
+  background: var(--sb-selection);
+  color: var(--sb-on-selection);
+}
+

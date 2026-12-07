@@ -1,0 +1,213 @@
+/* The account pages use several generations of Steam Community markup. */
+html body:has(#blotter_page, .friends_container, #BG_top_sharedfiles, .profile_badges_header, #tabcontent_inventory) {
+  background: var(--sb-background);
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+}
+body :is(#blotter_page, .friends_container, #mainContents_sharedfiles, .profile_badges_header, #tabcontent_inventory) :is(a, button, input, textarea, [tabindex]):focus-visible {
+  outline: var(--sb-focus);
+  outline-offset: -2px;
+}
+body :is(#blotter_page .blotter_block, #blotter_page .blotter_status_entry,
+  #friendactivity_right_column .blotter_eventsblock, #friendactivity_right_column .friends_launch_area,
+  #friendactivity_right_column .friends_add_block, #friendactivity_right_column .profile_launch_area,
+  .friends_container .friend_block_v2, .friends_container .group_block,
+  #BG_top_sharedfiles, .sharedfiles_usercontrol_ctn, .profile_xp_block, .badge_row,
+  .games_list_tabs_ctn, #tabcontent_inventory) {
+  background: var(--sb-lift), var(--sb-panel);
+  color: var(--sb-text);
+  border-color: var(--sb-border);
+  box-shadow: var(--sb-shadow);
+  border-radius: var(--sb-card);
+}
+body :is(#blotter_page, .friends_container, #BG_top_sharedfiles, #mainContents_sharedfiles, .profile_badges_header, .profile_xp_block, .badge_row, .games_list_tabs_ctn, #tabcontent_inventory)
+  :is(.btn_darkblue_white_innerfade, .btn_grey_white_innerfade, .btn_blue_white_innerfade, .btn_green_white_innerfade, .manage_link, .filter_tag_button, .pagebtn, #blotter_statuspost_submit) {
+  background: var(--sb-accent);
+  color: var(--sb-on-accent);
+  border-radius: var(--sb-pill);
+  text-shadow: none;
+}
+body :is(#blotter_page, .friends_container, #BG_top_sharedfiles, #mainContents_sharedfiles, .profile_badges_header, .profile_xp_block, .badge_row, #tabcontent_inventory)
+  :is(.btn_darkblue_white_innerfade, .btn_grey_white_innerfade, .btn_blue_white_innerfade, .btn_green_white_innerfade, .manage_link, .filter_tag_button, #blotter_statuspost_submit) > span {
+  background: transparent;
+  color: inherit;
+  text-shadow: none;
+}
+body :is(#filter_control, #search_text_box, #blotter_statuspost_textarea, #profileFriendSearchInputBox, .friend_activity_header_search #searchInputBoxNew) {
+  color: var(--sb-text);
+  background-color: var(--sb-surface);
+  border-color: var(--sb-border);
+  border-radius: 10px;
+  font-family: var(--sb-font);
+}
+body :is(#filter_control, #search_text_box, #blotter_statuspost_textarea, #profileFriendSearchInputBox, .friend_activity_header_search #searchInputBoxNew)::placeholder {
+  color: var(--sb-muted);
+  opacity: 1;
+}
+
+/* Activity */
+body #blotter_page :is(.blotter_daily_rollup, .blotter_userstatus, .blotter_gamepurchase, .blotter_eventsblock_content, .commentthread_entry_quotebox, .profileFriendSearchBox, .blotter_appselect, .blotter_appselect_options) {
+  background: var(--sb-surface);
+  border-radius: var(--sb-card);
+  border-color: var(--sb-border);
+}
+body #blotter_page :is(.blotter_page_title, .blotter_day_header_date, .blotter_daily_rollup_line, .blotter_daily_rollup_line span, .blotter_summary_line, .blotter_userstatus_content, .blotter_gamepurchase_text, .blotter_appselect_activeoption, .blotter_usercontrols_label, .blotter_eventsblock_title, .profile_add_friends_title, .profile_menu_text, .profile_button_text, .profile_primary_group_name, .profile_link_block_text_friends, .commentthread_comment_text, a, a span) {
+  color: var(--sb-text);
+  text-shadow: none;
+}
+body #blotter_page .blotter_day_header_divider { background: var(--sb-border); }
+body #blotter_page :is(.blotter_page_title, .blotter_day_header_date, .blotter_daily_rollup_line a) { font-weight: var(--sb-weight); }
+body #blotter_page a:hover { text-decoration: underline; }
+
+/* Friends and Groups retain the native presence strip and avatar frame. */
+body.v6:has(.friends_container) :is(.friends_header_bg, .friends_header_container) { background: transparent; }
+body.v6 .friends_header_name_ctn :is(.friends_header_name, .friends_header_link, a),
+body.v6 .friends_container :is(.friends_nav h4, .friends_nav a, .friends_nav .count, .friends_nav .title, .friend_block_content, .friend_block_content a, .friend_block_content span, .group_block_details, .group_block_details a, .group_block_details span, .groupTitle, .state_block, h2, h3, a:not([class*="btn_"])) {
+  color: var(--sb-text);
+  text-shadow: none;
+}
+body .friends_container :is(.friends_nav, .title_bar, .manage_friends_panel, .searchBarContainer) {
+  background: var(--sb-panel);
+  color: var(--sb-text);
+  border-radius: var(--sb-card);
+}
+body .friends_container .friends_nav a { border-radius: var(--sb-pill); }
+body.v6 .friends_container .friends_nav a.icon_item .title {
+  position: relative;
+  margin-inline-start: 4px;
+}
+body.v6 .friends_container .friends_nav a.icon_item .title::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: -4px;
+  top: -4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 5px var(--sb-accent);
+  background: var(--sb-accent);
+  background-image: inherit;
+  background-size: inherit;
+  background-position: inherit;
+  background-repeat: no-repeat;
+  background-origin: content-box;
+  background-clip: content-box;
+  box-sizing: border-box;
+  padding: 4px;
+}
+body .friends_container :is(.friend_block_v2, .group_block):hover { background: var(--sb-hover); }
+body .friends_container .friends_nav a:is(.active, :hover),
+body .friends_container .friends_nav a:is(.active, :hover) :is(.title, .count) {
+  background-color: var(--sb-selection);
+  color: var(--sb-on-selection);
+}
+body .friends_container .friends_nav .hr { border-color: var(--sb-border); }
+
+/* Content tabs and image wall. Do not recolor user images. */
+body #BG_top_sharedfiles :is(h1, a, #HeaderUserBreadcrumbs, .HeaderUserInfoSection, label),
+body .sharedfiles_tabs_ctn :is(.tab, .tab a, a),
+body .sharedfiles_usercontrol_ctn :is(.sharedfiles_usercontrols_label, .sharedfiles_filterselect, .sharedfiles_filterselect_activeoption, a) {
+  color: var(--sb-text);
+  text-shadow: none;
+}
+body #mainContents_sharedfiles .imgWallItem { border-radius: 12px; overflow: hidden; }
+body .sharedfiles_tabs_ctn :is(.tabOn, a:hover) { border-color: var(--sb-accent); font-weight: var(--sb-weight); }
+body #mainContents_sharedfiles :is(#FilterContainer, .sharedfiles_filterselect_options, #NoItemsContainer) {
+  background: var(--sb-panel);
+  color: var(--sb-text);
+  border-radius: var(--sb-card);
+}
+
+/* Badges and inventory share a small profile masthead. */
+body:has(.profile_badges_header, #tabcontent_inventory) :is(.profile_small_header_bg, .profile_small_header_texture) {
+  background: var(--sb-panel);
+  border-radius: var(--sb-card);
+}
+body:has(.profile_badges_header, #tabcontent_inventory) .profile_small_header_texture :is(.profile_small_header_text, .profile_small_header_name, a, span),
+body .profile_badges_header :is(.profile_badges_header_title, .badge_sort_option, a),
+body .profile_xp_block :is(.profile_xp_block_level, .profile_xp_block_xp, .profile_xp_block_remaining, a, span),
+body .badge_row :is(.badge_title, .badge_title_stats, .badge_title_stats_content, .badge_info, .badge_info_description, .badge_info_title, .badge_info_unlocked, .badge_progress_info, .progress_info_bold, .badge_description, .badge_empty_name, .badge_upgrade_text, a) {
+  color: var(--sb-text);
+  text-shadow: none;
+}
+body .badge_row .badge_row_inner { background: var(--sb-surface); border-radius: var(--sb-card); }
+body .badge_row:hover .badge_row_inner { background: var(--sb-hover); }
+body .profile_xp_block .profile_xp_block_remaining_bar { background: var(--sb-soft); border-radius: var(--sb-pill); }
+body .profile_xp_block .profile_xp_block_remaining_bar_progress { background: var(--sb-accent); border-radius: var(--sb-pill); }
+body .games_list_tabs :is(a.games_list_tab, .games_list_tab) {
+  background: var(--sb-surface);
+  color: var(--sb-text);
+  border-radius: 12px;
+  box-shadow: var(--sb-edge);
+}
+body .games_list_tabs .games_list_tab:is(.active, :hover) { background: var(--sb-selection); color: var(--sb-on-selection); }
+body .games_list_tabs .games_list_tab :is(.games_list_tab_name, .games_list_tab_number) { color: inherit; text-shadow: none; }
+body #tabcontent_inventory :is(.filter_ctn, .filter_label, .filter_tag_options, .filter_search_box, .econ_tag_filter_category_label, .inventory_msg_content, #contextselect_trigger) {
+  color: var(--sb-text);
+  background: var(--sb-panel);
+  border-radius: 10px;
+}
+body #tabcontent_inventory :is(.view_inventory_logo, .clienthoverpage, .item, .inventory_page_right) {
+  border-radius: 10px;
+}
+body #tabcontent_inventory .view_inventory_logo { background-color: var(--sb-accent); padding-block: 16px; }
+
+/* Replay keeps its annual artwork and chart palette. */
+body.v6 .gIuYhaWQ4fc- {
+  border-radius: var(--sb-panel-radius);
+  box-shadow: var(--sb-shadow), inset 0 0 0 2px var(--sb-border);
+}
+body.v6 .gIuYhaWQ4fc-:is(:hover, :focus-visible) { outline: var(--sb-focus); outline-offset: -3px; }
+html:has(link[href*="yearinreview"], meta[content*="store.steampowered.com/replay/"], .gIuYhaWQ4fc-) body.v6 :is(button, [role="button"], [role="combobox"], .DialogDropDown):not(:disabled, [aria-disabled="true"], input, [data-featuretarget="store-menu-v7"] *) {
+  background: var(--sb-accent);
+  color: var(--sb-on-accent);
+  border-radius: var(--sb-pill);
+  font-family: var(--sb-font);
+  text-shadow: none;
+}
+
+/* Older Community skins paint additional backgrounds inside the cards. */
+body #blotter_page .blotter_status_entry .commentthread_entry,
+body #blotter_page #friendactivity_right_column .box,
+body #blotter_page #headerSearch.friend_activity_header_search,
+body #blotter_page .friend_activity_header_search #searchInputBoxNew,
+body #mainContents_sharedfiles #ScreenshotManagementControlsTop {
+  background: var(--sb-panel);
+  border-radius: var(--sb-card);
+  color: var(--sb-text);
+  border-color: var(--sb-border);
+}
+body #blotter_page :is(.blotter_page_title h1, .friend_activity_header, h1, #persona, .friendName),
+body #BG_top_sharedfiles .sharedfiles_filterselect .sharedfiles_filterselect_activeoption,
+body #mainContents_sharedfiles .sharedfiles_filterselect .sharedfiles_filterselect_activeoption,
+body.v6 .friends_container .title_bar :is(.profile_friends.title, .profile_groups.title) {
+  color: var(--sb-text);
+  font-weight: 650;
+  text-shadow: none;
+}
+body #blotter_page .profile_options_divider, body .badge_row .badge_title_rule {
+  background: var(--sb-border);
+  border-color: var(--sb-border);
+  box-shadow: none;
+}
+body .friends_container .group_block { margin-block: 8px; }
+body.v6 .friends_container .group_block [class*="btn_"],
+body.v6 .friends_container .title_bar .manage_link,
+body:has(.profile_badges_header, #tabcontent_inventory) :is(.btn_grey_black, .btn_darkblue_white_innerfade, .btn_medium, #inventory_more_trigger) {
+  background: var(--sb-soft);
+  color: var(--sb-text);
+  border-radius: var(--sb-pill);
+  text-shadow: none;
+}
+body.v6 .friends_container :is(.group_block [class*="btn_"], .title_bar .manage_link) > span,
+body:has(.profile_badges_header, #tabcontent_inventory) :is(.btn_grey_black, .btn_darkblue_white_innerfade, .btn_medium, #inventory_more_trigger) > span {
+  color: var(--sb-text);
+  background-color: transparent;
+  background-image: none;
+}
+body .games_list_tabs .games_list_tab { border-color: var(--sb-border); }
+body .games_list_tabs .games_list_tab_separator { background: transparent; }
+body #tabcontent_inventory :is(#inventories, .inventory_ctn, .inventory_page) {
+  background-color: var(--sb-soft);
+  border-radius: 12px;
+}

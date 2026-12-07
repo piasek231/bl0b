@@ -1,0 +1,11 @@
+@import "../options/dark.css";
+@import "../styles/components/menus.css";
+@import "../styles/components/buttons.css";
+@import "../styles/components/fields.css";
+@import "../styles/views/popup.css";
+@import "../styles/views/settings.css";
+@import "../styles/views/properties.css";
+@import "../styles/views/overlay-panels.css";
+@import "../styles/motion/settings.css";
+@import "../styles/motion/base.css";
+@import "../styles/components/scrollbars.css";

@@ -1,0 +1,4 @@
+html:root {
+  --sb-selection: var(--sb-active-dark-selection, var(--sb-accent));
+  --sb-on-selection: var(--sb-active-dark-on-selection, var(--sb-on-accent));
+}

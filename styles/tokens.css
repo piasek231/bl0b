@@ -1,0 +1,17 @@
+:root {
+  --sb-font: "Segoe UI Variable", "Segoe UI", sans-serif;
+  --sb-weight: 700;
+  --sb-gap: 8px;
+  --sb-edge: inset 0 1px color-mix(in srgb, var(--sb-border) 75%, transparent);
+  --sb-soft: color-mix(in srgb, var(--sb-selection) 11%, var(--sb-panel));
+  --sb-raised: var(--sb-lift), var(--sb-surface);
+  --sb-hero: clamp(195px, 21cqi, 360px);
+  --sb-pill: 999px;
+  --sb-card: 18px;
+  --sb-panel-radius: 28px;
+  --sb-shadow: inset 0 1px rgb(255 255 255 / 15%), 0 3px 8px rgb(0 22 44 / 20%);
+  --sb-hover: color-mix(in srgb, var(--sb-surface), var(--sb-selection) 18%);
+  --sb-focus: 2px solid var(--sb-text);
+  --sb-action-shade: linear-gradient(transparent, rgb(0 0 0 / 6%));
+  --sb-lift: linear-gradient(rgb(255 255 255 / 9%), transparent);
+}

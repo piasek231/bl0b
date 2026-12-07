@@ -1,0 +1,63 @@
+/* Keep Steam's handlers and live queue mounted. */
+body ._3vCzSrrXZzZjVJFZNg9SGu.sb-hidden-bar { display: none; }
+._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):not([hidden]) {
+  -webkit-app-region: no-drag;
+  position: relative;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: 48px;
+  height: 24px;
+  padding: 0;
+  margin: 0;
+  align-self: center;
+  border: 0;
+  border-radius: var(--sb-pill);
+  background: var(--sb-raised);
+  box-shadow: var(--sb-shadow);
+  color: var(--sb-accent);
+  cursor: pointer;
+}
+/* The bell has its own wrapper. Only the wrapper gets the outer gap. */
+._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, ._3mGEzzp18imtSzGPkduedi):not([hidden]) {
+  margin-right: 8px;
+}
+._3cykd-VfN_xBxf3Qxriccm ._3mGEzzp18imtSzGPkduedi { height: 24px; align-items: center; }
+._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):not([hidden]):hover {
+  background: var(--sb-hover);
+}
+._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm :is(._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):not([hidden]) ._34bQcTHo5QKzuujoEyU1tm {
+  width: 16px;
+  height: 16px;
+  color: inherit;
+  fill: currentColor;
+}
+.sb-tool:focus-visible { outline: var(--sb-focus); }
+.sb-tool svg { width: 17px; height: 17px; grid-area: 1/1; fill: currentColor; }
+.sb-tool svg + svg { clip-path: inset(calc(100% - var(--progress)) 0 0); }
+.sb-tool[data-state="active"] svg { color: #239eee; }
+.sb-tool[data-state="active"] svg:first-child { opacity: .38; }
+.sb-tool[data-state="paused"] svg { color: #d68d16; }
+.sb-tool[data-state="error"] svg { color: #e04b51; }
+.sb-tool[data-state="complete"] svg { color: #1bb05c; }
+.sb-tool:is(:hover,:focus-visible)::after {
+  content: attr(aria-label);
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 260px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--sb-panel);
+  color: var(--sb-text);
+  font: 600 13px var(--sb-font);
+  box-shadow: var(--sb-shadow);
+  pointer-events: none;
+  z-index: 100;
+}
+@media (max-width: 1000px) {
+  ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):not([hidden]) { width: 32px; }
+  ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, ._3mGEzzp18imtSzGPkduedi):not([hidden]) { margin-right: 4px; }
+}

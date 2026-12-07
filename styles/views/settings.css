@@ -1,0 +1,106 @@
+/* Desktop PagedSettingsDialog, shared with game properties. */
+body ._2sssIwe0duyIrFvat2oXzH {
+  background: var(--sb-background);
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+}
+._2sssIwe0duyIrFvat2oXzH ._2kwFFHckg8jvnwJfg9-la8 {
+  background: var(--sb-lift), var(--sb-panel);
+  border-radius: var(--sb-card);
+  margin: 5px;
+  padding-inline: 0;
+  min-height: 0;
+  box-sizing: border-box;
+  box-shadow: var(--sb-shadow);
+}
+._2sssIwe0duyIrFvat2oXzH .CFTLX2wIKOK3hNV-fS7_V.DialogContent {
+  background: var(--sb-background);
+  color: var(--sb-text);
+}
+._2sssIwe0duyIrFvat2oXzH ._2rjVTGz8aLvqOdz5v2gq5C {
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+  font-weight: var(--sb-weight);
+}
+._2sssIwe0duyIrFvat2oXzH ._1-vlriAtKYDViAEunue4VO {
+  color: var(--sb-text);
+  margin-inline: 5px;
+  padding-inline: 13px;
+  border-radius: var(--sb-pill);
+  font-family: var(--sb-font);
+}
+._2sssIwe0duyIrFvat2oXzH ._1-vlriAtKYDViAEunue4VO:not(.oUzYn48NLkHPRjiT8W86M, ._2DpXjzK3WWsOtUWUrcuOG7):hover {
+  background: var(--sb-hover);
+}
+._2sssIwe0duyIrFvat2oXzH ._1-vlriAtKYDViAEunue4VO._2DpXjzK3WWsOtUWUrcuOG7 {
+  background: var(--sb-action-shade), var(--sb-selection);
+  color: var(--sb-on-selection);
+  box-shadow: var(--sb-shadow);
+  font-weight: var(--sb-weight);
+}
+._2sssIwe0duyIrFvat2oXzH ._1-vlriAtKYDViAEunue4VO :is(._2PPbMrzl8PKBwpkjYs9b0i, ._1rD8X96FdnksZLvRRlEiCR) { color: inherit; }
+._2sssIwe0duyIrFvat2oXzH ._1Hye7o1wYIfc9TE9QKRW4T { background: var(--sb-border); }
+._2sssIwe0duyIrFvat2oXzH .CFTLX2wIKOK3hNV-fS7_V :is(.DialogHeader, .DialogLabel, ._2rK4YqGvSzXLj1bPZL8xMJ, ._1RCWDLVLFja1TdD1P53BMq, ._3jMlJm4PQCA8SfNlUR99Fo, .KGS2r2ext4jvDYa-MAFLD, .sNbXz_kVc2tfPwRJLfUat) {
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+  text-shadow: none;
+}
+._2sssIwe0duyIrFvat2oXzH .CFTLX2wIKOK3hNV-fS7_V :is(._1W1to_azoBRG95oNAFpf9Q, ._3w92Ej5Kq7nbt5WACQ6jwI, .DialogLabelExplainer) {
+  color: var(--sb-muted);
+  text-shadow: none;
+}
+._2sssIwe0duyIrFvat2oXzH .eKmEXJCm_lgme24Fp_HWt {
+  border-color: var(--sb-border);
+  border-radius: 12px;
+}
+._2sssIwe0duyIrFvat2oXzH :is(.DialogDropDown, button.DialogButton:enabled:not(.Primary), ._3epr8QYWw_FqFgMx38YEEm, ._3ZR32BdxJUNwAA6Fu6n00p) {
+  background: var(--sb-raised);
+  color: var(--sb-text);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-shadow);
+}
+._2sssIwe0duyIrFvat2oXzH :is(.DialogDropDown, button.DialogButton:enabled:not(.Primary), ._3epr8QYWw_FqFgMx38YEEm):hover {
+  background: var(--sb-hover);
+}
+._2sssIwe0duyIrFvat2oXzH :is(button, input, [tabindex]):focus-visible {
+  outline: var(--sb-focus);
+  outline-offset: -2px;
+}
+._2sssIwe0duyIrFvat2oXzH .eKmEXJCm_lgme24Fp_HWt._2CCdODv0vfzOMrEBUzZwfI {
+  background: var(--sb-raised);
+  color: var(--sb-text);
+  border-radius: 14px;
+  box-shadow: var(--sb-edge);
+}
+._2sssIwe0duyIrFvat2oXzH .eKmEXJCm_lgme24Fp_HWt._2CCdODv0vfzOMrEBUzZwfI:hover { background: var(--sb-hover); }
+._2sssIwe0duyIrFvat2oXzH .eKmEXJCm_lgme24Fp_HWt ._2bl0iQ9xigbq4Zd1NI6NZl {
+  background: var(--sb-border);
+}
+._2sssIwe0duyIrFvat2oXzH .eKmEXJCm_lgme24Fp_HWt ._2bl0iQ9xigbq4Zd1NI6NZl::before {
+  background: var(--sb-accent);
+}
+._2sssIwe0duyIrFvat2oXzH :is([role="region"], .DialogControlsSectionHeader, .DialogSubHeader, ._1W1to_azoBRG95oNAFpf9Q a) {
+  color: var(--sb-text);
+}
+._2sssIwe0duyIrFvat2oXzH .eKmEXJCm_lgme24Fp_HWt :is(._1W1to_azoBRG95oNAFpf9Q, .TlSg5YiFT0KKv6hj9YlKm, .xaKMOMnrD4cxBofrqNxTd) {
+  color: var(--sb-muted);
+}
+/* The download timing group uses a custom wrapper instead of a Field. */
+._2sssIwe0duyIrFvat2oXzH .DialogBody ._3Vl2zkYPoCpw1q_1n28D3z {
+  border-radius: 14px;
+  background: var(--sb-raised);
+  box-shadow: var(--sb-edge);
+  color: var(--sb-text);
+}
+._2sssIwe0duyIrFvat2oXzH .DialogBody .SettingsDialogSubHeader,
+._2sssIwe0duyIrFvat2oXzH .DialogBody ._3Vl2zkYPoCpw1q_1n28D3z a {
+  color: var(--sb-text);
+  font-weight: var(--sb-weight);
+}
+._2sssIwe0duyIrFvat2oXzH .DialogBody ._3jMlJm4PQCA8SfNlUR99Fo { font-weight: 500; }
+._2sssIwe0duyIrFvat2oXzH ._2kwFFHckg8jvnwJfg9-la8 {
+  min-height: 0;
+  min-width: 175px;
+}
+
+

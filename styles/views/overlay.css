@@ -1,0 +1,52 @@
+/* Steam ships two desktop overlay modules. Never paint the transparent window,
+   keyboard-only view or pinned preview over the running game. */
+:is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7):not(:is(._2hcWZXLXQaKJxwEEsiUibw, ._3uNjxee3yBG3NMpqarAQIw), :is(._3dzz4sqvcDWyrwFhHBVubL, ._2ZjtdtbYz5UXQpOeWxsVoq)) {
+  background: radial-gradient(ellipse at center, color-mix(in srgb, var(--sb-background) 36%, transparent), color-mix(in srgb, var(--sb-chrome) 82%, transparent));
+  font-family: var(--sb-font);
+}
+:is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(.fi6UDkxJq66MLo2z9wabQ, ._28dkcmodlp5Ooe1EJDdzUs) :is(:is(.vCykYvbW9JAoUuOZK3L8M, ._2zlbGoXRHz18T14H50qQZa), :is(._2LJMRr1_5XUK4wlt7YMyPi, .XBOPCwP2Bo8up1QjGtUiI)) {
+  background: var(--sb-lift), var(--sb-panel);
+  color: var(--sb-text);
+  border-radius: var(--sb-card);
+  padding: 10px 14px;
+  box-shadow: var(--sb-shadow);
+}
+:is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(.fi6UDkxJq66MLo2z9wabQ, ._28dkcmodlp5Ooe1EJDdzUs) :is(.vCykYvbW9JAoUuOZK3L8M, ._2zlbGoXRHz18T14H50qQZa) :is(:is(._2gQ69IwRa_DeSORPxG5wu0, ._2ISxBrh6nwUXeKpioRdHo9), :is(._2tSzhkf_Zg2yKYhOs79Cid, ._2oimdr1nE3vY1VKLfg7cTH), :is(._3YTmrWKcB8D-K9XYuAiR09, ._3Qoz_DTS7P89jq_yzSC4BU)),
+:is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(.fi6UDkxJq66MLo2z9wabQ, ._28dkcmodlp5Ooe1EJDdzUs) :is(._2uM3ouyTdzAtXR3ffa7oRg, ._2b5Wr4EPgFV-0TlrAIea5-) :is(._2LJMRr1_5XUK4wlt7YMyPi, .XBOPCwP2Bo8up1QjGtUiI) :is(._3mi5HRDMAPghEFc-zYaLdB, ._3OZ1eRazMbRPSK6CMGg8oJ) {
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+  text-shadow: none;
+}
+:is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(.fi6UDkxJq66MLo2z9wabQ, ._28dkcmodlp5Ooe1EJDdzUs) :is(._2uM3ouyTdzAtXR3ffa7oRg, ._2b5Wr4EPgFV-0TlrAIea5-) :is(._2LJMRr1_5XUK4wlt7YMyPi, .XBOPCwP2Bo8up1QjGtUiI) :is(._2EuLvYoO3iAtbpE0XEao8d, ._2d2K4JcSjCS62tnxvjSvfi) { color: var(--sb-muted); }
+:is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(.fi6UDkxJq66MLo2z9wabQ, ._28dkcmodlp5Ooe1EJDdzUs) :is(._2uM3ouyTdzAtXR3ffa7oRg, ._2b5Wr4EPgFV-0TlrAIea5-) :is(._2LJMRr1_5XUK4wlt7YMyPi, .XBOPCwP2Bo8up1QjGtUiI) :is(.mh8m9p4PBg_Qrev1bfTzc, ._15gxV6Q8_KW_-utK740dEf) {
+  background: var(--sb-action-shade), var(--sb-accent);
+  color: var(--sb-on-accent);
+  border-radius: var(--sb-pill);
+  box-shadow: var(--sb-shadow);
+}
+:is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(._3OzkVrQFFPv0aV41N4MrHV, ._10T2j3nynZSKnIKIRrTLr4) :is(.fbu3l7kPiBeb3EKCjIb8n, ._33DvvaAAsKaD30JrKzcL38) {
+  background: var(--sb-lift), var(--sb-panel);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-shadow);
+}
+:is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(._3OzkVrQFFPv0aV41N4MrHV, ._10T2j3nynZSKnIKIRrTLr4) :is(.fbu3l7kPiBeb3EKCjIb8n, ._33DvvaAAsKaD30JrKzcL38) :is(._3ZLaTxSHxeGcoKlIy_-Z0L, ._2xqwHms_kkW3jPhfsUTa8) {
+  background: var(--sb-raised);
+  color: var(--sb-text);
+  border-radius: var(--sb-pill);
+  box-shadow: var(--sb-edge);
+}
+:is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(._3OzkVrQFFPv0aV41N4MrHV, ._10T2j3nynZSKnIKIRrTLr4) :is(.fbu3l7kPiBeb3EKCjIb8n, ._33DvvaAAsKaD30JrKzcL38) :is(._3ZLaTxSHxeGcoKlIy_-Z0L, ._2xqwHms_kkW3jPhfsUTa8):is(:hover, :focus-visible, :is(._1BXjK5v8XI_SEhGola5ftn, ._2quMUWhcxOFUv7Y8RS2rQe)),
+:is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(.fi6UDkxJq66MLo2z9wabQ, ._28dkcmodlp5Ooe1EJDdzUs) :is(._2uM3ouyTdzAtXR3ffa7oRg, ._2b5Wr4EPgFV-0TlrAIea5-) :is(._2LJMRr1_5XUK4wlt7YMyPi, .XBOPCwP2Bo8up1QjGtUiI) :is(.mh8m9p4PBg_Qrev1bfTzc, ._15gxV6Q8_KW_-utK740dEf):hover {
+  background: var(--sb-action-shade), var(--sb-selection);
+  color: var(--sb-on-selection);
+  box-shadow: var(--sb-shadow);
+}
+:is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(.fi6UDkxJq66MLo2z9wabQ, ._28dkcmodlp5Ooe1EJDdzUs) :is(.vCykYvbW9JAoUuOZK3L8M, ._2zlbGoXRHz18T14H50qQZa) {
+  height: fit-content;
+}
+:is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(.fi6UDkxJq66MLo2z9wabQ, ._28dkcmodlp5Ooe1EJDdzUs) :is(.BoygotvcKo4DC4dSix8G3, ._1hGkh_kzZ-PoHr2I7c5eCu):not(:hover) {
+  color: var(--sb-text);
+  background: var(--sb-raised);
+  border-radius: var(--sb-pill);
+  box-shadow: var(--sb-edge);
+}

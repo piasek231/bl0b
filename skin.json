@@ -1,0 +1,344 @@
+{
+  "name": "Soft Blue",
+  "version": "1.3.0",
+  "description": "Bubble Gold — dark graphite with a gold, custom or Windows accent.",
+  "Conditions": {
+    "Use custom colors": {
+      "description": "Apply your Bubble Gold palette from Colors. Turn off to restore graphite and gold.",
+      "tab": "General",
+      "default": "no",
+      "values": {
+        "yes": {
+          "TargetCss": {
+            "affects": [
+              "^Steam(?: Games List)?$",
+              ".friendsui-container",
+              ".ContextMenuPopupBody",
+              ".ModalDialogPopup",
+              ".FullModalOverlay",
+              "^(?!https?://).*(?:Menu|Supernav)$",
+              "^https://(?:store\\.steampowered\\.com|steamcommunity\\.com)/.*$",
+              "^Steam Big Picture Mode$",
+              ".GamepadMode",
+              "^SP Overlay: [0-9]+/[0-9]+/[0-9]+$"
+            ],
+            "src": "colors/active.css"
+          }
+        },
+        "no": {}
+      }
+    },
+    "Separate selection color": {
+      "description": "Use your custom selection colors instead of following the main accent. Requires custom colors.",
+      "tab": "General",
+      "default": "no",
+      "values": {
+        "yes": {
+          "TargetCss": {
+            "affects": [
+              "^Steam(?: Games List)?$",
+              ".friendsui-container",
+              ".ContextMenuPopupBody",
+              ".ModalDialogPopup",
+              ".FullModalOverlay",
+              "^(?!https?://).*(?:Menu|Supernav)$",
+              "^https://(?:store\\.steampowered\\.com|steamcommunity\\.com)/.*$",
+              "^Steam Big Picture Mode$",
+              ".GamepadMode",
+              "^SP Overlay: [0-9]+/[0-9]+/[0-9]+$"
+            ],
+            "src": "options/selection.css"
+          }
+        },
+        "no": {}
+      }
+    },
+    "Use Windows accent": {
+      "description": "Use the system accent supplied by Millennium for actions, selections and Bubble Gold. Other custom colors stay active.",
+      "tab": "General",
+      "default": "no",
+      "values": {
+        "yes": {
+          "TargetCss": {
+            "affects": [
+              "^Steam(?: Games List)?$",
+              ".friendsui-container",
+              ".ContextMenuPopupBody",
+              ".ModalDialogPopup",
+              ".FullModalOverlay",
+              "^(?!https?://).*(?:Menu|Supernav)$",
+              "^https://(?:store\\.steampowered\\.com|steamcommunity\\.com)/.*$",
+              "^Steam Big Picture Mode$",
+              ".GamepadMode",
+              "^SP Overlay: [0-9]+/[0-9]+/[0-9]+$"
+            ],
+            "src": "options/windows.css"
+          }
+        },
+        "no": {}
+      }
+    },
+    "Style user profiles": {
+      "tab": "General",
+      "description": "Apply Bubble Gold to Steam Community profile pages. Leave off for the original Valve backgrounds and showcases.",
+      "default": "no",
+      "values": {
+        "yes": {
+          "TargetCss": {
+            "src": "options/profile.css",
+            "affects": [
+              "^Steam(?: Games List)?$",
+              "^https://(?:store\\.steampowered\\.com|steamcommunity\\.com)/.*$"
+            ]
+          }
+        },
+        "no": {}
+      }
+    },
+    "Enable animations": {
+      "description": "Animate controls and the floating Bubble Gold background.",
+      "tab": "Motion",
+      "default": "yes",
+      "values": {
+        "yes": {},
+        "no": {
+          "TargetCss": {
+            "affects": [
+              "^Steam(?: Games List)?$",
+              ".friendsui-container",
+              ".ContextMenuPopupBody",
+              ".ModalDialogPopup",
+              ".FullModalOverlay",
+              "^(?!https?://).*(?:Menu|Supernav)$"
+            ],
+            "src": "options/motion/enabled.css"
+          }
+        }
+      }
+    },
+    "Disable background animations": {
+      "tab": "Motion",
+      "description": "Keep Bubble Gold stationary without disabling other interface animations.",
+      "default": "no",
+      "values": {
+        "yes": {
+          "TargetCss": {
+            "src": "options/motion/clouds.css",
+            "affects": [
+              "^Steam(?: Games List)?$"
+            ]
+          }
+        },
+        "no": {}
+      }
+    },
+    "Animated icons": {
+      "description": "Animate toolbar icons, game actions and status changes.",
+      "tab": "Motion",
+      "default": "yes",
+      "values": {
+        "yes": {},
+        "no": {
+          "TargetCss": {
+            "affects": [
+              "^Steam(?: Games List)?$",
+              ".friendsui-container",
+              ".ContextMenuPopupBody",
+              ".ModalDialogPopup",
+              ".FullModalOverlay",
+              "^(?!https?://).*(?:Menu|Supernav)$"
+            ],
+            "src": "options/motion/icons.css"
+          }
+        }
+      }
+    },
+    "Spring effects": {
+      "description": "Use a soft rebound on buttons and panels.",
+      "tab": "Motion",
+      "default": "yes",
+      "values": {
+        "yes": {},
+        "no": {
+          "TargetCss": {
+            "affects": [
+              "^Steam(?: Games List)?$",
+              ".friendsui-container",
+              ".ContextMenuPopupBody",
+              ".ModalDialogPopup",
+              ".FullModalOverlay",
+              "^(?!https?://).*(?:Menu|Supernav)$"
+            ],
+            "src": "options/motion/spring.css"
+          }
+        }
+      }
+    },
+    "Page transitions": {
+      "description": "Animate navigation, cards and new content.",
+      "tab": "Motion",
+      "default": "yes",
+      "values": {
+        "yes": {},
+        "no": {
+          "TargetCss": {
+            "affects": [
+              "^Steam(?: Games List)?$",
+              ".friendsui-container",
+              ".ContextMenuPopupBody",
+              ".ModalDialogPopup",
+              ".FullModalOverlay",
+              "^(?!https?://).*(?:Menu|Supernav)$"
+            ],
+            "src": "options/motion/pages.css"
+          }
+        }
+      }
+    },
+    "Loading shimmer": {
+      "description": "Show a light sweep while artwork loads.",
+      "tab": "Motion",
+      "default": "yes",
+      "values": {
+        "yes": {},
+        "no": {
+          "TargetCss": {
+            "affects": [
+              "^Steam(?: Games List)?$",
+              ".friendsui-container",
+              ".ContextMenuPopupBody",
+              ".ModalDialogPopup",
+              ".FullModalOverlay",
+              "^(?!https?://).*(?:Menu|Supernav)$"
+            ],
+            "src": "options/motion/shimmer.css"
+          }
+        }
+      }
+    },
+    "Glow effects": {
+      "description": "Highlight hovered actions and online avatars.",
+      "tab": "Motion",
+      "default": "yes",
+      "values": {
+        "yes": {},
+        "no": {
+          "TargetCss": {
+            "affects": [
+              "^Steam(?: Games List)?$",
+              ".friendsui-container",
+              ".ContextMenuPopupBody",
+              ".ModalDialogPopup",
+              ".FullModalOverlay",
+              "^(?!https?://).*(?:Menu|Supernav)$"
+            ],
+            "src": "options/motion/glow.css"
+          }
+        }
+      }
+    },
+    "3D card tilt": {
+      "description": "Tilt covers slightly as the pointer moves.",
+      "tab": "Motion",
+      "default": "no",
+      "values": {
+        "yes": {
+          "TargetCss": {
+            "affects": [
+              "^Steam(?: Games List)?$",
+              ".friendsui-container",
+              ".ContextMenuPopupBody",
+              ".ModalDialogPopup",
+              ".FullModalOverlay",
+              "^(?!https?://).*(?:Menu|Supernav)$"
+            ],
+            "src": "options/motion/tilt.css"
+          }
+        },
+        "no": {}
+      }
+    },
+    "Reduced motion": {
+      "description": "Keep color feedback, remove movement and flashes.",
+      "tab": "Motion",
+      "default": "no",
+      "values": {
+        "yes": {
+          "TargetCss": {
+            "affects": [
+              "^Steam(?: Games List)?$",
+              ".friendsui-container",
+              ".ContextMenuPopupBody",
+              ".ModalDialogPopup",
+              ".FullModalOverlay",
+              "^(?!https?://).*(?:Menu|Supernav)$"
+            ],
+            "src": "options/motion/reduce.css"
+          }
+        },
+        "no": {}
+      }
+    },
+    "Startup animation": {
+      "description": "Reveal Steam with a floating bubble that pops once on startup.",
+      "tab": "Motion",
+      "default": "yes",
+      "values": {
+        "yes": {},
+        "no": {
+          "TargetCss": {
+            "affects": [
+              "^Steam(?: Games List)?$"
+            ],
+            "src": "options/motion/startup.css"
+          }
+        }
+      }
+    }
+  },
+  "Patches": [
+    {
+      "MatchRegexString": "^Steam(?: Games List)?$",
+      "TargetCss": "entry/main.css",
+      "TargetJs": "entry/menus.js"
+    },
+    {
+      "MatchRegexString": ".friendsui-container",
+      "TargetCss": "entry/friends.css"
+    },
+    {
+      "MatchRegexString": ".ContextMenuPopupBody",
+      "TargetCss": "entry/popup.css"
+    },
+    {
+      "MatchRegexString": ".ModalDialogPopup",
+      "TargetCss": "entry/popup.css"
+    },
+    {
+      "MatchRegexString": ".FullModalOverlay",
+      "TargetCss": "entry/popup.css"
+    },
+    {
+      "MatchRegexString": "^(?!https?://).*(?:Menu|Supernav)$",
+      "TargetCss": "entry/popup.css"
+    },
+    {
+      "MatchRegexString": "^https://(?:store\\.steampowered\\.com|steamcommunity\\.com)/.*$",
+      "TargetCss": "entry/web.css",
+      "TargetJs": "entry/palette.js"
+    },
+    {
+      "MatchRegexString": "^Steam Big Picture Mode$",
+      "TargetCss": "entry/game.css"
+    },
+    {
+      "MatchRegexString": ".GamepadMode",
+      "TargetCss": "entry/game.css"
+    },
+    {
+      "MatchRegexString": "^SP Overlay: [0-9]+/[0-9]+/[0-9]+$",
+      "TargetCss": "entry/game.css"
+    }
+  ],
+  "RootColors": "colors/custom.css"
+}

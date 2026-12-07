@@ -1,0 +1,15 @@
+/* Limit shared rules to the supported desktop views. Leave other Steam forms alone. */
+body.responsive_page:is(.search_page, .game_bg, :has(.home_page_body_ctn, .apphub_background)) {
+  background-color: var(--sb-background);
+}
+body.responsive_page:is(.search_page, .game_bg, :has(.home_page_body_ctn, .apphub_background)) .responsive_page_template_content {
+  font-family: var(--sb-font);
+}
+body.responsive_page .responsive_page_template_content :is(.home_page_body_ctn, .apphub_background, .search_results, .game_area_purchase) :is(a, button, input, textarea):focus-visible {
+  outline: var(--sb-focus);
+  outline-offset: -2px;
+}
+::selection {
+  color: var(--sb-on-selection);
+  background-color: var(--sb-selection);
+}

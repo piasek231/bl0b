@@ -1,0 +1,154 @@
+/* Friends who play: keep native avatars, presence and profile actions. */
+._2aor4XVOYzN1PBSREk0UbO .qGJMO0uQwngYsOvMwgGWa {
+  padding: 15px 13px;
+  border-radius: var(--sb-panel-radius);
+  background: var(--sb-lift), var(--sb-panel);
+  box-shadow: var(--sb-shadow);
+  box-sizing: border-box;
+}
+._2l416KfEtI4CL0mCUEmOBw .qGJMO0uQwngYsOvMwgGWa ._31ptFGGMZrSQc5BCX1e5lm {
+  margin: 0;
+  box-shadow: none;
+  background: transparent;
+  border: none;
+}
+.qGJMO0uQwngYsOvMwgGWa ._5uvIN6jXDXzzck59F-nhv { padding: 0 4px; }
+.qGJMO0uQwngYsOvMwgGWa ._1Q2q_tQ9_Eq8YdEHNAHS3F { padding: 0 4px 12px; }
+.qGJMO0uQwngYsOvMwgGWa ._39bm0CkBxBjJsnPpAzoZlv {
+  margin: 0;
+  padding: 14px 0;
+  border-top: 1px solid var(--sb-border);
+}
+.qGJMO0uQwngYsOvMwgGWa ._39bm0CkBxBjJsnPpAzoZlv .nTb1NqsRSnwl0UTOYn_JA {
+  color: var(--sb-text);
+  font: 650 14px/19px var(--sb-font);
+  padding-bottom: 10px;
+}
+.qGJMO0uQwngYsOvMwgGWa ._1GCZAht_W2I3Elndk5cU0- {
+  align-items: center;
+  min-height: 48px;
+  gap: 4px;
+}
+.qGJMO0uQwngYsOvMwgGWa ._1GCZAht_W2I3Elndk5cU0- ._21_CDFn4v_FolhtQzF6WRD { height: auto; min-width: 0; }
+.qGJMO0uQwngYsOvMwgGWa .nibodjvvrm86uCfnnAn4g :is(._3h-QRJGxnVOIExtHD1R0f2, img),
+.qGJMO0uQwngYsOvMwgGWa ._2EspjUGvVbAC5UqXtS_G8F { border-radius: 50%; }
+.qGJMO0uQwngYsOvMwgGWa .nibodjvvrm86uCfnnAn4g ._3h-QRJGxnVOIExtHD1R0f2 {
+  box-shadow: 0 0 0 2px var(--sb-border);
+}
+.qGJMO0uQwngYsOvMwgGWa ._4ZTzGZ5TTgFyfw1DcXLXS .nOdcT-MoOaXGePXLyPe0H {
+  color: var(--sb-text);
+  font: 800 14px/18px var(--sb-font);
+}
+.qGJMO0uQwngYsOvMwgGWa .X40qiCKsKLskkN1pEsNNT :is(._2Ri005Wg_uXDTa71kdRbcN, ._1cB0qtF0paHWWyj1XNcnbG) {
+  color: var(--sb-on-selection);
+  background: var(--sb-selection);
+  border-radius: var(--sb-pill);
+  padding-inline: 7px;
+  font: 600 12px/18px var(--sb-font);
+}
+.qGJMO0uQwngYsOvMwgGWa :is(._34gmVq6C3FNtdHqDLa3-XR, ._2svsyHbl5BVVIsPeW8HLpN, ._2EspjUGvVbAC5UqXtS_G8F) { color: var(--sb-muted); }
+.qGJMO0uQwngYsOvMwgGWa ._2EspjUGvVbAC5UqXtS_G8F { background: var(--sb-surface); }
+/* Leave room for the status inside compact friend rows. */
+@container library (max-width: 850px) {
+  ._2aor4XVOYzN1PBSREk0UbO .qGJMO0uQwngYsOvMwgGWa { padding-inline: 9px; }
+  .qGJMO0uQwngYsOvMwgGWa ._1GCZAht_W2I3Elndk5cU0- { gap: 0; }
+}
+
+.qGJMO0uQwngYsOvMwgGWa ._1GCZAht_W2I3Elndk5cU0- ._21_CDFn4v_FolhtQzF6WRD ._3sxE7F1LV2IcSX68YsH9dI {
+  color: var(--sb-muted);
+  font-family: var(--sb-font);
+}
+.qGJMO0uQwngYsOvMwgGWa ._39bm0CkBxBjJsnPpAzoZlv button.TextButton._34gmVq6C3FNtdHqDLa3-XR,
+.qGJMO0uQwngYsOvMwgGWa ._39bm0CkBxBjJsnPpAzoZlv button.TextButton._34gmVq6C3FNtdHqDLa3-XR ._2svsyHbl5BVVIsPeW8HLpN { color: var(--sb-muted); }
+.qGJMO0uQwngYsOvMwgGWa .nibodjvvrm86uCfnnAn4g ._3xUpb5DWXPFNcHHIcv-9pe {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  align-self: end;
+  margin-inline-start: -5px;
+  z-index: 1;
+}
+
+.qGJMO0uQwngYsOvMwgGWa .xlk1bGKnsOI8mxsguNaXr ._1xGH4bGLz6sI7erzB8VWff {
+  -webkit-text-fill-color: var(--sb-muted);
+  font: 600 12px/16px var(--sb-font);
+}
+body .qGJMO0uQwngYsOvMwgGWa button.TextButton { color: var(--sb-muted); opacity: 1; text-shadow: none; }
+.qGJMO0uQwngYsOvMwgGWa button.TextButton:hover { color: var(--sb-text); }
+.qGJMO0uQwngYsOvMwgGWa ._1GCZAht_W2I3Elndk5cU0- .nibodjvvrm86uCfnnAn4g { transform: scale(1); }
+.qGJMO0uQwngYsOvMwgGWa .X40qiCKsKLskkN1pEsNNT ._1GCZAht_W2I3Elndk5cU0- {
+  min-height: 53px;
+  min-width: 0;
+  container-type: inline-size;
+}
+.qGJMO0uQwngYsOvMwgGWa .X40qiCKsKLskkN1pEsNNT ._2Ri005Wg_uXDTa71kdRbcN {
+  display: block;
+  width: fit-content;
+  max-width: min(100%, 100cqi - 48px);
+  box-sizing: border-box;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  mask-image: none;
+}
+@container (max-width: 220px) {
+  .qGJMO0uQwngYsOvMwgGWa .X40qiCKsKLskkN1pEsNNT ._2Ri005Wg_uXDTa71kdRbcN {
+    padding-inline: 5px;
+    font-size: 11.5px;
+  }
+}
+._2aor4XVOYzN1PBSREk0UbO .jxCcU5aX7DFL0b4qkxrtw {
+  background: var(--sb-surface);
+  border-radius: var(--sb-card);
+}
+._2aor4XVOYzN1PBSREk0UbO .jxCcU5aX7DFL0b4qkxrtw :is(._39Y01uSRcLiDg5DneTTR0m, ._3jC8om-5Sci_dkUB-6VYiU, .uoFNFZ7Hs5cF1IjP2fvPw) { color: var(--sb-text); }
+._2aor4XVOYzN1PBSREk0UbO .jxCcU5aX7DFL0b4qkxrtw :is(.VKo9pLPbwpF3xIzL8Wnou, ._2gLHbXukQBdrIKhqEYVvOe, ._14kZVEyaz7WX57N47z4Yr1) { color: var(--sb-muted); }
+
+/* My Review, including long localized game titles. */
+body ._3ii4EUZ1oF_rrhxGNbOcXO :is(.BDa6lbTAdR4RwtqgRNUnO, ._2ID9U4dgdadY74FJ3YHhbB, ._1jdWxpdZEMzN3naR75fLCY, [role="link"]) {
+  color: var(--sb-text);
+  opacity: 1;
+  text-shadow: none;
+}
+body ._3ii4EUZ1oF_rrhxGNbOcXO .RUbAGv1s1BwO1TsvA3tnm > :is(button, [role="button"], .DialogButton):not(:disabled, [aria-disabled="true"]) {
+  background: var(--sb-action-shade), var(--sb-accent);
+  color: var(--sb-on-accent);
+  border-radius: var(--sb-pill);
+  font: 650 13px/18px var(--sb-font);
+  padding: 8px 15px;
+  height: auto;
+  white-space: normal;
+  box-shadow: var(--sb-shadow);
+  opacity: 1;
+  text-shadow: none;
+}
+body ._3ii4EUZ1oF_rrhxGNbOcXO .RUbAGv1s1BwO1TsvA3tnm > :is(button, [role="button"], .DialogButton):is(:hover, :focus-visible) {
+  outline: var(--sb-focus);
+  outline-offset: 2px;
+}
+
+/* The sidebar reuses Featured outside the progress summary. */
+body ._2aor4XVOYzN1PBSREk0UbO ._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH :is(._39Y01uSRcLiDg5DneTTR0m, ._2gLHbXukQBdrIKhqEYVvOe, .VKo9pLPbwpF3xIzL8Wnou),
+body ._2aor4XVOYzN1PBSREk0UbO ._2gISWIeEzZ9PNuAzVuMaWd ._1-H7tKj_QcGHLUbx5wVsGg,
+body ._2aor4XVOYzN1PBSREk0UbO :is(.uoFNFZ7Hs5cF1IjP2fvPw, ._1F8RyqHWE1uz9fWgUhyN59, ._3212ro0onZQImzF7Z-DBnV),
+body ._2aor4XVOYzN1PBSREk0UbO ._31ptFGGMZrSQc5BCX1e5lm :is(.TextButton, .QO0udpE4qSEcDjkVg5IwH > [role="button"]):not([aria-disabled="true"], :disabled) {
+  color: var(--sb-text);
+  -webkit-text-fill-color: currentColor;
+  opacity: 1;
+  font-weight: 500;
+  text-shadow: none;
+}
+body ._2aor4XVOYzN1PBSREk0UbO ._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH ._39Y01uSRcLiDg5DneTTR0m { font-weight: var(--sb-weight); }
+/* Steam's adaptive grid renders +N as a text box after the icons. */
+body ._2aor4XVOYzN1PBSREk0UbO [style*="--icon-size"] > :last-child:not(img, :has(img)):has(> :only-child) {
+  border-color: var(--sb-border);
+  background: var(--sb-soft);
+  border-radius: 8px;
+  color: var(--sb-text);
+  -webkit-text-fill-color: var(--sb-text);
+}
+body ._2aor4XVOYzN1PBSREk0UbO [style*="--icon-size"] > :last-child > :only-child {
+  color: var(--sb-text);
+  -webkit-text-fill-color: currentColor;
+  text-shadow: none;
+}

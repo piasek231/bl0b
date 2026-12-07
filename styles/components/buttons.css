@@ -1,0 +1,11 @@
+body button.DialogButton.Primary:enabled {
+  background: var(--sb-action-shade), var(--sb-accent);
+  color: var(--sb-on-accent);
+  border-radius: var(--sb-pill);
+  box-shadow: var(--sb-shadow);
+  font-weight: var(--sb-weight);
+}
+body button.DialogButton.Primary:enabled:hover {
+  background: var(--sb-accent);
+}
+body button.DialogButton:focus-visible { outline: var(--sb-focus); }

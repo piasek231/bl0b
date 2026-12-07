@@ -1,0 +1,10 @@
+@import "../options/dark.css";
+@import "../styles/views/web.css";
+@import "../styles/views/store.css";
+@import "../styles/views/community.css";
+@import "../styles/views/profile.css";
+
+@import "../styles/views/account.css";
+@import "../styles/motion/settings.css";
+@import "../styles/motion/web.css";
+@import "../styles/components/scrollbars.css";

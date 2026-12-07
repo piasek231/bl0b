@@ -1,0 +1,162 @@
+/* Keep row metrics intact for scrolling, compact mode and drag targets. */
+.friendsui-container body .friendsListContainer :is(.friendlistListContainer, .chatRoomListContainer) {
+  background: var(--sb-panel);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-edge);
+}
+.friendsui-container .friendsListContainer :is(.friendsListSectionTitle, .socialTabContainer .activeTab, .socialSearchContainer) {
+  background: var(--sb-raised);
+  color: var(--sb-text);
+  border-radius: var(--sb-pill);
+  box-shadow: var(--sb-shadow);
+  font-weight: var(--sb-weight);
+  text-shadow: none;
+}
+.friendsui-container .friendsListContainer .friendGroup .groupName,
+.friendsui-container .friendsListContainer .ChatRoomListGroupItem .groupNameStatusContainer .chatRoomName {
+  color: var(--sb-text);
+  font-weight: var(--sb-weight);
+  text-shadow: none;
+}
+.friendsui-container .friendsListContainer :is(.friend, .ChatRoomListGroupItem, .groupName) {
+  border-radius: var(--sb-card);
+}
+.friendsui-container .friendsListContainer :is(.friend, .ChatRoomListGroupItem, .groupName):hover {
+  background: var(--sb-hover);
+}
+.friendsui-container .friendsListContainer .ChatRoomListGroupItem.expanded { background: var(--sb-soft); }
+/* Persona labels. Steam's avatar status bars and notification badges retain their colors. */
+.friendsui-container :is(.friendsListContainer, .chatWindow, .ChatTabs) ._4ZTzGZ5TTgFyfw1DcXLXS .nOdcT-MoOaXGePXLyPe0H {
+  color: var(--sb-text);
+  font-weight: 650;
+  text-shadow: none;
+}
+.friendsui-container :is(.friendsListContainer, .chatWindow) ._3sxE7F1LV2IcSX68YsH9dI :is(._2Ri005Wg_uXDTa71kdRbcN, ._1cB0qtF0paHWWyj1XNcnbG),
+.friendsui-container .friendsListContainer :is(.groupCount, .groupCountCollapsed, .status, .ChatRoomList_Empty, .ChatRoomList_Empty a) {
+  color: var(--sb-muted);
+  text-shadow: none;
+}
+.friendsui-container .friendsListContainer .friend.ingame ._3sxE7F1LV2IcSX68YsH9dI ._1cB0qtF0paHWWyj1XNcnbG {
+  color: var(--sb-on-selection);
+  background: var(--sb-selection);
+  border-radius: var(--sb-pill);
+  padding-inline: 6px;
+  max-width: fit-content;
+}
+.friendsui-container .friendsListContainer input.friendSearchInput {
+  background: var(--sb-surface);
+  color: var(--sb-text);
+  border-radius: var(--sb-pill);
+  box-shadow: var(--sb-shadow);
+}
+.friendsui-container input.friendSearchInput::placeholder { color: var(--sb-muted); }
+.friendsui-container .friendsListContainer :is(.friendListButton, .friendSettingsButton, .NewChatGroupButton):hover {
+  background-color: var(--sb-hover);
+  border-radius: var(--sb-pill);
+}
+.friendsui-container .friendsListContainer .socialTabContainer .tabLabel { color: var(--sb-text); }
+.friendsui-container .friendsListContainer :is(.socialTabSearchContainer, .socialTabContainer, .FriendsListContent, .FriendsListChatSection) {
+  background: var(--sb-background);
+}
+.friendsui-container .friendsListContainer :is(.friendsTabButtonsContainer, .friendsListSectionTitle, .friendSettingsButton) svg {
+  fill: var(--sb-muted);
+}
+.friendsui-container .friendsListContainer .friendGroup .friend :is(._2Ri005Wg_uXDTa71kdRbcN, .status),
+.friendsui-container .friendsListContainer .currentUserContainer ._2Ri005Wg_uXDTa71kdRbcN { color: var(--sb-muted); }
+.friendsui-container .friendsListContainer .friendGroup .friend.ingame ._2Ri005Wg_uXDTa71kdRbcN:not(._1cB0qtF0paHWWyj1XNcnbG) {
+  background: var(--sb-soft);
+  border-radius: var(--sb-pill);
+  color: var(--sb-text);
+  padding-inline: 5px;
+  max-width: fit-content;
+}
+.friendsui-container body .friendsListContainer .friendGroup:is(.onlineFriends, .offlineFriends) .groupName,
+.friendsui-container body .friendsListContainer .friendGroup .groupName .groupNameLabel {
+  color: var(--sb-text);
+}
+.friendsui-container .friendsListContainer .friendGroup .groupName .groupCount,
+.friendsui-container .friendsListContainer .SteamPlayerGroupFooter :is(.count, .SteamPlayerGroupFooterLabel) {
+  color: var(--sb-muted);
+}
+.friendsui-container .friendsListContainer .friendGroup .friend:hover { background: var(--sb-hover); }
+/* Current user card. The avatar frame, status marker and drag strip stay native. */
+html.friendsui-container body .friendListHeaderContainer {
+  background: radial-gradient(ellipse at 0 90%, color-mix(in srgb, var(--sb-accent) 18%, transparent), transparent 75%), var(--sb-panel);
+  border-radius: 0 0 var(--sb-card) var(--sb-card);
+  box-shadow: var(--sb-edge);
+  margin-bottom: 5px;
+}
+html.friendsui-container .friendListHeaderContainer .currentUserContainer {
+  border-bottom: 0;
+  background: transparent;
+}
+html.friendsui-container .friendListHeaderContainer .statusHeaderGlow stop:first-child {
+  stop-color: color-mix(in srgb, var(--sb-accent) 24%, transparent);
+}
+html.friendsui-container .friendListHeaderContainer .statusHeaderGlow stop:last-child {
+  stop-color: transparent;
+}
+html.friendsui-container .friendListHeaderContainer .currentUserAvatar {
+  border-radius: 0;
+  box-shadow: 0 0 0 2px var(--sb-accent), var(--sb-shadow);
+}
+html.friendsui-container .currentUserAvatar .avatarHolder,
+html.friendsui-container .currentUserAvatar img:not(.avatarFrame) { border-radius: 0; }
+html.friendsui-container .friendsListContainer .currentUserContainer ._4ZTzGZ5TTgFyfw1DcXLXS .nOdcT-MoOaXGePXLyPe0H {
+  color: var(--sb-text);
+  font: 750 16px/20px var(--sb-font);
+}
+html.friendsui-container .friendsListContainer .currentUserContainer ._2Ri005Wg_uXDTa71kdRbcN {
+  color: var(--sb-muted);
+  font: 600 12px/16px var(--sb-font);
+}
+html.friendsui-container .friendListHeaderContainer .currentUserContainer .labelHolder svg,
+html.friendsui-container .friendsListContainer .friendsListSectionTitle svg {
+  color: var(--sb-accent);
+  fill: currentColor;
+}
+html.friendsui-container .friendsListContainer .friendsListSectionTitle {
+  margin: 0 5px 5px;
+  padding-inline: 12px;
+  border-radius: var(--sb-card);
+  background: var(--sb-raised);
+  box-sizing: border-box;
+}
+html.friendsui-container .friendsListContainer .friendGroup .groupName hr {
+  visibility: hidden;
+}
+/* Steam uses a social tab above the roster and a separate title for group chats. */
+html.friendsui-container body .friendListHeaderContainer .AvatarAndUser {
+  padding-inline-start: 14px;
+  padding-bottom: 12px;
+  gap: 4px;
+}
+html.friendsui-container body .friendsListContainer .socialTabContainer {
+  padding: 0 5px 5px;
+  box-sizing: border-box;
+}
+html.friendsui-container .friendsListContainer .socialTabContainer .activeTab {
+  background: var(--sb-raised);
+  box-shadow: var(--sb-edge);
+  border-radius: var(--sb-card);
+}
+html.friendsui-container .friendsListContainer .socialTabContainer .activeTab .tabLabel {
+  color: var(--sb-accent);
+  font-weight: 800;
+}
+html.friendsui-container .friendsListContainer .friendsTabButtonsContainer .SVGIcon_MagnifyingGlass,
+html.friendsui-container .friendsListContainer .friendsTabButtonsContainer .SVGIcon_AddFriend :is(.friendHead, .friendBody, .plusCircle) {
+  color: var(--sb-accent);
+  fill: currentColor;
+}
+html.friendsui-container .friendsListContainer .friendsTabButtonsContainer :is(.TabSearchButton, .addFriendButton):hover {
+  background: var(--sb-hover);
+  border-radius: var(--sb-pill);
+}
+
+html.friendsui-container .friendsTabButtonsContainer .TabSearchButton svg :is(path, circle, line) {
+  stroke: var(--sb-accent);
+}
+html.friendsui-container .friendsTabButtonsContainer .TabSearchButton svg path:not([fill="none"]) {
+  fill: var(--sb-accent);
+}

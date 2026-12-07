@@ -1,0 +1,178 @@
+/* Activity composer, date labels and text-only patch notes. */
+._1sZgBDTw5NH-yuVDZK1SUU ._3NofiExBJn85uwEhca2dy7 { width: 100%; }
+._1sZgBDTw5NH-yuVDZK1SUU :is(._1JlC29Ic6L-QvL-39X_d-X, ._10oyYsgiC5Hvnoieb7sHLI),
+._1sZgBDTw5NH-yuVDZK1SUU ._3x31AgESSlUqX3D4MTHv2m ._1JlC29Ic6L-QvL-39X_d-X:focus {
+  background: var(--sb-raised);
+  color: var(--sb-text);
+  border: none;
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-edge);
+  font: 600 14px/20px var(--sb-font);
+  padding-inline: 16px;
+  box-sizing: border-box;
+}
+._1sZgBDTw5NH-yuVDZK1SUU :is(._1JlC29Ic6L-QvL-39X_d-X, ._10oyYsgiC5Hvnoieb7sHLI)::placeholder {
+  color: var(--sb-muted);
+  font-style: normal;
+}
+._1sZgBDTw5NH-yuVDZK1SUU .S2Fu9HxHCA5MaCLGrN2ib ._19LfMT7PFWg2xHOqNjR99q {
+  color: var(--sb-muted);
+  font: 800 14px/20px var(--sb-font);
+  letter-spacing: .4px;
+}
+.S2Fu9HxHCA5MaCLGrN2ib ._19LfMT7PFWg2xHOqNjR99q ._3pcPRPvuGH7hEM33zLknZO { background: transparent; }
+._1sZgBDTw5NH-yuVDZK1SUU .S2Fu9HxHCA5MaCLGrN2ib .UVeN0kaD3zv1feMj_mMw5:is(._3QRf-tp5VddAF00vWY5Gn8, .fmLfuqm0Lxq5iPS5EHCAW),
+._1sZgBDTw5NH-yuVDZK1SUU .S2Fu9HxHCA5MaCLGrN2ib ._1wJJQwnV-ssGrL0xveFujy,
+._1sZgBDTw5NH-yuVDZK1SUU .S2Fu9HxHCA5MaCLGrN2ib ._1cTQlOcbPwx6RW55bVgCN {
+  background: var(--sb-raised);
+  border-radius: var(--sb-card);
+  border: 0;
+  border-image: none;
+  box-shadow: var(--sb-shadow);
+}
+._1sZgBDTw5NH-yuVDZK1SUU .S2Fu9HxHCA5MaCLGrN2ib ._1Cva_kor3lWBIoeu9cQxJq {
+  font: 800 18px/22px var(--sb-font);
+  color: var(--sb-text);
+}
+._1sZgBDTw5NH-yuVDZK1SUU .S2Fu9HxHCA5MaCLGrN2ib :is(._1ujzuoxGhLunHZQqHAqRgg, ._1WX1kNsKXbF3qneCHh4kTv, .QCKBqF2k_sRLcXJ5qQIEl, ._3ZUP3RJr6PRn6IzODoxZDx) {
+  color: var(--sb-muted);
+  font: 650 13px/17px var(--sb-font);
+}
+._1sZgBDTw5NH-yuVDZK1SUU ._1-llQnFWxBo1kyWdkDFyXp svg path { fill: var(--sb-accent); }
+._1sZgBDTw5NH-yuVDZK1SUU ._1-llQnFWxBo1kyWdkDFyXp {
+  width: 42px;
+  height: 42px;
+  margin: 0 14px 0 4px;
+}
+._1sZgBDTw5NH-yuVDZK1SUU ._1wJJQwnV-ssGrL0xveFujy:hover { background: var(--sb-hover); }
+
+/* Steam reserves space for the second column inside the feed as well. */
+.OhSdLYuggDtBcWjYP0j_9 ._1sZgBDTw5NH-yuVDZK1SUU ._3yTl3RiWfo-Itg-xp967wP {
+  max-width: 100%;
+  width: 100%;
+  color: var(--sb-text);
+}
+._1sZgBDTw5NH-yuVDZK1SUU .S2Fu9HxHCA5MaCLGrN2ib .UVeN0kaD3zv1feMj_mMw5:has(._1wJJQwnV-ssGrL0xveFujy) {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  margin-top: 0;
+}
+._1sZgBDTw5NH-yuVDZK1SUU .S2Fu9HxHCA5MaCLGrN2ib ._1wJJQwnV-ssGrL0xveFujy {
+  align-items: center;
+  padding: 10px 14px;
+}
+._1sZgBDTw5NH-yuVDZK1SUU .S2Fu9HxHCA5MaCLGrN2ib { margin-bottom: 10px; }
+
+._1sZgBDTw5NH-yuVDZK1SUU .S2Fu9HxHCA5MaCLGrN2ib ._1HZy7BvOZuPT8feUwadL4W {
+  background: var(--sb-raised);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-shadow);
+  overflow: hidden;
+}
+._1sZgBDTw5NH-yuVDZK1SUU ._1HZy7BvOZuPT8feUwadL4W ._1gljEIuhbsQpFCWuVhdKTJ {
+  color: var(--sb-text);
+  font-weight: var(--sb-weight);
+}
+._1sZgBDTw5NH-yuVDZK1SUU ._1HZy7BvOZuPT8feUwadL4W .Ru7OBQzSxqIo3jIsbtV9g,
+._1sZgBDTw5NH-yuVDZK1SUU ._1-KuQ_AiVO7Bp1ExINBgws ._3uiPsZR0JfwFCXKA_BS3FS :is(._3t5NroT-JH_vw3mOui7IAP, ._1VRbHxLijhTmcTQek51pUt) {
+  color: var(--sb-muted);
+}
+._1sZgBDTw5NH-yuVDZK1SUU ._3x31AgESSlUqX3D4MTHv2m ._1JlC29Ic6L-QvL-39X_d-X {
+  width: 100%;
+  border-radius: var(--sb-pill);
+}
+._1sZgBDTw5NH-yuVDZK1SUU ._3x31AgESSlUqX3D4MTHv2m ._1JlC29Ic6L-QvL-39X_d-X:focus-visible {
+  outline: var(--sb-focus);
+  border-radius: var(--sb-card);
+}
+/* Review prompt and post-game report. */
+body ._3LE-6w1ItIAB4CKJFCa3Od,
+body ._1OMmVJHDgNwOt0Wqn0hrf9 ._2MKO5j24KqDdD-92hH5FXi {
+  background: var(--sb-raised);
+  box-shadow: var(--sb-shadow);
+  border-radius: var(--sb-card);
+  color: var(--sb-text);
+}
+body ._3LE-6w1ItIAB4CKJFCa3Od :is(div, span, button),
+body ._1OMmVJHDgNwOt0Wqn0hrf9 :is(.P_gQ8X-yCsgXeXpP68KS0, ._3ugJ_KPVlOd9oeYm-fYC_w, ._2rFZPzLu-BjxsrVUj5lhNI, ._2rFZPzLu-BjxsrVUj5lhNI div, ._2rFZPzLu-BjxsrVUj5lhNI span) {
+  color: var(--sb-text);
+  text-shadow: none;
+}
+body ._3LE-6w1ItIAB4CKJFCa3Od button {
+  background: var(--sb-soft);
+  border-radius: var(--sb-pill);
+}
+body ._3LE-6w1ItIAB4CKJFCa3Od button:hover {
+  color: var(--sb-on-selection);
+  background: var(--sb-selection);
+}
+body ._3LE-6w1ItIAB4CKJFCa3Od ._2SAb6geDpe6toA1GaP0GjH {
+  background: transparent;
+}
+body ._3LE-6w1ItIAB4CKJFCa3Od ._2SAb6geDpe6toA1GaP0GjH :is(.My1beniJXh9pXud8rxYLK, .qX4kNo6O0M-mYntdErKSJ),
+body ._1OMmVJHDgNwOt0Wqn0hrf9 ._1iO7MC6rgUjbDf49AE6hCm :is(._1hCng1RGOB0Usr_3Uz2ZXg, ._1i7oUcMQndXEBMEQz2zZ-r, ._1rEINS_x88uR8c9xJLSb0) {
+  color: var(--sb-text);
+  text-shadow: none;
+  opacity: 1;
+}
+/* Featured updates can sit outside the timeline day container. */
+body .UVeN0kaD3zv1feMj_mMw5._3xi-HLpFVHaakihoqhQ_6C,
+body .UVeN0kaD3zv1feMj_mMw5 .NEMXhMlqXOCJwfgWlHXhT,
+body .UVeN0kaD3zv1feMj_mMw5 :is(.LibriMVXcLl1HB60ZUp78, ._1HZy7BvOZuPT8feUwadL4W) {
+  background: var(--sb-surface);
+  border-image: none;
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-shadow);
+  color: var(--sb-text);
+}
+body .UVeN0kaD3zv1feMj_mMw5._3xi-HLpFVHaakihoqhQ_6C :is(.LibriMVXcLl1HB60ZUp78, ._1HZy7BvOZuPT8feUwadL4W, .NEMXhMlqXOCJwfgWlHXhT) {
+  border-radius: 0 0 var(--sb-card) var(--sb-card);
+  box-shadow: none;
+}
+body .UVeN0kaD3zv1feMj_mMw5 ._1WdC0YUP8FT0dYWZ-QIVZL {
+  background: var(--sb-accent);
+  color: var(--sb-on-accent);
+  border-radius: var(--sb-card) var(--sb-card) 0 0;
+  text-shadow: none;
+}
+body .UVeN0kaD3zv1feMj_mMw5 :is(._2HzKE96Sc4z6KHN68gr4DS, ._3dJ4Bq6Msivz5-UIHzSEQu) :is(.ElNfQSVSKeMaOVHygQ4Nh, ._1ujzuoxGhLunHZQqHAqRgg, ._3zwBRDW1egliiT4pKYIXap, .Ru7OBQzSxqIo3jIsbtV9g),
+body .UVeN0kaD3zv1feMj_mMw5 .QCKBqF2k_sRLcXJ5qQIEl ._1t1iyV4uBG9M9tTM7rCFNu {
+  color: var(--sb-muted);
+  text-shadow: none;
+  font-weight: 500;
+}
+body .UVeN0kaD3zv1feMj_mMw5 :is(.LibriMVXcLl1HB60ZUp78, ._1HZy7BvOZuPT8feUwadL4W) :is(._3fsjzvni7TQ1NphLHM_5r3, ._1gljEIuhbsQpFCWuVhdKTJ) {
+  color: var(--sb-text);
+  text-shadow: none;
+  font-weight: 700;
+}
+body ._1OMmVJHDgNwOt0Wqn0hrf9 ._2MKO5j24KqDdD-92hH5FXi::after { box-shadow: none; }
+body ._1OMmVJHDgNwOt0Wqn0hrf9 ._2dB1oJFsqNThak1cFya2-q svg line { stroke: var(--sb-muted); }
+/* Desktop post-game items render the compact Featured component. */
+body ._1OMmVJHDgNwOt0Wqn0hrf9 ._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH :is(._39Y01uSRcLiDg5DneTTR0m, ._2gLHbXukQBdrIKhqEYVvOe, .VKo9pLPbwpF3xIzL8Wnou) {
+  color: var(--sb-text);
+  font-weight: 500;
+  text-shadow: none;
+}
+body ._1OMmVJHDgNwOt0Wqn0hrf9 ._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH ._39Y01uSRcLiDg5DneTTR0m {
+  font-weight: var(--sb-weight);
+}
+
+/* Activity and the post-game carousel mount separate achievement trees. */
+body .S2Fu9HxHCA5MaCLGrN2ib .NEMXhMlqXOCJwfgWlHXhT ._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH :is(._39Y01uSRcLiDg5DneTTR0m, ._2gLHbXukQBdrIKhqEYVvOe, .VKo9pLPbwpF3xIzL8Wnou),
+body .S2Fu9HxHCA5MaCLGrN2ib .UVeN0kaD3zv1feMj_mMw5 :is(.mOVI23WkMUOarmtr_sCGY, ._3Jcr-Z5xp4fy3VmiMJYIIl, ._2ByGWwAeLjYzi1tvvrLIJq, ._1VRbHxLijhTmcTQek51pUt, ._2RUcF1-JMRE4g9HBz6tJV8),
+body .S2Fu9HxHCA5MaCLGrN2ib .UVeN0kaD3zv1feMj_mMw5 .QCKBqF2k_sRLcXJ5qQIEl ._1t1iyV4uBG9M9tTM7rCFNu :is(a, span, .playerName) {
+  color: var(--sb-text);
+  -webkit-text-fill-color: currentColor;
+  text-shadow: none;
+  font-weight: 500;
+}
+body .S2Fu9HxHCA5MaCLGrN2ib .NEMXhMlqXOCJwfgWlHXhT ._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH ._39Y01uSRcLiDg5DneTTR0m {
+  font-weight: var(--sb-weight);
+}
+body .S2Fu9HxHCA5MaCLGrN2ib .UVeN0kaD3zv1feMj_mMw5 .QCKBqF2k_sRLcXJ5qQIEl ._1t1iyV4uBG9M9tTM7rCFNu {
+  -webkit-text-fill-color: var(--sb-text);
+}
+
+

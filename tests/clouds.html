@@ -1,0 +1,49 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../entry/main.css">
+<link rel="stylesheet" href="../colors/custom.css">
+<link rel="stylesheet" href="../colors/active.css" id="custom">
+<link rel="stylesheet" href="../options/windows.css" id="windows">
+<div class="_3Z7VQ1IMk4E3HsHvrkLNgo" style="height:82px"></div>
+<div class="_3BFcmjAaMyP6GTPwc0VyWi"><div class="_2Dd4T78PcCTUVgOtDGFY5j" style="position:relative;height:600px"><div class="_2l416KfEtI4CL0mCUEmOBw"></div></div></div>
+<div id="probe" style="color:var(--sb-on-accent);background-color:var(--sb-selection)">Bubble Gold</div>
+<pre style="position:absolute;top:110px;left:0;z-index:5;background:white;color:black;font-size:15px" id="report"></pre>
+<script src="../entry/clouds.js"></script>
+<script>
+window.onload = () => {
+  document.querySelector("#custom").disabled = true;
+  document.querySelector("#windows").disabled = true;
+  const root = document.documentElement.style;
+  const css = selector => getComputedStyle(document.querySelector(selector));
+  let previous = [];
+  const check = (label, expected, ink) => {
+    const pane=document.querySelector('._2Dd4T78PcCTUVgOtDGFY5j');
+    const bubble=getComputedStyle(pane,'::before');
+    const surfaces=[css('._3Z7VQ1IMk4E3HsHvrkLNgo').backgroundImage,getComputedStyle(pane).backgroundImage,bubble.backgroundImage,bubble.boxShadow];
+    const accent=getComputedStyle(pane).getPropertyValue('--sb-accent').trim();
+    const actual = [css('#probe').backgroundColor];
+    const active = surfaces.every((x,i)=>x!=='none' && x!==previous[i]) && bubble.content!=='none' && accent;
+    previous = surfaces;
+    const fg = css('#probe').color;
+    const ctx = document.createElement('canvas').getContext('2d');
+    ctx.fillStyle = fg; ctx.fillRect(0,0,1,1);
+    const valid = active && actual.every(c => c === expected) && ctx.getImageData(0,0,1,1).data[0] === ink;
+    document.querySelector('#report').textContent += (valid?'PASS ':'FAIL ')+label+' '+actual.join(' / ')+' '+fg+'\n';
+  };
+  root.setProperty('--motion-reduce','yes');
+  check('gold','rgb(246, 191, 88)',17);
+  root.setProperty('--sb-clouds-accent','#b08aff');
+  document.querySelector('#custom').disabled = false;
+  
+  check('custom','rgb(176, 138, 255)',17);
+  root.setProperty('--SystemAccentColor','#001133');
+  document.querySelector('#windows').disabled = false;
+  
+  check('system dark','rgb(0, 17, 51)',255);
+  root.setProperty('--SystemAccentColor','#42e4bf');
+  check('system bright','rgb(66, 228, 191)',0);
+  document.querySelector('#report').textContent += getComputedStyle(document.querySelector('._2Dd4T78PcCTUVgOtDGFY5j'),'::before').animationName === 'none'?'PASS reduced':'FAIL reduced';
+};
+</script>
+
+

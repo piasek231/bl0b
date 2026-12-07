@@ -1,0 +1,66 @@
+/* Steam desktop chrome. Keep OS buttons, menus and drag regions native. */
+body ._3Z7VQ1IMk4E3HsHvrkLNgo {
+  background: var(--sb-chrome);
+  box-shadow: none;
+  color: var(--sb-text);
+}
+._3Z7VQ1IMk4E3HsHvrkLNgo ._2UyOBeiSdBayaFdRa39N2O:not(._2hcblpUHuN5CYOoq6eU2y0) {
+  color: var(--sb-muted);
+  font: 600 13px var(--sb-font);
+}
+._3Z7VQ1IMk4E3HsHvrkLNgo ._2UyOBeiSdBayaFdRa39N2O:hover,
+._3Z7VQ1IMk4E3HsHvrkLNgo .bSKGlAJG2UVWTsntEJY2v:not(._2hcblpUHuN5CYOoq6eU2y0) {
+  color: var(--sb-text);
+}
+._3Z7VQ1IMk4E3HsHvrkLNgo .bSKGlAJG2UVWTsntEJY2v:not(._2hcblpUHuN5CYOoq6eU2y0) {
+  font-size: 17px;
+  font-weight: 800;
+}
+._3Z7VQ1IMk4E3HsHvrkLNgo .GG9wVQz6PLlhGHlJyZh4E { fill: var(--sb-text); }
+body ._3Z7VQ1IMk4E3HsHvrkLNgo ._3Z3ohQ8-1NKnCZkbS6fvy {
+  height: 42px;
+  padding-bottom: 6px;
+  background: transparent;
+}
+._3Z3ohQ8-1NKnCZkbS6fvy ._2D64jIEK7wpUR_NlObDW76 ._7AlhCx3XGzBeIrQaCneUD:not(._2cO0HdvLEGAdhosLekWsmo) ._19axKcqYRuaJ8vdYKYmtTQ {
+  padding: 5px clamp(9px, 1vw, 19px);
+  font-weight: 800;
+  letter-spacing: .1px;
+}
+body ._3vCzSrrXZzZjVJFZNg9SGu {
+  box-shadow: var(--sb-edge);
+  font: 600 13px var(--sb-font);
+}
+._3vCzSrrXZzZjVJFZNg9SGu :is(._2foCkpRXhqq0UGVE50BWqj, ._1TdaAqMFadi0UTqilrkelR) {
+  padding: 0 14px;
+  height: 34px;
+  border-radius: var(--sb-pill);
+  background: var(--sb-raised);
+  box-shadow: var(--sb-shadow);
+}
+._3vCzSrrXZzZjVJFZNg9SGu :is(._2foCkpRXhqq0UGVE50BWqj, ._1TdaAqMFadi0UTqilrkelR):hover {
+  background: var(--sb-hover);
+}
+._3vCzSrrXZzZjVJFZNg9SGu ._3OhUxFVlQYr9W5ThxstR8k { font: 600 13px var(--sb-font); }
+._3vCzSrrXZzZjVJFZNg9SGu ._1KrJ3sFAqPBN9mfpaNTU5F { color: var(--sb-muted); }
+
+._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm ._3yD46y5pd3zOGR7CzKs0mC {
+  background: var(--sb-raised);
+  color: var(--sb-text);
+  box-shadow: var(--sb-shadow);
+  border-radius: 14px;
+}
+._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm ._11phBiBefcVQdzrnrezkKa { color: var(--sb-text); font-weight: 700; }
+._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm .RtSv39ZoBOySnb8XQ5hJf._3L1c8C0o_xXzPy26aoLBFd {
+  background: var(--sb-accent);
+  color: var(--sb-on-accent);
+}
+body ._3WJCt_OkjPA6npxOtguSt5, body .RGNMWtyj73_-WdhflrmuY:has(._3xRRJfD2xy95i9NhJxLTp0) {
+  background: var(--sb-background);
+}
+
+body .RGNMWtyj73_-WdhflrmuY._3WJCt_OkjPA6npxOtguSt5 ._2CmrnGY-Amtd83ScJkFvx2 {
+  background: var(--sb-background);
+  box-shadow: none;
+  height: 6px;
+}

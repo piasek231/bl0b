@@ -1,0 +1,30 @@
+@scope (html) to (body.profile_page:has(.profile_header_bg_texture, .profile_content)) {
+  @media (prefers-reduced-motion: no-preference) {
+    @container style(--motion-enabled: yes) and style(--motion-reduce: no) {
+      :is(.blotter_eventsblock, .friend_block_v2, .group_block, .badge_row, .recent_game, .games_list_tab, .search_result_row, .apphub_Card, .profile_customization, .itemHolder .item, .btn_medium, .btn_small) {
+        transition: background-color 150ms, color 150ms, box-shadow 180ms, translate 200ms var(--motion-ease), scale 180ms var(--motion-ease);
+      }
+      :is(.friend_block_v2, .group_block, .badge_row, .recent_game, .games_list_tab, .apphub_Card, .btn_medium, .btn_small):hover {
+        translate: 0 -2px;
+      }
+      :is(.btn_medium, .btn_small, .games_list_tab):active { scale: .97; translate: 0 0; transition-duration: 80ms; }
+      @container style(--motion-glow: yes) {
+        :is(.friend_block_v2, .recent_game, .games_list_tab):hover { box-shadow: var(--sb-shadow), 0 0 0 1px var(--sb-selection); }
+      }
+      @container style(--motion-pages: yes) {
+        :is(.profile_content, #blotter_page, .friends_container, #mainContents_sharedfiles, .profile_badges_header, #tabcontent_inventory, .home_page_body_ctn, .apphub_background) {
+          animation: sb-fade 240ms ease-out;
+        }
+        :is(.badge_row, .group_block, .recent_game, .blotter_eventsblock):nth-child(-n+5) { animation: sb-enter 280ms ease-out backwards; }
+        :is(.badge_row, .group_block, .recent_game, .blotter_eventsblock):nth-child(2) { animation-delay: 35ms; }
+        :is(.badge_row, .group_block, .recent_game, .blotter_eventsblock):nth-child(3) { animation-delay: 70ms; }
+      }
+      @container style(--motion-shimmer: yes) {
+        :is(#inventories, .friends_container, #blotter_page) [aria-busy="true"] {
+          background: linear-gradient(110deg,var(--sb-panel) 30%,var(--sb-soft) 50%,var(--sb-panel) 70%) 0 0 / 220% 100%;
+          animation: sb-shine 1.4s linear 5;
+        }
+      }
+    }
+  }
+}

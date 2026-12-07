@@ -1,0 +1,42 @@
+@keyframes sb-tip { from { opacity: 0; translate: 0 4px; } }
+@keyframes sb-side { from { opacity: 0; translate: -6px 0; } }
+@keyframes sb-draw { from { stroke-dashoffset: 80; } to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  @container style(--motion-enabled: yes) and style(--motion-reduce: no) {
+    :is(button.DialogButton:enabled, .DialogDropDown, .contextMenuItem, .DialogInput, .DialogTextInputBase):not(.Disabled, [aria-disabled="true"]) {
+      transition: background-color 150ms, color 150ms, box-shadow 180ms, scale 260ms var(--motion-ease), translate 180ms ease-out;
+    }
+    button.DialogButton:enabled:hover { translate: 0 -1px; }
+    button.DialogButton:enabled:active, .DialogDropDown:active, .contextMenuItem:not(.disabled):active {
+      scale: .97;
+      translate: 0 0;
+      transition-duration: 80ms;
+    }
+    .contextMenuItem:not(.disabled, [aria-disabled="true"]):hover { translate: 2px 0; }
+    .DialogTextInputBase:focus, .DialogInput:focus-within { box-shadow: 0 0 0 2px var(--sb-selection); }
+    ._2bl0iQ9xigbq4Zd1NI6NZl::before { transition: opacity 150ms, background-color 150ms; }
+    ._1PQppcgkuXQAiFPar9AGi- { transition: transform 260ms var(--motion-ease), left 260ms var(--motion-ease), scale 180ms; }
+    :is(._9Ql-oVe_j8E-vsDdyVdWo:hover ._1PQppcgkuXQAiFPar9AGi-, .DialogSlider_Container:hover .DialogSlider_Grabber) { scale: 1.1; }
+    input[type="range"]:hover::-webkit-slider-thumb { scale: 1.12; }
+    :is(.DialogCheckbox, [role="checkbox"][aria-checked="true"]) svg { animation: sb-pop 200ms var(--motion-ease); }
+    :is(.DialogCheckbox, [role="checkbox"][aria-checked="true"]) svg path[stroke] {
+      stroke-dasharray: 80;
+      animation: sb-draw 260ms ease-out;
+    }
+    @container style(--motion-pages: yes) {
+      :is(.contextMenuContents, .DialogDropDownMenu, ._2EstNjFIIZm_WUSKm5Wt7n):has(.contextMenuItem) {
+        transform-origin: 50% 0;
+        animation: sb-pop 200ms var(--motion-ease);
+      }
+      :is(.contextMenuContents, [role="menu"]) [role="menu"] { animation: sb-side 180ms ease-out; }
+      .ModalPosition_Content:has(.DialogContent), .ModalDialogPopup > .DialogContent {
+        animation: sb-pop 320ms var(--motion-ease);
+      }
+      .chatModalCover, .FullModalOverlay:has(.ModalPosition_Content) { animation: sb-fade 180ms ease-out; backdrop-filter: blur(3px); }
+      :is(.ModalPosition_Content, .contextMenuContents)[aria-hidden="true"] { animation: sb-pop 110ms ease-in reverse forwards; }
+      :is([role="tooltip"], .HelperTooltip) { animation: sb-tip 160ms ease-out; }
+      .sb-tool:is(:hover,:focus-visible)::after { animation: sb-tip 160ms ease-out; }
+      .CFTLX2wIKOK3hNV-fS7_V { animation: sb-enter 240ms ease-out; }
+    }
+  }
+}

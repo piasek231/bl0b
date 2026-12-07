@@ -1,0 +1,96 @@
+/* Direct and group conversations use the same history and composer. */
+.friendsui-container body .chatWindow {
+  background: var(--sb-background);
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+}
+.friendsui-container body .chatWindow :is(.chatHeader, .chatRoomGroupNavColumn, .chatRoomMembers, .MemberListColumn, .chatRoomGroupNavFooter, .chatEntry) {
+  background: var(--sb-lift), var(--sb-panel);
+  color: var(--sb-text);
+  border-color: var(--sb-border);
+  box-shadow: var(--sb-edge);
+}
+.friendsui-container .chatWindow .chatHeaderGradient { background: transparent; }
+.friendsui-container .chatTabList ._2XZq-_f6npaQdAgeRzKIkz:not(.Yd-DsWkYiFiYwpci--Yk_, ._3oBG-wxQS7a_pEKk1hBUPx),
+.friendsui-container .chatTabSelector,
+.friendsui-container .chatTabOpenFriendsList {
+  background: var(--sb-surface);
+  color: var(--sb-text);
+  border-radius: var(--sb-card);
+}
+.friendsui-container .chatTabList ._2XZq-_f6npaQdAgeRzKIkz.Yd-DsWkYiFiYwpci--Yk_,
+.friendsui-container .chatWindow .chatRoomTextChannel.ActiveTextChannel {
+  background: var(--sb-action-shade), var(--sb-selection);
+  color: var(--sb-on-selection);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-shadow);
+}
+.friendsui-container .chatTabList .Yd-DsWkYiFiYwpci--Yk_ ._4ZTzGZ5TTgFyfw1DcXLXS .nOdcT-MoOaXGePXLyPe0H { color: var(--sb-on-selection); }
+.friendsui-container .chatWindow :is(.chatRoomGroupHeaderName, .chatRoomName, .chatRoomTextChannelName, .chatRoomVoiceChannelName, .groupName) { color: var(--sb-text); }
+.friendsui-container .chatWindow .ActiveTextChannel .chatRoomTextChannelName { color: var(--sb-on-selection); }
+.friendsui-container .chatWindow :is(.chatRoomGroupHeaderTagline, .FriendChatTimeStamp, .msg.timeDivision:not(.new_messages), .FriendChatTypingNotification, .chatRoomTextChannelsGroup, .chatRoomVoiceChannelsGroup) {
+  color: var(--sb-muted);
+  text-shadow: none;
+}
+.friendsui-container .chatWindow .ChatMessageBlock.SingletonMsg .FriendChatTimeStamp { background: var(--sb-background); }
+.friendsui-container .chatWindow .msg:not(.ChatMessageErrorSending, .serverMsg, .ChatMsgSlashEmote) .msgText:not(.MessageFromBlockedUser) {
+  color: var(--sb-text);
+  text-shadow: none;
+}
+.friendsui-container .chatWindow .msg a:not(.bb_removedlink) {
+  color: var(--sb-text);
+  text-decoration: underline;
+  text-decoration-color: var(--sb-accent);
+}
+.friendsui-container .chatWindow .ChatMessageBlock:hover {
+  background-color: var(--sb-soft);
+  border-radius: 10px;
+}
+/* Steam chatEntryControls, chatTextarea and chatSubmitButton. */
+.friendsui-container .chatWindow .chatEntry ._3Ule3rolhZJiBN4yNNtk1s {
+  background: var(--sb-raised);
+  color: var(--sb-text);
+  box-shadow: var(--sb-shadow);
+  border-radius: var(--sb-card);
+}
+.friendsui-container .chatWindow .chatEntry ._113iuw_HlE_qSgt9cGWCSv {
+  background: transparent;
+  color: var(--sb-text);
+  caret-color: var(--sb-text);
+  font-family: var(--sb-font);
+  border-radius: var(--sb-card);
+}
+.friendsui-container .chatWindow .chatEntry ._113iuw_HlE_qSgt9cGWCSv::placeholder { color: var(--sb-muted); }
+.friendsui-container .chatWindow .chatEntry .RVIs84dAE6wHcjH9tkinc:not(.jaQN2IyN4P8LZXJ6P11qy, :disabled) {
+  color: var(--sb-on-accent);
+  background: var(--sb-action-shade), var(--sb-accent);
+  border-radius: var(--sb-pill);
+}
+.friendsui-container .chatWindow .chatEntry ._2WfNoLBdfKwyutA6ho4aSH {
+  border-radius: var(--sb-pill);
+  background: var(--sb-surface);
+  box-shadow: var(--sb-shadow);
+}
+.friendsui-container .chatWindow .chatEntry .RVIs84dAE6wHcjH9tkinc {
+  border-radius: var(--sb-pill);
+  border-color: transparent;
+  background-color: var(--sb-surface);
+  color: var(--sb-muted);
+}
+.friendsui-container .chatWindow .chatEntry .RVIs84dAE6wHcjH9tkinc:is(.Aupswi7-c-w3XwNO5cp2i, ._3zOBeq5W4cNK3lRz_7aroW) {
+  background: var(--sb-surface);
+  color: var(--sb-text);
+}
+.friendsui-container .chatWindow .chatEntry .RVIs84dAE6wHcjH9tkinc svg { fill: currentColor; }
+.friendsui-container .chatWindow .inviteAnotherFriendButton,
+.friendsui-container .chatWindow .ChatMessageEntryVoice:not(.Active, .Disabled) {
+  background-color: var(--sb-surface);
+  color: var(--sb-muted);
+  box-shadow: var(--sb-shadow);
+  border-radius: var(--sb-pill);
+}
+.friendsui-container .chatWindow .inviteAnotherFriendButton svg { fill: var(--sb-muted); }
+.friendsui-container .chatWindow .ChatMessageEntryVoice:not(.Active, .Disabled) .VoiceControlPanelButton {
+  background-color: var(--sb-surface);
+  border-radius: var(--sb-pill);
+}

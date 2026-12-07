@@ -1,0 +1,69 @@
+/* Desktop contextMenuContents, contextMenuItem and ContextMenuSeparator. */
+html body .PP7LM0Ow1K5qkR8WElLpt:has(.contextMenuItem),
+html body ._2EstNjFIIZm_WUSKm5Wt7n:has(.contextMenuItem),
+:is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) [role="menu"],
+:is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) .friendsContextMenu {
+  background: var(--sb-lift), var(--sb-panel);
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+  border-radius: 14px;
+  box-shadow: var(--sb-shadow), inset 0 0 0 1px var(--sb-border);
+}
+:is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) .contextMenuSectionContent { color: var(--sb-text); }
+:is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) .contextMenuItem,
+:is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) ._1n7Wloe5jZ6fSuvV18NNWI {
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+  font-weight: 600;
+  text-shadow: none;
+  border-color: transparent;
+  border-radius: 9px;
+}
+:is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) .contextMenuItem:is(.disabled, [aria-disabled="true"]),
+:is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) :is(.contextMenuLabel, ._2Bb4JC5n6anf32WgmTfeMP) { color: var(--sb-muted); }
+:is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) .contextMenuItem:not(.disabled, [aria-disabled="true"]):is(:hover, :focus-visible, ._18z-3vkWndCBO5WJgFldRK, [aria-expanded="true"]) {
+  background: var(--sb-action-shade), var(--sb-selection);
+  color: var(--sb-on-selection);
+}
+:is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) .WUOrULWKkGLl3ZUQdDXg8 + .contextMenuItem._1n7Wloe5jZ6fSuvV18NNWI { border-top-color: transparent; }
+:is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) :is(.WUOrULWKkGLl3ZUQdDXg8, .contextMenuItemHR, [role="separator"]) {
+  border-color: var(--sb-border);
+  background-color: var(--sb-border);
+}
+/* Match the primary action to the library accent. */
+html.MillenniumWindow_MainSteamWindow ._2EstNjFIIZm_WUSKm5Wt7n .contextMenuItem:has(svg):first-child:not(.disabled):not(:hover) {
+  color: var(--sb-on-accent);
+  background: var(--sb-action-shade), var(--sb-accent);
+}
+body ._2EstNjFIIZm_WUSKm5Wt7n .contextMenuItem svg { color: inherit; }
+
+/* Windows clips the native surface. Match its edge and keep a themed
+   fallback if the client does not support native rounding. */
+html:has(> body.ContextMenuPopupBody),
+html._14wqdluDeDnnEcg3OSLEmd { background: var(--sb-panel); }
+
+html._14wqdluDeDnnEcg3OSLEmd body,
+html body.ContextMenuPopupBody,
+html body.ContextMenuPopupBody #popup_target,
+html body.ContextMenuPopupBody :is(.contextMenu, .PP7LM0Ow1K5qkR8WElLpt):has(.contextMenuItem),
+body.DesktopUI .PP7LM0Ow1K5qkR8WElLpt:has(.contextMenuItem) {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+html body.ContextMenuPopupBody :is(.MenuPopup, ._2EstNjFIIZm_WUSKm5Wt7n):has(.contextMenuItem) {
+  background: var(--sb-lift), var(--sb-panel);
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px var(--sb-border);
+  padding: 4px;
+}
+html body.ContextMenuPopupBody .contextMenuItem:not(.disabled) {
+  font-family: var(--sb-font);
+  font-weight: 600;
+  border-radius: 9px;
+  text-shadow: none;
+}
+html body.ContextMenuPopupBody .contextMenuItem:not(.disabled):is(:hover, :focus-visible, .Focus) {
+  background: var(--sb-selection);
+  color: var(--sb-on-selection);
+}

@@ -1,0 +1,126 @@
+/* Preserve separate hit targets for the main action and streaming menu. */
+._2l416KfEtI4CL0mCUEmOBw ._3Yf8b2v5oOD8Wqsxu04ar ._3fLo166MlaNqP8r8tTyRz,
+._2L3s2nzh7yCnNESfI5_dN1 ._3Yf8b2v5oOD8Wqsxu04ar ._3fLo166MlaNqP8r8tTyRz {
+  background: var(--sb-raised);
+  color: var(--sb-text);
+  box-shadow: var(--sb-shadow);
+  border-radius: var(--sb-panel-radius) var(--sb-panel-radius) 0 0;
+  font-family: var(--sb-font);
+}
+._2l416KfEtI4CL0mCUEmOBw ._27RcNu8aXKBpYkHcNNrt-X { margin-top: -16px; }
+._2l416KfEtI4CL0mCUEmOBw ._3fLo166MlaNqP8r8tTyRz ._3Y87YQY56ZCOqhgcZFaDc5 { padding: 13px 17px 10px; }
+._3fLo166MlaNqP8r8tTyRz ._1FnJ6dPuknQFQ2RTpKTI16:not(._20gjC_5pJucg8Ru-nbg_Wm) {
+  border-radius: var(--sb-pill);
+  box-shadow: var(--sb-shadow);
+}
+._3fLo166MlaNqP8r8tTyRz ._1FnJ6dPuknQFQ2RTpKTI16:not(._1Pb6PMh_3L5p5NzuUz0Pp9) ._2AzIX5kl9k6JnxLfR5H4kX {
+  background: var(--sb-action-shade), var(--sb-accent);
+  color: var(--sb-on-accent);
+  border-radius: var(--sb-pill);
+}
+._3fLo166MlaNqP8r8tTyRz ._1FnJ6dPuknQFQ2RTpKTI16:not(._1Pb6PMh_3L5p5NzuUz0Pp9) ._2AzIX5kl9k6JnxLfR5H4kX:hover {
+  background: var(--sb-accent);
+}
+._3fLo166MlaNqP8r8tTyRz ._1FnJ6dPuknQFQ2RTpKTI16._1hhB2Wf7iExA15zh_lDQ_y ._3ydigb6zZAjJ0JCDgHwSYA {
+  border-radius: var(--sb-pill) 0 0 var(--sb-pill);
+}
+._3fLo166MlaNqP8r8tTyRz ._1FnJ6dPuknQFQ2RTpKTI16._1hhB2Wf7iExA15zh_lDQ_y ._2q-gZ3XJzlvSGHSF-GvSmi {
+  border-radius: 0 var(--sb-pill) var(--sb-pill) 0;
+  box-shadow: inset 1px 0 rgb(255 255 255 / 20%);
+}
+._3fLo166MlaNqP8r8tTyRz ._3ydigb6zZAjJ0JCDgHwSYA ._33cnXIqTRgRr49_FNXIHj6 {
+  font-family: var(--sb-font);
+  font-weight: 800;
+  color: var(--sb-on-accent);
+}
+._3fLo166MlaNqP8r8tTyRz ._1kiZKVbDe-9Ikootk57kpA { border-inline-start: 1px solid var(--sb-border); border-radius: 0; }
+._3fLo166MlaNqP8r8tTyRz ._34lrt5-Fc3usZU6trA1P0- {
+  font: 800 12px/16px var(--sb-font);
+  letter-spacing: .1px;
+  color: var(--sb-text);
+}
+._3fLo166MlaNqP8r8tTyRz :is(._2TYVGoD27ZMfjRirKQNLfk, ._1nfJNsQjTOXSQQyFahGnRi, ._1tIg-QIrwMNtCm7NcYADyi) {
+  color: var(--sb-muted);
+  font-weight: 600;
+}
+._3fLo166MlaNqP8r8tTyRz ._3qDWQGB0rtwM3qpXTb11Q- {
+  border-radius: 50%;
+  background: var(--sb-raised);
+  box-shadow: var(--sb-shadow);
+}
+._3fLo166MlaNqP8r8tTyRz ._3qDWQGB0rtwM3qpXTb11Q-:hover { background: var(--sb-hover); }
+._3fLo166MlaNqP8r8tTyRz ._3qDWQGB0rtwM3qpXTb11Q- svg { fill: var(--sb-accent); color: var(--sb-accent); }
+._2l416KfEtI4CL0mCUEmOBw ._3-V8vjmrwuJM6Ws3tsjFJj {
+  background: var(--sb-surface);
+  border-radius: 0 0 var(--sb-panel-radius) var(--sb-panel-radius);
+  box-shadow: 0 5px 7px rgb(0 22 44 / 14%);
+  padding: 0 5px 4px;
+}
+._2l416KfEtI4CL0mCUEmOBw ._3-V8vjmrwuJM6Ws3tsjFJj ._31ptFGGMZrSQc5BCX1e5lm {
+  margin: 0 10px;
+  border-top: 1px solid var(--sb-border);
+}
+._3-V8vjmrwuJM6Ws3tsjFJj .DY4_wSF8h9T5o46hO5I9V ._1b6LYWVijW-9E4YV0keDWZ:not(.MlIXKunKl2551UUqz4gtF) ._2sNDjgK9EWiPLdNGkjun-w {
+  font: 650 13px var(--sb-font);
+  color: var(--sb-text);
+}
+._3-V8vjmrwuJM6Ws3tsjFJj .DY4_wSF8h9T5o46hO5I9V ._1b6LYWVijW-9E4YV0keDWZ:hover {
+  border-radius: var(--sb-pill);
+  background: var(--sb-hover);
+}
+
+._2l416KfEtI4CL0mCUEmOBw ._3-V8vjmrwuJM6Ws3tsjFJj ._1bIMOmWaxKrMdVMWU21ku { fill: var(--sb-muted); stroke: var(--sb-muted); }
+._2l416KfEtI4CL0mCUEmOBw ._3-V8vjmrwuJM6Ws3tsjFJj ._7k4qmaN8SUMvv6u-L81uk { padding-inline-end: 5px; margin-inline-end: 3px; }
+._2l416KfEtI4CL0mCUEmOBw ._3-V8vjmrwuJM6Ws3tsjFJj ._1b6LYWVijW-9E4YV0keDWZ { padding-inline: 7px; }
+@container library (min-width: 950px) and (max-width: 1190px) {
+  ._3fLo166MlaNqP8r8tTyRz ._1FnJ6dPuknQFQ2RTpKTI16._1hhB2Wf7iExA15zh_lDQ_y { min-width: 156px; }
+  ._3fLo166MlaNqP8r8tTyRz ._3ydigb6zZAjJ0JCDgHwSYA ._33cnXIqTRgRr49_FNXIHj6 { font-size: 17px; }
+  ._3fLo166MlaNqP8r8tTyRz ._1mDAVT4sTzFRwJtlKCw2Ws ._1kiZKVbDe-9Ikootk57kpA { margin-inline: 1px; padding-inline: 3px; }
+  ._3fLo166MlaNqP8r8tTyRz ._1kiZKVbDe-9Ikootk57kpA ._1tIg-QIrwMNtCm7NcYADyi { width: 21px; height: 21px; }
+  ._3fLo166MlaNqP8r8tTyRz ._34lrt5-Fc3usZU6trA1P0- { font-size: 11px; }
+  ._3fLo166MlaNqP8r8tTyRz ._1EAxK56o5a9Nieu5HYkJ4k { margin-inline-start: 4px; }
+  ._3fLo166MlaNqP8r8tTyRz ._3qDWQGB0rtwM3qpXTb11Q- { margin-inline-end: 5px; }
+  ._2l416KfEtI4CL0mCUEmOBw ._3-V8vjmrwuJM6Ws3tsjFJj ._1b6LYWVijW-9E4YV0keDWZ { padding-inline: 4px; }
+}
+
+/* The floating version shares the outer element with the sticky container. */
+body ._2L3s2nzh7yCnNESfI5_dN1 ._3fLo166MlaNqP8r8tTyRz {
+  background: var(--sb-raised);
+  box-shadow: var(--sb-shadow);
+  color: var(--sb-text);
+  border-radius: 0 0 var(--sb-card) var(--sb-card);
+}
+body ._2L3s2nzh7yCnNESfI5_dN1 ._3fLo166MlaNqP8r8tTyRz ._3rpUkswF6xc_ste4Ros_xM { color: var(--sb-text); }
+._2l416KfEtI4CL0mCUEmOBw ._3fLo166MlaNqP8r8tTyRz ._1FnJ6dPuknQFQ2RTpKTI16._1hhB2Wf7iExA15zh_lDQ_y ._2q-gZ3XJzlvSGHSF-GvSmi {
+  margin-inline-start: 0;
+  border-inline-start: 1px solid rgb(255 255 255 / 22%);
+}
+._2l416KfEtI4CL0mCUEmOBw ._3fLo166MlaNqP8r8tTyRz ._1FnJ6dPuknQFQ2RTpKTI16:not(._1Pb6PMh_3L5p5NzuUz0Pp9) ._2AzIX5kl9k6JnxLfR5H4kX {
+  background: var(--sb-action-shade), var(--sb-accent);
+}
+._2l416KfEtI4CL0mCUEmOBw ._3fLo166MlaNqP8r8tTyRz ._1FnJ6dPuknQFQ2RTpKTI16:not(._1Pb6PMh_3L5p5NzuUz0Pp9) ._2AzIX5kl9k6JnxLfR5H4kX:hover {
+  background: var(--sb-accent);
+}
+
+/* Steam sets strokes on the individual SVG shapes. */
+._3fLo166MlaNqP8r8tTyRz ._1aKegVl9_lSdNAyWYZQlr9 :is(._1GZdosVXnfrf69yU8DWASl, ._1UXbBdCvbg9tyZhc4owO4W) svg :is(polyline, path, circle),
+._3fLo166MlaNqP8r8tTyRz ._3qDWQGB0rtwM3qpXTb11Q- svg polyline {
+  stroke: var(--sb-muted);
+}
+._3fLo166MlaNqP8r8tTyRz ._1aKegVl9_lSdNAyWYZQlr9 :is(._1GZdosVXnfrf69yU8DWASl, ._1UXbBdCvbg9tyZhc4owO4W) svg circle {
+  fill: none;
+}
+._3xRRJfD2xy95i9NhJxLTp0 ._1J21tLst5SEhBPkVRT53UV div {
+  color: var(--sb-on-accent);
+  background: var(--sb-accent);
+  border-radius: var(--sb-card) var(--sb-card) 0 0;
+  box-shadow: var(--sb-shadow);
+}
+/* Keep the glyphs legible on bright action buttons. */
+._3fLo166MlaNqP8r8tTyRz ._1FnJ6dPuknQFQ2RTpKTI16:not(._1Pb6PMh_3L5p5NzuUz0Pp9) ._2AzIX5kl9k6JnxLfR5H4kX svg,
+._3fLo166MlaNqP8r8tTyRz ._2AzIX5kl9k6JnxLfR5H4kX svg :is(path, polygon):not([fill="none"]) {
+  fill: var(--sb-on-accent);
+  color: var(--sb-on-accent);
+}
+._3fLo166MlaNqP8r8tTyRz ._2AzIX5kl9k6JnxLfR5H4kX svg :is(line, polyline) { stroke: var(--sb-on-accent); }
+._3fLo166MlaNqP8r8tTyRz ._3qDWQGB0rtwM3qpXTb11Q-._21hXW2oDD7zvNsoOaW7Yob svg path { fill: var(--sb-accent); }

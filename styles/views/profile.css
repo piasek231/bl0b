@@ -1,0 +1,113 @@
+@container style(--clouds-profile: yes) {
+  body.profile_page:has(.profile_header_bg_texture, .profile_content) {
+    background-color: var(--sb-background);
+    font-family: var(--sb-font);
+  }
+  body.profile_page .profile_content :is(a, button, input, textarea):focus-visible { outline: var(--sb-focus); }
+  /* Keep profile art, video, frame, level ring and badge images owned by Steam. */
+  body.profile_page.responsive_page:has(.profile_header_bg_texture) {
+    --gradient-background: var(--sb-panel);
+    --gradient-background-left: var(--sb-soft);
+    --gradient-background-right: transparent;
+    --color-showcase-header: var(--sb-surface);
+    --gradient-showcase-header-left: var(--sb-soft);
+    --btn-background: var(--sb-surface);
+    --btn-background-hover: var(--sb-hover);
+    --btn-outline: var(--sb-border);
+  }
+  body.profile_page .profile_header_bg .profile_header_bg_texture {
+    background: var(--sb-lift), color-mix(in srgb, var(--sb-chrome) 94%, transparent);
+    border-radius: var(--sb-panel-radius) var(--sb-panel-radius) 0 0;
+    color: var(--sb-text);
+  }
+  body.profile_page .responsive_page_template_content .profile_content {
+    background: color-mix(in srgb, var(--sb-background) 95%, transparent);
+    border-radius: 0 0 var(--sb-panel-radius) var(--sb-panel-radius);
+    color: var(--sb-text);
+  }
+  body.profile_page .profile_header :is(.actual_persona_name, .persona_name, .persona_level, .persona_level_btn, .favorite_badge_description, .favorite_badge_description .name, .profile_summary, .profile_summary a, .profile_summary_footer a),
+  body.profile_page .profile_content :is(.profile_count_link, .count_link_label, .profile_group a, .profile_in_game_header, .profile_customization_header, .showcase_item_detail_title, .showcase_item_detail_title a, h2, .game_name a, .recentgame_quicklinks, .recentgame_quicklinks a, .commentthread_header, .commentthread_header a, .commentthread_comment_text) {
+    color: var(--sb-text);
+    text-shadow: none;
+  }
+  body.profile_page .profile_header .actual_persona_name {
+    font-family: var(--sb-font);
+    font-weight: var(--sb-weight);
+  }
+  body.profile_page .profile_header :is(.header_real_name, .header_location, .header_real_name bdi),
+  body.profile_page .profile_content :is(.profile_count_link_total, .profile_group_membercount, .game_info_details, .friendSmallText, .commentthread_comment_timestamp, .game_info_stats, .showcase_stat .label) {
+    color: var(--sb-muted);
+    text-shadow: none;
+  }
+  body.profile_page .profile_header .profile_header_badge,
+  body.profile_page .profile_content :is(.profile_rightcol, .profile_customization, .profile_comment_area, .recent_games) {
+    background: var(--sb-lift), var(--sb-panel);
+    color: var(--sb-text);
+    border-radius: var(--sb-card);
+    box-shadow: var(--sb-shadow);
+  }
+  body.profile_page .profile_content .profile_customization_area .profile_customization.customization_edit.none_selected {
+    background: var(--sb-panel);
+    border-color: var(--sb-border);
+    color: var(--sb-text);
+  }
+  body.profile_page .profile_content :is(.profile_leftcol_header, .profile_customization_header, .commentthread_header, .recent_game, .showcase_content_bg) {
+    background: var(--sb-raised);
+    color: var(--sb-text);
+    border-radius: 14px;
+    box-shadow: var(--sb-edge);
+  }
+  body.profile_page .profile_content :is(.profile_leftcol_header h2, .profile_customization_header, .game_name a, .profile_count_link .count_link_label) {
+    font-family: var(--sb-font);
+    font-weight: var(--sb-weight);
+  }
+  body.profile_page .profile_content .recent_game .game_info_stats {
+    background: var(--sb-soft);
+    color: var(--sb-text);
+    border-radius: 12px;
+  }
+  body.profile_page .recent_game .game_info_cap img { border-radius: 10px; }
+  body.profile_page .profile_header .btn_profile_action:not(.btn_profile_action_disabled) {
+    background: var(--sb-action-shade), var(--sb-accent);
+    color: var(--sb-on-accent);
+    box-shadow: var(--sb-shadow);
+    border-radius: var(--sb-pill);
+  }
+  body.profile_page .profile_header .btn_profile_action:not(.btn_profile_action_disabled) > span {
+    color: var(--sb-on-accent);
+    border-radius: inherit;
+    background: transparent;
+  }
+  body.profile_page .profile_content .profile_rightcol :is(.friendBlockContent, .profile_group, .profile_count_link a) { color: var(--sb-text); }
+  body.profile_page .profile_content .profile_rightcol :is(.friendBlock, .profile_group, .profile_count_link):hover {
+    background: var(--sb-hover);
+    border-radius: 10px;
+  }
+  body.profile_page .profile_content .commentthread_comment {
+    border-radius: 12px;
+    color: var(--sb-text);
+  }
+  body.profile_page .profile_content .commentthread_comment:hover { background: var(--sb-hover); }
+  body.profile_page .profile_content .commentthread_comment_text a { color: var(--sb-text); text-decoration: underline; }
+  body.profile_page .responsive_page_template_content .friendPlayerLevel .friendPlayerLevelNum,
+  body.profile_page .profile_content .recent_game .game_info_stats :is(a, .whiteLink, .game_info_achievement_summary, .num_rare),
+  body.profile_page .profile_content .profile_comment_area :is(.commentthread_author_link, .commentthread_comment_author a, .commentthread_pagelinks a, .commentthread_entry_quotebox textarea, .commentthread_entry_quotebox_quote) {
+    color: var(--sb-text);
+    text-shadow: none;
+  }
+  body.profile_page .profile_content .profile_comment_area .commentthread_entry {
+    background: var(--sb-soft);
+    border-radius: var(--sb-card);
+  }
+  body.profile_page .profile_content .profile_comment_area .commentthread_entry_quotebox {
+    background: var(--sb-surface);
+    border-color: var(--sb-border);
+    border-radius: var(--sb-card);
+  }
+  body.profile_page .profile_content .profile_comment_area textarea::placeholder { color: var(--sb-muted); }
+  body.profile_page .profile_content .recent_game .achievement_progress_bar_ctn {
+    background: var(--sb-panel);
+    border-color: var(--sb-border);
+    border-radius: var(--sb-pill);
+  }
+}

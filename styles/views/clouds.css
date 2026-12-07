@@ -1,0 +1,69 @@
+/* Bubble Gold. The two gradients are static, including during the morph. */
+body ._3Z7VQ1IMk4E3HsHvrkLNgo {
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(to bottom,
+    color-mix(in srgb, var(--sb-accent) 27%, transparent),
+    color-mix(in srgb, var(--sb-accent) 7%, transparent) 54%, transparent),
+    var(--sb-chrome);
+}
+body ._3xRRJfD2xy95i9NhJxLTp0,
+body ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j {
+  background: linear-gradient(to top,
+    color-mix(in srgb, var(--sb-accent) 32%, transparent),
+    color-mix(in srgb, var(--sb-accent) 10%, transparent) 13vh, transparent 32vh),
+    var(--sb-background);
+}
+._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j {
+  isolation: isolate;
+  --sb-bubble-ease: ease-in-out;
+}
+/* Keep the center relative to the whole Steam window, independent of sidebar width. */
+._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j:has(
+  ._2l416KfEtI4CL0mCUEmOBw, ._2gSXCB6PbOlMxslr8hm6dm,
+  ._2AUVZlzQq67qe3yhLZsPPB, ._2sNr7PFYcJZWNkEMCDVVPR,
+  .u1xD3KJEgksF_J_5TLZzO:not(.In4ZEtd8Fljm15SdSEGXT)
+)::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  z-index: -1;
+  pointer-events: none;
+  width: min(62.17vmin, 880px);
+  aspect-ratio: 1;
+  height: min(62.17vmin, 880px);
+  --sb-bubble-unit: min(.1087vmin, 1.538px);
+  border-radius: 57% 43% 37% 63% / 65% 40% 60% 35%;
+  transform: rotate(-7deg) skew(0deg,0deg) scale(1.03,.97);
+  background:
+    radial-gradient(ellipse 36% 32% at 72% 20%, var(--sb-accent),
+      color-mix(in srgb, var(--sb-accent) 62%, transparent) 24%, transparent 82%),
+    radial-gradient(at 32% 24%, var(--sb-surface), var(--sb-panel) 48%, var(--sb-background) 82%);
+  box-shadow:
+    inset calc(-20 * var(--sb-bubble-unit)) calc(29 * var(--sb-bubble-unit)) calc(44 * var(--sb-bubble-unit)) var(--sb-accent),
+    inset calc(26 * var(--sb-bubble-unit)) calc(-43 * var(--sb-bubble-unit)) calc(76 * var(--sb-bubble-unit)) #000b,
+    0 calc(24 * var(--sb-bubble-unit)) calc(135 * var(--sb-bubble-unit)) color-mix(in srgb, var(--sb-accent) 11%, transparent);
+}
+/* Keep the shaded shape cached. Only deform its transform. */
+@keyframes sb-bubble-morph {
+  0%, 100% { transform: rotate(-7deg) skew(0deg,0deg) scale(1.03,.97); }
+  25% { transform: translate(2.45%,-2.8%) rotate(9deg) skew(-7deg,2deg) scale(.94,1.06); }
+  50% { transform: translate(-1.4%,1.57%) rotate(15deg) skew(5deg,-3deg) scale(1.09,.92); }
+  75% { transform: translate(-2.62%,-.87%) rotate(-14deg) skew(6deg,3deg) scale(.95,1.06); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @container style(--motion-enabled: yes) and style(--motion-reduce: no) and style(--motion-clouds: yes) {
+    ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j::before {
+      animation: sb-bubble-morph 16s var(--sb-bubble-ease) infinite;
+    }
+    @container style(--motion-pages: yes) {
+      ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j::before {
+        animation-name: sb-bubble-morph, sb-fade;
+        animation-duration: 16s, 600ms;
+        animation-timing-function: var(--sb-bubble-ease), ease-out;
+        animation-iteration-count: infinite, 1;
+      }
+    }
+  }
+}

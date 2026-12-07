@@ -1,0 +1,95 @@
+/* AppDetails. Use the actual right pane as the unit of measure. */
+/* Steam draws a hairline on the page transition wrapper above the banner. */
+._2Nq6ov7A1hGcHXVOXNt_OE:has(._2l416KfEtI4CL0mCUEmOBw) {
+  border-top: 0;
+}
+body ._3BFcmjAaMyP6GTPwc0VyWi ._2l416KfEtI4CL0mCUEmOBw {
+  background: transparent;
+}
+body ._2l416KfEtI4CL0mCUEmOBw {
+  container: library / inline-size;
+  color: var(--sb-text);
+  border-radius: var(--sb-panel-radius);
+  font-family: var(--sb-font);
+}
+._2l416KfEtI4CL0mCUEmOBw ._1SvpjsckP9cPRxO6gCBHrw {
+  background: transparent;
+  padding: 9px 8px 0;
+  box-sizing: border-box;
+}
+._1SvpjsckP9cPRxO6gCBHrw ._2gZXhRmKUk68pA28-5ZmGQ {
+  border-radius: var(--sb-panel-radius);
+  overflow: hidden;
+  box-shadow: var(--sb-shadow);
+}
+._2l416KfEtI4CL0mCUEmOBw ._27RcNu8aXKBpYkHcNNrt-X ._1Qa-Aq8WFiF9584yU_1xuC,
+._2l416KfEtI4CL0mCUEmOBw ._27RcNu8aXKBpYkHcNNrt-X .Jbe--NUNw7sxbxGsMSjVa {
+  background: transparent;
+  backdrop-filter: none;
+  opacity: 0;
+  pointer-events: none;
+}
+._2l416KfEtI4CL0mCUEmOBw ._27RcNu8aXKBpYkHcNNrt-X .OhSdLYuggDtBcWjYP0j_9 {
+  background: transparent;
+  padding: 16px 4px 0;
+}
+._2l416KfEtI4CL0mCUEmOBw ._2r4TK4BAuU-J4FuF_O7v_5 {
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+}
+._2l416KfEtI4CL0mCUEmOBw ._1Q2q_tQ9_Eq8YdEHNAHS3F,
+._2l416KfEtI4CL0mCUEmOBw ._1SQ30LQnUhED7sXI79rmas,
+._2l416KfEtI4CL0mCUEmOBw ._3i0kopAostOz2IDi9HqmeN {
+  font: 800 17px/23px var(--sb-font);
+  color: var(--sb-text);
+  letter-spacing: .2px;
+}
+._2l416KfEtI4CL0mCUEmOBw ._31ptFGGMZrSQc5BCX1e5lm._3KfxIwlXEvum7FCD_AM2_t {
+  border: 0;
+  border-image: none;
+  background: var(--sb-raised);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-shadow);
+}
+/* Keep both columns in Steam's normal flow below the full-width header. */
+@container library (min-width: 950px) {
+  ._1SvpjsckP9cPRxO6gCBHrw ._2gZXhRmKUk68pA28-5ZmGQ {
+    width: 100%;
+    height: var(--sb-hero);
+  }
+  ._1SvpjsckP9cPRxO6gCBHrw ._2gZXhRmKUk68pA28-5ZmGQ > :first-child {
+    max-height: 100%;
+  }
+}
+
+/* Rounded clipping flattens Steam's 3D plane. Cancel its matching 2x scale. */
+._2l416KfEtI4CL0mCUEmOBw ._2gZXhRmKUk68pA28-5ZmGQ ._1IX7FPSY9Jb82KhBVBSkZa {
+  transform: none;
+  max-height: 100%;
+}
+._2l416KfEtI4CL0mCUEmOBw ._2gZXhRmKUk68pA28-5ZmGQ .QlR9EFwTdUNm_J5vx54_Z,
+._2l416KfEtI4CL0mCUEmOBw ._2gZXhRmKUk68pA28-5ZmGQ .QlR9EFwTdUNm_J5vx54_Z .HNbe3eZf6H7dtJ042x1vM {
+  width: 100%;
+  height: 100%;
+  mask-image: none;
+}
+._2l416KfEtI4CL0mCUEmOBw ._2gZXhRmKUk68pA28-5ZmGQ .NZMJ6g2iVnFsOOp-lDmIP:not(._2ra4k5nFh53dvfWfZNqgir) {
+  height: var(--sb-hero);
+  max-height: 100%;
+  overflow: hidden;
+}
+._2l416KfEtI4CL0mCUEmOBw ._2gZXhRmKUk68pA28-5ZmGQ ._3NBxSLAZLbbbnul8KfDFjw {
+  max-height: 90%;
+  object-position: left center;
+}
+._2l416KfEtI4CL0mCUEmOBw ._2gZXhRmKUk68pA28-5ZmGQ .HSQWw9HUAP6jtA2OZjS-u { opacity: 0; }
+
+._2l416KfEtI4CL0mCUEmOBw ._2aor4XVOYzN1PBSREk0UbO ._38t1mljBjmJfqjpVzMT1CG {
+  color: var(--sb-text);
+  background: var(--sb-raised);
+  box-shadow: var(--sb-shadow);
+  border-radius: var(--sb-card);
+}
+._2l416KfEtI4CL0mCUEmOBw ._2aor4XVOYzN1PBSREk0UbO ._38t1mljBjmJfqjpVzMT1CG :is(._3jC8om-5Sci_dkUB-6VYiU, ._14kZVEyaz7WX57N47z4Yr1) {
+  color: var(--sb-muted);
+}

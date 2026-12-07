@@ -1,0 +1,125 @@
+/* Retain the live takeover, videos and artwork above the first carousel. */
+body.v6.responsive_page:has(.home_page_body_ctn),
+body.v6.search_page.responsive_page,
+body.v6 .home_page_body_ctn .main_content_ctn,
+body.v6 .home_page_body_ctn :is(.home_tab_section, .home_tab_bg_ctn) {
+  background: var(--sb-background);
+  color: var(--sb-text);
+}
+body.v6 .home_page_body_ctn .home_pagecontent_ctn:not(.featured_special_deals, .hero_parent_ctn) :is(.home_title, .home_section_title),
+body.v6.search_page .page_content .pageheader {
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+  font-weight: var(--sb-weight);
+  text-shadow: none;
+}
+body.v6 .home_page_body_ctn .home_title_ctn,
+body.v6 .home_page_body_ctn .home_section_subtitle { color: var(--sb-muted); }
+body.v6 .home_page_body_ctn .carousel_container .store_main_capsule {
+  background: var(--sb-lift), var(--sb-panel);
+  color: var(--sb-text);
+  border-radius: var(--sb-panel-radius);
+  box-shadow: var(--sb-shadow);
+  overflow: hidden;
+}
+body.v6 .home_page_body_ctn .store_main_capsule :is(.info, .info_ctn, .data_ctn) {
+  color: var(--sb-text);
+  background: var(--sb-panel);
+}
+body.v6 .home_page_body_ctn .store_main_capsule :is(.app_name, .app_name > div, .reason .main, .discount_final_price) {
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+  text-shadow: none;
+}
+body.v6 .home_page_body_ctn .store_main_capsule :is(.screenshots > div, .reason .additional > div) { border-radius: 10px; }
+body.v6 .home_page_body_ctn .store_main_capsule .reason .additional > div {
+  color: var(--sb-text);
+  background: var(--sb-soft);
+}
+body.v6 .home_page_body_ctn .store_main_capsule .discount_prices {
+  background: var(--sb-soft);
+  color: var(--sb-text);
+}
+body.v6 .home_page_body_ctn .store_main_capsule .discount_original_price { color: var(--sb-muted); }
+body.v6 .home_page_body_ctn .carousel_container .arrow {
+  background-color: var(--sb-accent);
+  border-radius: var(--sb-pill);
+}
+body.v6 .home_page_body_ctn :is(.home_tab_button, .home_section_button a, .tab_see_more a),
+body.v6.search_page .page_content :is(.pagebtn, .searchtag) {
+  color: var(--sb-text);
+  background: var(--sb-surface);
+  border-radius: var(--sb-pill);
+  box-shadow: var(--sb-shadow);
+}
+body.v6 .home_page_body_ctn :is(.home_tab_button .tab_content, .home_section_button a span, .tab_see_more a span) {
+  background: transparent;
+  color: inherit;
+  border-radius: inherit;
+}
+body.v6 .home_page_body_ctn .home_tab_button:is(.active, :hover, [aria-selected="true"]) {
+  color: var(--sb-on-selection);
+  background: var(--sb-action-shade), var(--sb-selection);
+}
+body.v6 .home_page_body_ctn .home_tabs_sections .tab_row_item,
+body.v6.search_page .search_results a.search_result_row {
+  background: var(--sb-raised);
+  border-color: transparent;
+  color: var(--sb-text);
+  border-radius: 12px;
+  box-shadow: var(--sb-edge);
+}
+body.v6 .home_page_body_ctn .home_tabs_sections .tab_row_item:is(:hover, .focus),
+body.v6.search_page .search_results a.search_result_row:hover { background: var(--sb-hover); }
+body.v6 .home_page_body_ctn .tab_row_item :is(.tab_item_title, .discount_final_price),
+body.v6.search_page .search_result_row :is(.title, .discount_final_price) { color: var(--sb-text); }
+body.v6 .home_page_body_ctn .tab_row_item :is(.tab_item_tags, .tab_item_release_date, .discount_original_price),
+body.v6.search_page .search_result_row :is(.search_released, .discount_original_price) { color: var(--sb-muted); }
+body.v6.search_page :is(.searchbar, .search_collapse_block, .search_collapse_block .block_content) {
+  background: var(--sb-panel);
+  border-radius: var(--sb-card);
+  color: var(--sb-text);
+}
+body.v6.search_page .search_collapse_block :is(.block_header, .tab_filter_control_label, .tab_filter_control_count) {
+  color: var(--sb-text);
+  background: transparent;
+}
+/* Game page. Keep the purchase controls, prices, review colors and age gates native. */
+body.v6.game_bg .game_page_background:has(.game_area_purchase) :is(.game_header_ctn, .game_area_purchase_game, .game_area_details_specs_ctn, .game_area_features_list_ctn) {
+  background: var(--sb-lift), var(--sb-panel);
+  color: var(--sb-text);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-shadow);
+}
+body.v6.game_bg .game_page_background .game_header_ctn :is(.game_description_snippet, .subtitle, .date, a),
+body.v6.game_bg .game_page_background .game_area_purchase_game :is(h1, h2, .game_area_purchase_platform) {
+  color: var(--sb-text);
+  text-shadow: none;
+}
+body.v6.game_bg .game_header_image_full { border-radius: var(--sb-card); }
+body.v6.game_bg .game_area_purchase_game .game_purchase_action_bg { border-radius: 10px; }
+body.v6 .home_page_body_ctn .store_main_capsule .reason .main .tags > span,
+body.v6 .home_page_body_ctn .store_main_capsule .reason .main strong {
+  background: var(--sb-soft);
+  color: var(--sb-text);
+  border-radius: 9px;
+}
+body.v6 .home_page_body_ctn .store_main_capsule :is(.game_review_summary, .topseller_title, .topseller_subtext) { color: var(--sb-text); }
+body.v6 .home_page_body_ctn .carousel_container .carousel_thumbs > div { background-color: var(--sb-border); }
+body.v6 .home_page_body_ctn .carousel_container .carousel_thumbs > div.focus { background: var(--sb-accent); }
+body.v6 #module_discounts_and_events [data-featuretarget="discounts-and-events"] {
+  background: var(--sb-lift), var(--sb-panel);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-shadow);
+}
+body.v6 #module_discounts_and_events :is(h1, h2, h3, [role="heading"]) {
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+}
+body.v6 [data-featuretarget="store-menu-v7"] input[type="text"] {
+  background: var(--sb-surface);
+  color: var(--sb-text);
+  border-radius: var(--sb-pill);
+  box-shadow: var(--sb-shadow);
+}
+body.v6 [data-featuretarget="store-menu-v7"] input[type="text"]::placeholder { color: var(--sb-muted); }

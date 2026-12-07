@@ -1,0 +1,9 @@
+body input.DialogTextInputBase,
+body textarea.DialogTextInputBase {
+  background: var(--sb-surface);
+  color: var(--sb-text);
+  border-radius: var(--sb-card);
+  box-shadow: inset 0 0 0 1px var(--sb-border);
+}
+body .DialogTextInputBase::placeholder { color: var(--sb-muted); }
+body .DialogTextInputBase:focus-visible { outline: var(--sb-focus); }

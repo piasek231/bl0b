@@ -1,0 +1,49 @@
+/* The game overview can live in a separate ModalDialogPopup. Respect pinning. */
+body :is(.C9tvuqqEXGcrkcAtHrQ_R, ._1xNredcxcE1iZp2rY7-d22):not(:is(._2OoAjT3o0Ieng7ycuy86vZ, ._35HCrHzAPB7Un9xInLe1QP)) {
+  background: var(--sb-background);
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-edge);
+}
+:is(.C9tvuqqEXGcrkcAtHrQ_R, ._1xNredcxcE1iZp2rY7-d22):not(:is(._2OoAjT3o0Ieng7ycuy86vZ, ._35HCrHzAPB7Un9xInLe1QP)) :is(._2O7tjQ9VWj5nhZ0y-pdpX2, ._3_Rt3AAxiCx7hUko83ng09) {
+  background: var(--sb-chrome);
+  color: var(--sb-text);
+  border-radius: var(--sb-card) var(--sb-card) 0 0;
+}
+:is(.C9tvuqqEXGcrkcAtHrQ_R, ._1xNredcxcE1iZp2rY7-d22):not(:is(._2OoAjT3o0Ieng7ycuy86vZ, ._35HCrHzAPB7Un9xInLe1QP)) :is(._2heIyaBp5LdaF76WpjYU4R, ._26y-DECmlfx0lc_Hv44PgC) {
+  color: var(--sb-text);
+}
+:is(.C9tvuqqEXGcrkcAtHrQ_R, ._1xNredcxcE1iZp2rY7-d22):not(:is(._2OoAjT3o0Ieng7ycuy86vZ, ._35HCrHzAPB7Un9xInLe1QP)) :is(._27m9Qbg4ShilOgwvYZWV8l, ._1xeg0ZFm1DNPKbA9uOjFlT) {
+  background: var(--sb-background);
+}
+:is(.C9tvuqqEXGcrkcAtHrQ_R, ._1xNredcxcE1iZp2rY7-d22):not(:is(._2OoAjT3o0Ieng7ycuy86vZ, ._35HCrHzAPB7Un9xInLe1QP)) :is(._27m9Qbg4ShilOgwvYZWV8l, ._1xeg0ZFm1DNPKbA9uOjFlT) :is(._1vG-vFfwpDeNStVbyo1Qy6, ._2U0q8iFEUZp8KxE3zz1C26) :is(._2wBK7MqJSrj6QCxf3357yL, ._1Q-eMJi4hHWapnM5jkXqg7) {
+  background: var(--sb-lift), var(--sb-soft);
+  border-radius: var(--sb-card) var(--sb-card) 0 0;
+}
+:is(.C9tvuqqEXGcrkcAtHrQ_R, ._1xNredcxcE1iZp2rY7-d22):not(:is(._2OoAjT3o0Ieng7ycuy86vZ, ._35HCrHzAPB7Un9xInLe1QP)) :is(._27m9Qbg4ShilOgwvYZWV8l, ._1xeg0ZFm1DNPKbA9uOjFlT) :is(._1vG-vFfwpDeNStVbyo1Qy6, ._2U0q8iFEUZp8KxE3zz1C26) :is(._2wBK7MqJSrj6QCxf3357yL, ._1Q-eMJi4hHWapnM5jkXqg7) svg {
+  color: var(--sb-muted);
+}
+:is(.C9tvuqqEXGcrkcAtHrQ_R, ._1xNredcxcE1iZp2rY7-d22):not(:is(._2OoAjT3o0Ieng7ycuy86vZ, ._35HCrHzAPB7Un9xInLe1QP)) :is(._27m9Qbg4ShilOgwvYZWV8l, ._1xeg0ZFm1DNPKbA9uOjFlT) :is(._1vG-vFfwpDeNStVbyo1Qy6, ._2U0q8iFEUZp8KxE3zz1C26) :is(._17TJ4vdOZjHL-bjbRUKzxp, ._2coMq0Gmf7ELNw1azeMkTH) :is(:is(._2OwqXw1nhBL430bsYTeEr-, ._12gDl_iArnUqJNPYbVLVxr), :is(.nzZlhFJAzKTdsKCWil0F9, ._3a1Y1FB5NkaJJ0iV5-qUbJ), :is(._3eNE5TKtDTnfNBAsCqfcP0, ._1-An2oorO8mDpzICH9p0_S)) {
+  color: var(--sb-text);
+  background: var(--sb-raised);
+  border-color: var(--sb-border);
+  border-radius: 12px;
+}
+:is(.C9tvuqqEXGcrkcAtHrQ_R, ._1xNredcxcE1iZp2rY7-d22):not(:is(._2OoAjT3o0Ieng7ycuy86vZ, ._35HCrHzAPB7Un9xInLe1QP)) :is(._27m9Qbg4ShilOgwvYZWV8l, ._1xeg0ZFm1DNPKbA9uOjFlT) :is(._1vG-vFfwpDeNStVbyo1Qy6, ._2U0q8iFEUZp8KxE3zz1C26) {
+  background: var(--sb-lift), var(--sb-panel);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-shadow);
+}
+:is(.C9tvuqqEXGcrkcAtHrQ_R, ._1xNredcxcE1iZp2rY7-d22):not(:is(._2OoAjT3o0Ieng7ycuy86vZ, ._35HCrHzAPB7Un9xInLe1QP)) :is(._27m9Qbg4ShilOgwvYZWV8l, ._1xeg0ZFm1DNPKbA9uOjFlT) :is(._1vG-vFfwpDeNStVbyo1Qy6, ._2U0q8iFEUZp8KxE3zz1C26) :is(:is(._3BbUJ3pqu6i7jyGwAMAF5a, .ktaB_F5HdyYc0X34E0mte), :is(.gK1HBk7JSxeVVDT4FEdOj, ._2y-2VLgw8KpeOlvqXRvE9m), :is(._1MjGj-PnZrDcvW3E-icWTI, .v-wg8NTsDqEEpOrtck5S6), :is(.p8bs-3zEou4ZHLLrZozzu, ._3XQU8OYiF1A4HeocnI6sdV), :is(._2wBK7MqJSrj6QCxf3357yL, ._1Q-eMJi4hHWapnM5jkXqg7)) {
+  font-family: var(--sb-font);
+  color: var(--sb-text);
+  font-weight: var(--sb-weight);
+}
+:is(.C9tvuqqEXGcrkcAtHrQ_R, ._1xNredcxcE1iZp2rY7-d22):not(:is(._2OoAjT3o0Ieng7ycuy86vZ, ._35HCrHzAPB7Un9xInLe1QP)) :is(._27m9Qbg4ShilOgwvYZWV8l, ._1xeg0ZFm1DNPKbA9uOjFlT) :is(._1vG-vFfwpDeNStVbyo1Qy6, ._2U0q8iFEUZp8KxE3zz1C26) :is(._17TJ4vdOZjHL-bjbRUKzxp, ._2coMq0Gmf7ELNw1azeMkTH) :is(:is(.I0sr90EArZw2mvxW7WgVV, ._2yGvZNxeAaVt8SbGgyGMbe), :is(._2FYqqi_n7-zSIdmORuo2T9, ._3QUfKCz0a9_Z5Cb63tcotr), :is(._2rTQlAsCnpUODQMvTAV8iY, ._2LgSP4AnrOLvSSQHg0jDe5), :is(._1g_TUEp_Z0N96bj-QwdYKO, .PfUitjFqghh6L-2558Jiw)) {
+  color: var(--sb-muted);
+}
+:is(.C9tvuqqEXGcrkcAtHrQ_R, ._1xNredcxcE1iZp2rY7-d22):not(:is(._2OoAjT3o0Ieng7ycuy86vZ, ._35HCrHzAPB7Un9xInLe1QP)) :is(._27m9Qbg4ShilOgwvYZWV8l, ._1xeg0ZFm1DNPKbA9uOjFlT) :is(._1vG-vFfwpDeNStVbyo1Qy6, ._2U0q8iFEUZp8KxE3zz1C26) :is(._17TJ4vdOZjHL-bjbRUKzxp, ._2coMq0Gmf7ELNw1azeMkTH) :is(:is(._2OwqXw1nhBL430bsYTeEr-, ._12gDl_iArnUqJNPYbVLVxr), :is(.nzZlhFJAzKTdsKCWil0F9, ._3a1Y1FB5NkaJJ0iV5-qUbJ), :is(._3eNE5TKtDTnfNBAsCqfcP0, ._1-An2oorO8mDpzICH9p0_S)):hover {
+  background: var(--sb-hover);
+  border-radius: 12px;
+}

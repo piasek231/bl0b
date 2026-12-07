@@ -1,0 +1,15 @@
+/* Keep the native window frame and resize handles. */
+html.friendsui-container:not(.HoverPopup) body :is(.friendsListContainer, .chatDialogs, .chat_main, .popup_chat_frame) {
+  font-family: var(--sb-font);
+  background: var(--sb-background);
+  color: var(--sb-text);
+}
+html.friendsui-container body :is(.friendListHeaderContainer, .friendListFooter, .titleBarContainer.ChatTabs) {
+  background: var(--sb-lift), var(--sb-chrome);
+  color: var(--sb-text);
+  border-color: var(--sb-border);
+}
+html.friendsui-container :is(.friendsListContainer, .chatWindow) :focus-visible {
+  outline: var(--sb-focus);
+  outline-offset: -2px;
+}

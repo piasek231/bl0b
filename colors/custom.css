@@ -1,0 +1,57 @@
+:root {
+  /*
+   * @name Bubble Gold - Background
+   * @description Library canvas behind the game and activity feed.
+   */
+  --sb-clouds-background: #07090C;
+  /*
+   * @name Bubble Gold - Navigation
+   * @description Background of the top and bottom bars.
+   */
+  --sb-clouds-chrome: #07090C;
+  /*
+   * @name Bubble Gold - Panels
+   * @description Game list and friends panel.
+   */
+  --sb-clouds-panel: #191F27;
+  /*
+   * @name Bubble Gold - Raised surfaces
+   * @description Action bar, update cards and controls.
+   */
+  --sb-clouds-surface: #222A34;
+  /*
+   * @name Bubble Gold - Primary text
+   * @description Game titles, headings and main labels.
+   */
+  --sb-clouds-text: #FFF9EB;
+  /*
+   * @name Bubble Gold - Secondary text
+   * @description Dates, icons and supporting information.
+   */
+  --sb-clouds-muted: #C8CDD4;
+  /*
+   * @name Bubble Gold - Borders
+   * @description Separators, outlines and scrollbars.
+   */
+  --sb-clouds-border: #414956;
+  /*
+   * @name Bubble Gold - Accent
+   * @description Buttons, selected items, the central bubble and both gradients.
+   */
+  --sb-clouds-accent: #F6BF58;
+  /*
+   * @name Bubble Gold - Text on accent
+   * @description Choose a readable color for action labels.
+   */
+  --sb-clouds-on-accent: #110E09;
+  /*
+   * @name Bubble Gold - Selection
+   * @description Optional separate color for selected items and presence badges.
+   */
+  --sb-clouds-selection: #F6BF58;
+  /*
+   * @name Bubble Gold - Text on selection
+   * @description Choose a readable color for selected items.
+   */
+  --sb-clouds-on-selection: #110E09;
+}

@@ -1,0 +1,25 @@
+/* Low priority defaults also apply before Millennium saves new conditions. */
+:where(html) {
+  --motion-enabled: yes;
+  --motion-clouds: yes;
+  --motion-startup: yes;
+  --clouds-profile: no;
+  --motion-icons: yes;
+  --motion-spring: yes;
+  --motion-pages: yes;
+  --motion-shimmer: yes;
+  --motion-glow: yes;
+  --motion-tilt: no;
+  --motion-reduce: no;
+  --motion-ease: cubic-bezier(.2,.72,.28,1);
+}
+@container style(--motion-spring: yes) {
+  body { --motion-ease: cubic-bezier(.22,1.38,.36,1); }
+}
+@keyframes sb-enter { from { opacity: 0; translate: 0 8px; } }
+@keyframes sb-fade { from { opacity: 0; } }
+@keyframes sb-pop { from { opacity: 0; scale: .95; } }
+@keyframes sb-pulse { 45% { scale: 1.13; } }
+@keyframes sb-shine { from { background-position: 160% 0; } to { background-position: -60% 0; } }
+@keyframes sb-drop { 45% { translate: 0 3px; } }
+@keyframes sb-swing { 25% { rotate: -13deg; } 60% { rotate: 9deg; } 80% { rotate: -4deg; } }
