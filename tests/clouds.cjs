@@ -19,7 +19,8 @@ const easing = vm.runInNewContext(read("entry/clouds.js")+"\n;sampledEase", {
   document:{head:{append(node){style=node;}},createElement:()=>({})}
 });
 const css = read("styles/views/clouds.css");
-assert.doesNotMatch(read("entry/clouds.js"),/setInterval|requestAnimationFrame|<svg/);
+assert.doesNotMatch(read("entry/clouds.js"),/setInterval|requestAnimationFrame|<animate/);
+assert.match(read("entry/clouds.js"),/--blob-shape/);
 assert.match(css,/sb-bubble-morph 16s/);
 assert.match(css,/linear-gradient\(to top,\s*color-mix\(in srgb, var\(--sb-accent\)/);
 assert.match(css,/linear-gradient\(to bottom,\s*color-mix\(in srgb, var\(--sb-accent\)/);

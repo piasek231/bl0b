@@ -174,5 +174,9 @@ body .S2Fu9HxHCA5MaCLGrN2ib .NEMXhMlqXOCJwfgWlHXhT ._1j_gja8bHXjiS-BeSQk8hb ._1s
 body .S2Fu9HxHCA5MaCLGrN2ib .UVeN0kaD3zv1feMj_mMw5 .QCKBqF2k_sRLcXJ5qQIEl ._1t1iyV4uBG9M9tTM7rCFNu {
   -webkit-text-fill-color: var(--sb-text);
 }
-
-
+@container library (max-width: 990px) {
+  body ._3LE-6w1ItIAB4CKJFCa3Od ._2SAb6geDpe6toA1GaP0GjH {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

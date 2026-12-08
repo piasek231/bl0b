@@ -1,4 +1,4 @@
-Aktualne wydanie opisuje [Bubble Gold 1.3](clouds.md). Poniżej znajduje się archiwum wersji 0.x.
+Aktualne wydanie opisuje [bl0b 1.4](clouds.md). Poniżej znajduje się archiwum wersji 0.x.
 
 # Soft Blue 0.9.0 · stan na 5 grudnia 2026
 

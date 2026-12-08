@@ -6,16 +6,16 @@ body ._3vCzSrrXZzZjVJFZNg9SGu.sb-hidden-bar { display: none; }
   display: grid;
   place-items: center;
   box-sizing: border-box;
-  width: 48px;
+  width: 38px;
   height: 24px;
   padding: 0;
   margin: 0;
   align-self: center;
   border: 0;
   border-radius: var(--sb-pill);
-  background: var(--sb-raised);
-  box-shadow: var(--sb-shadow);
-  color: var(--sb-accent);
+  background: transparent;
+  box-shadow: none;
+  color: var(--sb-text);
   cursor: pointer;
 }
 /* The bell has its own wrapper. Only the wrapper gets the outer gap. */
@@ -24,16 +24,16 @@ body ._3vCzSrrXZzZjVJFZNg9SGu.sb-hidden-bar { display: none; }
 }
 ._3cykd-VfN_xBxf3Qxriccm ._3mGEzzp18imtSzGPkduedi { height: 24px; align-items: center; }
 ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):not([hidden]):hover {
-  background: var(--sb-hover);
+  background: transparent;
 }
 ._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm :is(._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):not([hidden]) ._34bQcTHo5QKzuujoEyU1tm {
-  width: 16px;
-  height: 16px;
+  width: 19px;
+  height: 19px;
   color: inherit;
   fill: currentColor;
 }
 .sb-tool:focus-visible { outline: var(--sb-focus); }
-.sb-tool svg { width: 17px; height: 17px; grid-area: 1/1; fill: currentColor; }
+.sb-tool svg { width: 19px; height: 19px; grid-area: 1/1; fill: none; stroke: currentColor; stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round; }
 .sb-tool svg + svg { clip-path: inset(calc(100% - var(--progress)) 0 0); }
 .sb-tool[data-state="active"] svg { color: #239eee; }
 .sb-tool[data-state="active"] svg:first-child { opacity: .38; }
@@ -60,4 +60,9 @@ body ._3vCzSrrXZzZjVJFZNg9SGu.sb-hidden-bar { display: none; }
 @media (max-width: 1000px) {
   ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):not([hidden]) { width: 32px; }
   ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, ._3mGEzzp18imtSzGPkduedi):not([hidden]) { margin-right: 4px; }
+}
+
+._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm .RtSv39ZoBOySnb8XQ5hJf._3L1c8C0o_xXzPy26aoLBFd {
+  background: radial-gradient(ellipse 40% 24% at 50% 95%, var(--sb-accent), transparent);
+  color: var(--sb-lit-text);
 }

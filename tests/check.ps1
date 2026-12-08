@@ -7,8 +7,8 @@ if ($source.default -cne 'no' -or ($source.values.PSObject.Properties.Name -join
     $source.values.no.TargetCss -or !$source.values.yes.TargetCss.src -or !$m.RootColors) { throw 'Color source' }
 $root = Get-Content $m.RootColors -Raw
 if ($root -notmatch '^\s*:root\s*\{[^{}]+\}\s*$' -or
-    [regex]::Matches($root,'@name ').Count -ne 11 -or
-    [regex]::Matches($root,'--sb-clouds-[\w-]+:\s*#[a-fA-F0-9]{6};').Count -ne 11) { throw 'RootColors' }
+    [regex]::Matches($root,'@name ').Count -ne 12 -or
+    [regex]::Matches($root,'--sb-clouds-[\w-]+:\s*#[a-fA-F0-9]{6};').Count -ne 12) { throw 'RootColors' }
 if ($m.UseDefaultPatches -or $m.'Steam-WebKit' -or $m.Patches.Count -ne 10 -or
     $m.Conditions.'Dark mode' -or $c.default -cne 'no' -or ($c.values.PSObject.Properties.Name -join ',') -cne 'yes,no') { throw 'Manifest' }
 

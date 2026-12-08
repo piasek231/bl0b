@@ -1,11 +1,13 @@
 body button.DialogButton.Primary:enabled {
-  background: var(--sb-action-shade), var(--sb-accent);
-  color: var(--sb-on-accent);
+  background: var(--sb-lit);
+  color: var(--sb-lit-text);
   border-radius: var(--sb-pill);
-  box-shadow: var(--sb-shadow);
+  box-shadow: var(--sb-rim);
   font-weight: var(--sb-weight);
 }
 body button.DialogButton.Primary:enabled:hover {
-  background: var(--sb-accent);
+  box-shadow: var(--sb-halo);
 }
 body button.DialogButton:focus-visible { outline: var(--sb-focus); }
+
+body button.DialogButton.Primary:enabled:active { box-shadow: var(--sb-press); }

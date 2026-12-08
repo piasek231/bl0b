@@ -1,11 +1,11 @@
 :root {
   --sb-preset-dark-background: #07090C;
   --sb-preset-dark-chrome: #07090C;
-  --sb-preset-dark-panel: #191F27;
-  --sb-preset-dark-surface: #222A34;
-  --sb-preset-dark-text: #FFF9EB;
+  --sb-preset-dark-panel: #0D0F12;
+  --sb-preset-dark-surface: #121519;
+  --sb-preset-dark-text: #F6F7F9;
   --sb-preset-dark-muted: #C8CDD4;
-  --sb-preset-dark-border: #414956;
+  --sb-preset-dark-border: #292C31;
   --sb-preset-dark-accent: #F6BF58;
   --sb-preset-dark-on-accent: #110E09;
   --sb-preset-dark-selection: #F6BF58;

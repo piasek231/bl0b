@@ -105,9 +105,9 @@ function syncPages() {
 
 function toolbar() {
   const icons = {
-    add: "M10 3a7 7 0 1 0 0 14 7 7 0 1 0 0-14 M9 6h2v3h3v2h-3v3H9v-3H6V9h3Z",
-    download: "M8 1h4v7h4l-6 6-6-6h4ZM2 13h2v3h12v-3h2v5H2Z",
-    friends: "M7 3a3.5 3.5 0 1 0 0 7 3.5 3.5 0 1 0 0-7 M1 17v-2c0-5 12-5 12 0v2Z M12 4a3 3 0 1 1 0 5 5 5 0 0 0 0-5 M13 11q6 0 6 4v2h-4v-2q0-2-2-4"
+    add: "M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M6 10h8M10 6v8",
+    download: "M10 1v12m-5-5 5 5 5-5M2 14v4h16v-4",
+    friends: "M10 6a3 3 0 1 1-6 0 3 3 0 1 1 6 0M1 17v-2c0-5 12-5 12 0v2M13 3a3 3 0 0 1 0 6M15 12q4 0 4 4v1"
   };
   let bar, bell, watch, clearCheck, buttons = [];
   function mount() {
@@ -197,6 +197,7 @@ function toolbar() {
 if (typeof document !== "undefined") {
   import("./startup.js");
   import("./clouds.js");
+  import("./dock.js");
   toolbar();
   syncPages();
   import("./motion.js");

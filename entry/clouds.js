@@ -25,3 +25,18 @@ if (globalThis.CSS?.supports("animation-timing-function", "linear(0, 1)")) {
   timing.textContent = "body ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j::before { --sb-bubble-ease: " + sampledEase(4, 30) + "; }";
   document.head.append(timing);
 }
+
+// Two static alpha images share one outline. The rim is lit by the live CSS
+// accent below the ink, so recolouring never rebuilds these images.
+if (typeof document !== "undefined" && document.documentElement) {
+  const shape = 'M38 292C45 138 179 36 340 48S551 159 553 250C555 321 644 335 588 384C534 431 612 448 512 515C421 575 367 627 239 561S27 462 38 292Z';
+  const image = content => 'url("data:image/svg+xml,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">' + content + '</svg>') + '")';
+  const outline = '<path d="' + shape + '"/>';
+  const ink = '<defs><filter id="soft" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="14"/></filter></defs>' +
+    '<g transform="translate(-21 -12)" filter="url(#soft)">' + outline + '</g>';
+  const style = document.createElement('style');
+  style.textContent = 'body ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j::before {' +
+    '--blob-shape:' + image(outline) + ';--blob-ink:' + image(ink) + ';border-radius:0;box-shadow:none;mask:var(--blob-shape) center/contain no-repeat;}';
+  document.head.append(style);
+}

@@ -1,4 +1,4 @@
-/* Bubble Gold. The two gradients are static, including during the morph. */
+/* bl0b. The two gradients are static, including during the morph. */
 body ._3Z7VQ1IMk4E3HsHvrkLNgo {
   position: relative;
   z-index: 2;
@@ -16,6 +16,8 @@ body ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j {
 }
 ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j {
   isolation: isolate;
+  /* A fixed decoration must never paint across the resizable sidebar. */
+  clip-path: inset(0);
   --sb-bubble-ease: ease-in-out;
 }
 /* Keep the center relative to the whole Steam window, independent of sidebar width. */
@@ -30,16 +32,18 @@ body ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j {
   margin: auto;
   z-index: -1;
   pointer-events: none;
-  width: min(62.17vmin, 880px);
+  width: min(74vmin, 960px, 61vw);
   aspect-ratio: 1;
-  height: min(62.17vmin, 880px);
+  height: min(74vmin, 960px, 61vw);
   --sb-bubble-unit: min(.1087vmin, 1.538px);
   border-radius: 57% 43% 37% 63% / 65% 40% 60% 35%;
   transform: rotate(-7deg) skew(0deg,0deg) scale(1.03,.97);
   background:
-    radial-gradient(ellipse 36% 32% at 72% 20%, var(--sb-accent),
-      color-mix(in srgb, var(--sb-accent) 62%, transparent) 24%, transparent 82%),
-    radial-gradient(at 32% 24%, var(--sb-surface), var(--sb-panel) 48%, var(--sb-background) 82%);
+    radial-gradient(ellipse 40% 5% at 29% 52%, #abc6df30, transparent 80%),
+    radial-gradient(ellipse 63% 55% at 37% 33%, color-mix(in srgb, var(--sb-surface) 85%, transparent), transparent 92%),
+    var(--blob-ink, none) center/contain no-repeat,
+    radial-gradient(ellipse 29% 42% at 91% 61%, color-mix(in srgb, var(--sb-accent) 74%, white), var(--sb-accent) 34%, color-mix(in srgb, var(--sb-accent) 48%, var(--sb-background)) 68%, transparent),
+    radial-gradient(at 48% 92%, var(--sb-glint), var(--sb-background) 68%);
   box-shadow:
     inset calc(-20 * var(--sb-bubble-unit)) calc(29 * var(--sb-bubble-unit)) calc(44 * var(--sb-bubble-unit)) var(--sb-accent),
     inset calc(26 * var(--sb-bubble-unit)) calc(-43 * var(--sb-bubble-unit)) calc(76 * var(--sb-bubble-unit)) #000b,

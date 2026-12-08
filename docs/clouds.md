@@ -1,10 +1,16 @@
-# Soft Blue 1.3 · Bubble Gold
+# bl0b 1.4
 
-W Millennium wybierz **Themes → Soft Blue → Configure → General**. Domyślny motyw ma grafitowe tło i złoty akcent `#F6BF58`. Wersja 1.3 obsługuje tylko ciemną paletę. Identyfikator folderu `soft-blue` pozostał bez zmian.
+W Millennium wybierz **Themes → bl0b → Configure → General**. Domyślny motyw ma grafitowe tło i złoty akcent `#F6BF58`. Wersja 1.4 obsługuje tylko ciemną paletę. Identyfikator folderu `soft-blue` pozostał bez zmian.
+
+## Biblioteka
+
+Przyciski Play i Library oraz wybrana gra mają ciemne tło i podświetloną krawędź. Po najechaniu poświata rozszerza się, a przy nacisku przesuwa się do środka. Włącz skrypty motywu w Millennium, aby zobaczyć pełny kontur bloba i skróty na banerze. Skróty zachowują oryginalne odnośniki Steam. Przy szerokości obszaru gry poniżej 440 px wraca układ tekstowy.
 
 ## Jak zmienić kolory
 
-- Włącz **Use custom colors** i w zakładce **Colors** ustaw **Bubble Gold - Accent**. Jeden kolor steruje przyciskami, zaznaczeniem, podświetleniem centralnego bloba oraz gradientami na górze nawigacji i u dołu biblioteki. Przy ciemnym akcencie wybierz jasny **Text on accent**.
+- **Colors → bl0b - Active text** ustawia tekst i ikony na ciemnych przyciskach oraz zaznaczonych grach. Domyślna biel działa też z akcentem Windows. Ustawienia **Text on accent** i **Text on selection** dotyczą pozostałych elementów z pełnym kolorowym tłem.
+
+- Włącz **Use custom colors** i w zakładce **Colors** ustaw **bl0b - Accent**. Jeden kolor steruje przyciskami, zaznaczeniem, podświetleniem centralnego bloba oraz gradientami na górze nawigacji i u dołu biblioteki. Przy ciemnym akcencie wybierz jasny **Text on accent**.
 - **Separate selection color** pozwala przy włączonych własnych kolorach oddzielnie ustawić **Selection** oraz **Text on selection**.
 - **Use Windows accent** ma pierwszeństwo dla akcentu i zaznaczenia. Millennium udostępnia kolor Windows przez `--SystemAccentColor`. Jeżeli w samym Millennium ustawiono globalny kolor, przywróć tam domyślny akcent systemowy. Pozostałe własne kolory działają nadal.
 - Wyłączenie własnej palety i akcentu systemowego przywraca złoto bez usuwania zapisanych ustawień. Klucze RootColors z Clouds pozostają bez zmian.
@@ -16,7 +22,11 @@ Na Home, w kolekcjach i w szczegółach gry blob pozostaje na środku okna. W ci
 
 **Disable background animations** zatrzymuje tło niezależnie od przycisków. **Page transitions** steruje pojawianiem się bloba. Wyłączenie **Enable animations**, włączenie **Reduced motion** lub systemowe ograniczenie ruchu zatrzymuje też animację startową.
 
-## Pomiar Bubble Gold w Steam
+## Pomiar bl0b 1.4 w Steam
+
+8 grudnia 2026, Far Cry 4, okno 1010 × 1032, widoczna karta. Średnia z 14 interwałów dla steam.exe i steamwebhelper.exe wyniosła 1,98% CPU, 0,38% GPU 3D i 1128 MiB sumy zestawów roboczych. Przez 12 sekund zaobserwowano 164,9 wywołania requestAnimationFrame na sekundę. To nie jest pomiar prezentowanych klatek. Rozmiar okna i widok różnią się od poprzedniego testu.
+
+## Archiwalny pomiar Bubble Gold 1.3 w Steam
 
 6 grudnia 2026, Home 1920 × 1032, 16 wątków, wyłączona akceleracja widoków internetowych. Średnie CPU wszystkich procesów Steam i steamwebhelper z 17 interwałów po około sekundzie spadło z 33,82% do 8,06% po zastąpieniu animacji narożników transformacjami i poprawieniu częstotliwości ruchu. W ciągu 12 sekund liczba wywołań requestAnimationFrame na sekundę wzrosła z 66,1 do 164,5. To pomiar pracy interfejsu, nie klatek prezentowanych na ekranie. [Wcześniejsze pomiary Clouds](performance.md) dotyczą innego rozmiaru okna.
 

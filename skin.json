@@ -1,10 +1,10 @@
 {
-  "name": "Soft Blue",
-  "version": "1.3.0",
-  "description": "Bubble Gold — dark graphite with a gold, custom or Windows accent.",
+  "name": "bl0b",
+  "version": "1.4.0",
+  "description": "bl0b — dark graphite with a gold, custom or Windows accent.",
   "Conditions": {
     "Use custom colors": {
-      "description": "Apply your Bubble Gold palette from Colors. Turn off to restore graphite and gold.",
+      "description": "Apply your bl0b palette from Colors. Turn off to restore graphite and gold.",
       "tab": "General",
       "default": "no",
       "values": {
@@ -54,7 +54,7 @@
       }
     },
     "Use Windows accent": {
-      "description": "Use the system accent supplied by Millennium for actions, selections and Bubble Gold. Other custom colors stay active.",
+      "description": "Use the system accent supplied by Millennium for actions, selections and bl0b. Other custom colors stay active.",
       "tab": "General",
       "default": "no",
       "values": {
@@ -80,7 +80,7 @@
     },
     "Style user profiles": {
       "tab": "General",
-      "description": "Apply Bubble Gold to Steam Community profile pages. Leave off for the original Valve backgrounds and showcases.",
+      "description": "Apply bl0b to Steam Community profile pages. Leave off for the original Valve backgrounds and showcases.",
       "default": "no",
       "values": {
         "yes": {
@@ -96,7 +96,7 @@
       }
     },
     "Enable animations": {
-      "description": "Animate controls and the floating Bubble Gold background.",
+      "description": "Animate controls and the floating bl0b background.",
       "tab": "Motion",
       "default": "yes",
       "values": {
@@ -118,7 +118,7 @@
     },
     "Disable background animations": {
       "tab": "Motion",
-      "description": "Keep Bubble Gold stationary without disabling other interface animations.",
+      "description": "Keep bl0b stationary without disabling other interface animations.",
       "default": "no",
       "values": {
         "yes": {

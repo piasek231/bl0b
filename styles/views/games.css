@@ -72,15 +72,15 @@ body ._3xRRJfD2xy95i9NhJxLTp0 {
 body ._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ._1UBpAXP408Ez_L_mXhW5Q9,
 body ._3x1HklzyDs4TEjACrRO2tB ._1UBpAXP408Ez_L_mXhW5Q9 ._2-O4ZG0KrnSrzISHBKctFQ,
 ._3x1HklzyDs4TEjACrRO2tB ._2sYIghGVXJr6tsQVvcryy8.sXMOsx8OIRalBMxO9yFY5 {
-  background: var(--sb-action-shade), var(--sb-selection);
-  color: var(--sb-on-selection);
-  box-shadow: var(--sb-edge);
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-rim);
 }
 
 ._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ._1UBpAXP408Ez_L_mXhW5Q9:hover,
 ._3x1HklzyDs4TEjACrRO2tB ._1UBpAXP408Ez_L_mXhW5Q9 ._2-O4ZG0KrnSrzISHBKctFQ:hover {
-  background: var(--sb-selection);
-  color: var(--sb-on-selection);
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
 }
 ._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ._1UBpAXP408Ez_L_mXhW5Q9 :hover,
 ._3x1HklzyDs4TEjACrRO2tB ._1UBpAXP408Ez_L_mXhW5Q9 ._2-O4ZG0KrnSrzISHBKctFQ :hover { background-color: transparent; }
@@ -91,7 +91,7 @@ body ._3x1HklzyDs4TEjACrRO2tB ._2sYIghGVXJr6tsQVvcryy8.sXMOsx8OIRalBMxO9yFY5 {
 }
 body ._3x1HklzyDs4TEjACrRO2tB ._2sYIghGVXJr6tsQVvcryy8.sXMOsx8OIRalBMxO9yFY5
   :is(._3cV3O8FnPQqpJO5kIMUlLX, ._2mZ8LlvoUiyeEUtIWuTri, ._29uten9Yy8q-n7woDEOXVF, svg) {
-  color: var(--sb-on-selection);
+  color: var(--sb-lit-text);
   fill: currentColor;
 }
 ._3x1HklzyDs4TEjACrRO2tB ._2CEKFex6JMsAse2lqMMjUp svg,
@@ -103,12 +103,12 @@ body ._3x1HklzyDs4TEjACrRO2tB ._2sYIghGVXJr6tsQVvcryy8.sXMOsx8OIRalBMxO9yFY5
 /* Steam keeps this state after the pointer enters the floating menu. */
 body ._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ:is(._3km84Vscc0uS91f0RN_30C, ._3cMVyOc-9F9Jvp3uKF7_xj),
 body ._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ._3km84Vscc0uS91f0RN_30C:hover {
-  background: var(--sb-selection);
-  color: var(--sb-on-selection);
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
   border-color: var(--sb-muted);
 }
 body ._3x1HklzyDs4TEjACrRO2tB ._2-O4ZG0KrnSrzISHBKctFQ:is(._3km84Vscc0uS91f0RN_30C, ._3cMVyOc-9F9Jvp3uKF7_xj) ._2SXJM0PeFEi3gbC7V3S5pE {
-  color: var(--sb-on-selection);
+  color: var(--sb-lit-text);
 }
 
 /* Keep the collection grid centered inside Steam's measured Home row. */
@@ -134,7 +134,7 @@ body ._3x1HklzyDs4TEjACrRO2tB ._2CEKFex6JMsAse2lqMMjUp ._30KGSfPjPskFlnrSxBfkiK 
   border-radius: 1.5px;
 }
 body ._3x1HklzyDs4TEjACrRO2tB ._2CEKFex6JMsAse2lqMMjUp ._30KGSfPjPskFlnrSxBfkiK:is(:hover, :focus-within, .eNLOx4LVceeMwRvTVWh3) {
-  background: var(--sb-selection);
-  color: var(--sb-on-selection);
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
 }
 

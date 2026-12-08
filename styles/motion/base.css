@@ -6,9 +6,9 @@
     :is(button.DialogButton:enabled, .DialogDropDown, .contextMenuItem, .DialogInput, .DialogTextInputBase):not(.Disabled, [aria-disabled="true"]) {
       transition: background-color 150ms, color 150ms, box-shadow 180ms, scale 260ms var(--motion-ease), translate 180ms ease-out;
     }
-    button.DialogButton:enabled:hover { translate: 0 -1px; }
+    button.DialogButton:enabled:hover { box-shadow: var(--sb-halo); }
     button.DialogButton:enabled:active, .DialogDropDown:active, .contextMenuItem:not(.disabled):active {
-      scale: .97;
+      box-shadow: var(--sb-press);
       translate: 0 0;
       transition-duration: 80ms;
     }

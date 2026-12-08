@@ -1,57 +1,62 @@
 :root {
   /*
-   * @name Bubble Gold - Background
+   * @name bl0b - Background
    * @description Library canvas behind the game and activity feed.
    */
   --sb-clouds-background: #07090C;
   /*
-   * @name Bubble Gold - Navigation
+   * @name bl0b - Navigation
    * @description Background of the top and bottom bars.
    */
   --sb-clouds-chrome: #07090C;
   /*
-   * @name Bubble Gold - Panels
+   * @name bl0b - Panels
    * @description Game list and friends panel.
    */
-  --sb-clouds-panel: #191F27;
+  --sb-clouds-panel: #0D0F12;
   /*
-   * @name Bubble Gold - Raised surfaces
+   * @name bl0b - Raised surfaces
    * @description Action bar, update cards and controls.
    */
-  --sb-clouds-surface: #222A34;
+  --sb-clouds-surface: #121519;
   /*
-   * @name Bubble Gold - Primary text
+   * @name bl0b - Primary text
    * @description Game titles, headings and main labels.
    */
-  --sb-clouds-text: #FFF9EB;
+  --sb-clouds-text: #F6F7F9;
   /*
-   * @name Bubble Gold - Secondary text
+   * @name bl0b - Secondary text
    * @description Dates, icons and supporting information.
    */
   --sb-clouds-muted: #C8CDD4;
   /*
-   * @name Bubble Gold - Borders
+   * @name bl0b - Borders
    * @description Separators, outlines and scrollbars.
    */
-  --sb-clouds-border: #414956;
+  --sb-clouds-border: #292C31;
   /*
-   * @name Bubble Gold - Accent
+   * @name bl0b - Accent
    * @description Buttons, selected items, the central bubble and both gradients.
    */
   --sb-clouds-accent: #F6BF58;
   /*
-   * @name Bubble Gold - Text on accent
+   * @name bl0b - Text on accent
    * @description Choose a readable color for action labels.
    */
   --sb-clouds-on-accent: #110E09;
   /*
-   * @name Bubble Gold - Selection
+   * @name bl0b - Selection
    * @description Optional separate color for selected items and presence badges.
    */
   --sb-clouds-selection: #F6BF58;
   /*
-   * @name Bubble Gold - Text on selection
+   * @name bl0b - Text on selection
    * @description Choose a readable color for selected items.
    */
   --sb-clouds-on-selection: #110E09;
+  /*
+   * @name bl0b - Active text
+   * @description Labels and icons on dark illuminated controls, including Play, navigation and selected games. Also works with the Windows accent.
+   */
+  --sb-clouds-active-text: #FFFFFF;
 }
