@@ -103,13 +103,34 @@ function syncPages() {
   }, {once:true});
 }
 
+// Steam delegates tooltip entry to mouseover/out on the React root.
+// Only suppress entry into these two controls. Leave clicks and menu events intact.
+function toolbarTips(header) {
+  const polish = new URLSearchParams(location.search).get("LANGUAGE") === "polish";
+  const native = "._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf";
+  const label = event => {
+    const target = event.type.endsWith("out") ? event.relatedTarget : event.target;
+    const icon = target?.closest?.(native);
+    if (!icon || !header.contains(icon)) return;
+    if (!icon.hasAttribute("aria-label")) {
+      const news = icon.matches("._5wILZhsLODVwGfcJ0hKmJ");
+      icon.setAttribute("aria-label", news ? (polish ? "Aktualności" : "View News")
+        : (polish ? "Powiadomienia" : "Notifications"));
+    }
+    if (event.type !== "focusin") event.stopPropagation();
+  };
+  const events = ["mouseover", "mouseout", "pointerover", "pointerout", "focusin"];
+  events.forEach(type => header.addEventListener(type, label));
+  return () => events.forEach(type => header.removeEventListener(type, label));
+}
+
 function toolbar() {
   const icons = {
     add: "M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M6 10h8M10 6v8",
     download: "M10 1v12m-5-5 5 5 5-5M2 14v4h16v-4",
     friends: "M10 6a3 3 0 1 1-6 0 3 3 0 1 1 6 0M1 17v-2c0-5 12-5 12 0v2M13 3a3 3 0 0 1 0 6M15 12q4 0 4 4v1"
   };
-  let bar, bell, watch, clearCheck, buttons = [];
+  let bar, bell, watch, removeTips, clearCheck, buttons = [];
   function mount() {
     if (bar?.isConnected && bell?.isConnected && buttons.length &&
         buttons.every(b => b.parentElement === bell.parentElement)) return;
@@ -119,12 +140,14 @@ function toolbar() {
     while (anchor && anchor.parentElement !== header) anchor = anchor.parentElement;
     clearTimeout(clearCheck);
     watch?.disconnect();
+    removeTips?.();
     bar?.classList.remove("sb-hidden-bar");
     buttons.forEach(b => b.remove());
     buttons = [];
     bar = next;
     bell = anchor;
     if (!bar || !bell || !bar.querySelector(".ip-YZhijAMZcuRoXBGiye")) return;
+    removeTips = toolbarTips(header);
     function make(key, selector, fallback) {
       const source = () => bar.querySelector(selector);
       const button = document.createElement("button");
@@ -189,6 +212,7 @@ function toolbar() {
     stop();
     clearTimeout(clearCheck);
     watch?.disconnect();
+    removeTips?.();
     buttons.forEach(b => b.remove());
     bar?.classList.remove("sb-hidden-bar");
   }, {once:true});

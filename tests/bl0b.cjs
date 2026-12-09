@@ -14,3 +14,33 @@ assert.notEqual(iconFor('DLC'), iconFor('Store Page'));
 assert.equal(iconFor('Guides'),iconFor('Poradniki'));
 assert.ok(iconFor('Some future link'));
 console.log('PASS bl0b controls and library links');
+
+const actions = read('styles/views/actions.css');
+assert.doesNotMatch(read('styles/views/games.css'),/text-decoration:\s*underline/);
+assert.match(actions,/\._2q-gZ3XJzlvSGHSF-GvSmi\s*\{[^}]*border: 0;[^}]*box-shadow: none;/);
+assert.match(actions,/\._1FnJ6dPuknQFQ2RTpKTI16[^{}]*\{[^}]*background: var\(--sb-lit-primary\)/);
+assert.match(read('styles/views/main.css'),/border-radius: var\(--sb-pill\)/);
+const toolbar = read('styles/views/toolbar.css');
+assert.match(toolbar,/\.sb-tool, \._5wILZhsLODVwGfcJ0hKmJ, \.RtSv39ZoBOySnb8XQ5hJf\):is\(:hover, :focus-visible\)::after/);
+assert.doesNotMatch(read('styles/motion/desktop.css'),/\.sb-tool,.*\):(?:hover|active),/);
+console.log('PASS unified play surface, status labels and toolbar feedback');
+
+const tips = require('node:vm').runInNewContext(read('entry/desktop.js')+'\n;toolbarTips', {
+  URLSearchParams, location:{search:'?LANGUAGE=english'}
+});
+const listeners = new Map();
+const dispose = tips({
+  addEventListener:(type,fn)=>listeners.set(type,fn),
+  removeEventListener:type=>listeners.delete(type), contains:()=>true
+});
+for (const news of [true,false]) {
+  const icon = {closest:()=>icon,matches:()=>news,hasAttribute:()=>false,setAttribute:(k,v)=>icon[k]=v};
+  let stopped = 0;
+  listeners.get('mouseover')({type:'mouseover',target:icon,stopPropagation(){stopped++;}});
+  assert.equal(stopped,1);
+  assert.equal(icon['aria-label'],news?'View News':'Notifications');
+}
+assert.ok(!listeners.has('click'));
+dispose();
+assert.equal(listeners.size,0);
+console.log('PASS native toolbar labels and event cleanup');

@@ -29,7 +29,14 @@ if (globalThis.CSS?.supports("animation-timing-function", "linear(0, 1)")) {
 // Two static alpha images share one outline. The rim is lit by the live CSS
 // accent below the ink, so recolouring never rebuilds these images.
 if (typeof document !== "undefined" && document.documentElement) {
-  const shape = 'M38 292C45 138 179 36 340 48S551 159 553 250C555 321 644 335 588 384C534 431 612 448 512 515C421 575 367 627 239 561S27 462 38 292Z';
+  // Rounded lobes of different sizes, with continuous tangents at each join.
+  const shape = [
+    'M52 266 C20 199 59 127 136 128 S212 20 307 42',
+    'S384 121 476 104 S619 179 579 248',
+    'S647 354 590 417 S495 429 474 514',
+    'S349 624 282 563 S129 616 93 523',
+    'S132 427 65 380 S68 300 52 266Z'
+  ].join(' ');
   const image = content => 'url("data:image/svg+xml,' + encodeURIComponent(
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">' + content + '</svg>') + '")';
   const outline = '<path d="' + shape + '"/>';

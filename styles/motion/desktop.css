@@ -9,7 +9,7 @@
 @media (prefers-reduced-motion: no-preference) {
   @container style(--motion-enabled: yes) and style(--motion-reduce: no) {
     :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf, ._3yD46y5pd3zOGR7CzKs0mC,
-        ._19axKcqYRuaJ8vdYKYmtTQ, ._3qDWQGB0rtwM3qpXTb11Q-, ._2AzIX5kl9k6JnxLfR5H4kX, ._1b6LYWVijW-9E4YV0keDWZ) {
+        ._19axKcqYRuaJ8vdYKYmtTQ, ._3qDWQGB0rtwM3qpXTb11Q-, ._1FnJ6dPuknQFQ2RTpKTI16, ._1b6LYWVijW-9E4YV0keDWZ) {
       transition: box-shadow 190ms ease-out, background-color 150ms, color 150ms;
     }
     .sb-tool svg + svg { transition: clip-path 250ms ease; }
@@ -21,9 +21,6 @@
     }
     .sb-tool[data-state="error"] svg { animation: sb-shake 280ms ease-out; }
     @container style(--motion-icons: yes) {
-      ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool,._5wILZhsLODVwGfcJ0hKmJ,.RtSv39ZoBOySnb8XQ5hJf):hover {
-        color: var(--sb-lit-text);
-      }
       ._2sYIghGVXJr6tsQVvcryy8 svg { transition: transform 200ms var(--motion-ease), rotate 200ms; }
       ._3SFRZYIb9Y2q7YsVtB3YKb._2hFLgYbxE-5r06ns3QN334 svg { rotate: 90deg; }
     }
@@ -73,12 +70,10 @@
 
 /* The highlight moves inward on press. Keep every click target stationary. */
 @container style(--motion-glow: yes) {
-  body ._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool,._5wILZhsLODVwGfcJ0hKmJ,.RtSv39ZoBOySnb8XQ5hJf):hover,
-  body ._3Z3ohQ8-1NKnCZkbS6fvy ._7AlhCx3XGzBeIrQaCneUD:hover ._19axKcqYRuaJ8vdYKYmtTQ,
-  body ._3fLo166MlaNqP8r8tTyRz :is(._2AzIX5kl9k6JnxLfR5H4kX,._3qDWQGB0rtwM3qpXTb11Q-):hover,
+  body ._3Z3ohQ8-1NKnCZkbS6fvy ._2D64jIEK7wpUR_NlObDW76 ._7AlhCx3XGzBeIrQaCneUD:hover ._19axKcqYRuaJ8vdYKYmtTQ,
+  body ._3fLo166MlaNqP8r8tTyRz :is(._1FnJ6dPuknQFQ2RTpKTI16,._3qDWQGB0rtwM3qpXTb11Q-):hover,
   body .LinksSection .Anchor:is(:hover,:focus-visible) .Link[data-blob-icon] { box-shadow: var(--sb-halo); }
 }
-body ._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool,._5wILZhsLODVwGfcJ0hKmJ,.RtSv39ZoBOySnb8XQ5hJf):active,
-body ._3Z3ohQ8-1NKnCZkbS6fvy ._7AlhCx3XGzBeIrQaCneUD:active ._19axKcqYRuaJ8vdYKYmtTQ,
-body ._3fLo166MlaNqP8r8tTyRz :is(._2AzIX5kl9k6JnxLfR5H4kX,._3qDWQGB0rtwM3qpXTb11Q-):active,
+body ._3Z3ohQ8-1NKnCZkbS6fvy ._2D64jIEK7wpUR_NlObDW76 ._7AlhCx3XGzBeIrQaCneUD:active ._19axKcqYRuaJ8vdYKYmtTQ,
+body ._3fLo166MlaNqP8r8tTyRz :is(._1FnJ6dPuknQFQ2RTpKTI16,._3qDWQGB0rtwM3qpXTb11Q-):active,
 body .LinksSection .Anchor:active .Link[data-blob-icon] { box-shadow: var(--sb-press); transition-duration: 65ms; }

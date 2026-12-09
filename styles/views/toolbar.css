@@ -1,5 +1,17 @@
-/* Keep Steam's handlers and live queue mounted. */
-body ._3vCzSrrXZzZjVJFZNg9SGu.sb-hidden-bar { display: none; }
+/* Steam measures the fixed grip on restore to set its native resize region.
+   Hiding an ancestor gives it a (0,0) origin and makes the whole window a grip.
+   Remove only the footer box and controls, keeping the native 24px corner. */
+body ._3vCzSrrXZzZjVJFZNg9SGu.sb-hidden-bar {
+  display: contents;
+  pointer-events: none;
+}
+body ._3vCzSrrXZzZjVJFZNg9SGu.sb-hidden-bar > :not(.window_resize_grip) {
+  display: none;
+}
+body ._3vCzSrrXZzZjVJFZNg9SGu.sb-hidden-bar > .window_resize_grip {
+  pointer-events: auto;
+  opacity: 0;
+}
 ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):not([hidden]) {
   -webkit-app-region: no-drag;
   position: relative;
@@ -23,9 +35,12 @@ body ._3vCzSrrXZzZjVJFZNg9SGu.sb-hidden-bar { display: none; }
   margin-right: 8px;
 }
 ._3cykd-VfN_xBxf3Qxriccm ._3mGEzzp18imtSzGPkduedi { height: 24px; align-items: center; }
-._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):not([hidden]):hover {
-  background: transparent;
+body ._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):not([hidden]):is(:hover, :focus-visible) {
+  color: var(--sb-accent);
+  box-shadow: none;
 }
+/* Keep queue colours visible at rest. */
+._3cykd-VfN_xBxf3Qxriccm .sb-tool:is(:hover, :focus-visible) svg { color: inherit; }
 ._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm :is(._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):not([hidden]) ._34bQcTHo5QKzuujoEyU1tm {
   width: 19px;
   height: 19px;
@@ -40,7 +55,7 @@ body ._3vCzSrrXZzZjVJFZNg9SGu.sb-hidden-bar { display: none; }
 .sb-tool[data-state="paused"] svg { color: #d68d16; }
 .sb-tool[data-state="error"] svg { color: #e04b51; }
 .sb-tool[data-state="complete"] svg { color: #1bb05c; }
-.sb-tool:is(:hover,:focus-visible)::after {
+._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):is(:hover, :focus-visible)::after {
   content: attr(aria-label);
   position: absolute;
   top: calc(100% + 6px);

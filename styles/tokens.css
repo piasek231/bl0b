@@ -18,6 +18,13 @@
   --sb-glint: color-mix(in srgb, var(--sb-accent) 42%, transparent);
   --sb-lit: radial-gradient(ellipse 66% 110% at 2% 103%, color-mix(in srgb, var(--sb-accent) 70%, white), var(--sb-accent) 8%, var(--sb-glint) 26%, transparent 60%),
     linear-gradient(160deg, var(--sb-surface), var(--sb-background) 70%);
+  /* One continuous light source across Play and its optional menu. */
+  --sb-lit-primary: radial-gradient(ellipse 75% 138% at 7% 109%,
+      color-mix(in srgb, var(--sb-accent) 60%, white), var(--sb-accent) 9%, var(--sb-glint) 27%, transparent 58%),
+    linear-gradient(155deg, color-mix(in srgb, var(--sb-accent) 21%, var(--sb-surface)),
+      color-mix(in srgb, var(--sb-surface) 92%, white) 60%, var(--sb-surface));
+  --sb-primary-rim: inset 0 0 0 1px color-mix(in srgb, var(--sb-accent) 58%, #ffffff38),
+    inset 0 -2px 6px var(--sb-glint), 0 2px 9px color-mix(in srgb, var(--sb-accent) 22%, transparent);
   --sb-lit-row: radial-gradient(ellipse 45% 150% at left bottom, color-mix(in srgb, var(--sb-selection) 62%, transparent), transparent 63%), var(--sb-background);
   --sb-rim: inset 1px -1px 3px var(--sb-glint), inset 0 1px #ffffff18, 0 3px 8px #0005;
   --sb-halo: inset 0 -2px 9px var(--sb-glint), 0 3px 15px var(--sb-glint);
