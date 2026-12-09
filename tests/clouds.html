@@ -8,7 +8,7 @@
 <div class="_3BFcmjAaMyP6GTPwc0VyWi"><div class="_2Dd4T78PcCTUVgOtDGFY5j" style="position:relative;height:600px"><div class="_2l416KfEtI4CL0mCUEmOBw"></div></div></div>
 <div id="probe" style="color:var(--sb-on-accent);background-color:var(--sb-selection)">Bubble Gold</div>
 <pre style="position:absolute;top:110px;left:0;z-index:5;background:white;color:black;font-size:15px" id="report"></pre>
-<script src="../entry/clouds.js"></script>
+<script type="module" src="../entry/clouds.js"></script>
 <script>
 window.onload = () => {
   document.querySelector("#custom").disabled = true;
@@ -19,7 +19,7 @@ window.onload = () => {
   const check = (label, expected, ink) => {
     const pane=document.querySelector('._2Dd4T78PcCTUVgOtDGFY5j');
     const bubble=getComputedStyle(pane,'::before');
-    const surfaces=[css('._3Z7VQ1IMk4E3HsHvrkLNgo').backgroundImage,getComputedStyle(pane).backgroundImage,bubble.backgroundImage,bubble.boxShadow];
+    const surfaces=[css('._3Z7VQ1IMk4E3HsHvrkLNgo').backgroundImage,getComputedStyle(pane).backgroundImage,bubble.backgroundImage];
     const accent=getComputedStyle(pane).getPropertyValue('--sb-accent').trim();
     const actual = [css('#probe').backgroundColor];
     const active = surfaces.every((x,i)=>x!=='none' && x!==previous[i]) && bubble.content!=='none' && accent;

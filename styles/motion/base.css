@@ -35,7 +35,7 @@
       .chatModalCover, .FullModalOverlay:has(.ModalPosition_Content) { animation: sb-fade 180ms ease-out; backdrop-filter: blur(3px); }
       :is(.ModalPosition_Content, .contextMenuContents)[aria-hidden="true"] { animation: sb-pop 110ms ease-in reverse forwards; }
       :is([role="tooltip"], .HelperTooltip) { animation: sb-tip 160ms ease-out; }
-      .sb-tool:is(:hover,:focus-visible)::after { animation: sb-tip 160ms ease-out; }
+      :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):is(:hover,:focus-visible)::after { animation: sb-tip 160ms ease-out; }
       .CFTLX2wIKOK3hNV-fS7_V { animation: sb-enter 240ms ease-out; }
     }
   }

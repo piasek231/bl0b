@@ -130,8 +130,21 @@ body ._3x1HklzyDs4TEjACrRO2tB ._2CEKFex6JMsAse2lqMMjUp ._30KGSfPjPskFlnrSxBfkiK 
   gap: 3px;
 }
 ._3x1HklzyDs4TEjACrRO2tB ._2CEKFex6JMsAse2lqMMjUp .nC-pL16iUnIRcaj1UVnwq ._2tyaVs9BpqcW068aaOrO56 {
-  background: currentColor;
+  background: transparent;
+  box-shadow: inset 0 0 0 1.4px currentColor;
   border-radius: 1.5px;
+}
+body ._3x1HklzyDs4TEjACrRO2tB :is(.CheckboxWithImage, ._1TxHdzOt3OD9ikR3xIseKe) svg,
+body ._3x1HklzyDs4TEjACrRO2tB ._12vo5L1hsNGdao6_ssuirS::before {
+  color: var(--sb-text);
+}
+body ._3x1HklzyDs4TEjACrRO2tB :is(.CheckboxWithImage, ._1TxHdzOt3OD9ikR3xIseKe):is(:hover, :focus-visible, ._1QFFkxM5hw-43miIiylbwq) svg,
+body ._3x1HklzyDs4TEjACrRO2tB ._31r1_h2SmzwQtP9ZLLyA0I ._1TxHdzOt3OD9ikR3xIseKe svg,
+body ._3x1HklzyDs4TEjACrRO2tB ._12vo5L1hsNGdao6_ssuirS:focus-within::before {
+  color: var(--sb-accent);
+}
+body ._3x1HklzyDs4TEjACrRO2tB :is(._1MAuQug6YmX05JxGIy637e, ._1Gjk27xaRIzt2zOSwOSP0N) svg {
+  color: var(--sb-muted);
 }
 body ._3x1HklzyDs4TEjACrRO2tB ._2CEKFex6JMsAse2lqMMjUp ._30KGSfPjPskFlnrSxBfkiK:is(:hover, :focus-within, .eNLOx4LVceeMwRvTVWh3) {
   background: var(--sb-lit-row);

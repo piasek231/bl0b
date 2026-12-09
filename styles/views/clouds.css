@@ -35,26 +35,20 @@ body ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j {
   width: min(74vmin, 960px, 61vw);
   aspect-ratio: 1;
   height: min(74vmin, 960px, 61vw);
-  --sb-bubble-unit: min(.1087vmin, 1.538px);
-  border-radius: 57% 43% 37% 63% / 65% 40% 60% 35%;
-  transform: rotate(-7deg) skew(0deg,0deg) scale(1.03,.97);
+  border-radius: 58% 42% 46% 54% / 56% 37% 63% 44%;
+  transform: perspective(min(105vmin, 1360px)) rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(1);
   background:
-    radial-gradient(ellipse 40% 5% at 29% 52%, #abc6df30, transparent 80%),
-    radial-gradient(ellipse 63% 55% at 37% 33%, color-mix(in srgb, var(--sb-surface) 85%, transparent), transparent 92%),
-    var(--blob-ink, none) center/contain no-repeat,
-    radial-gradient(ellipse 29% 42% at 91% 61%, color-mix(in srgb, var(--sb-accent) 74%, white), var(--sb-accent) 34%, color-mix(in srgb, var(--sb-accent) 48%, var(--sb-background)) 68%, transparent),
-    radial-gradient(at 48% 92%, var(--sb-glint), var(--sb-background) 68%);
-  box-shadow:
-    inset calc(-20 * var(--sb-bubble-unit)) calc(29 * var(--sb-bubble-unit)) calc(44 * var(--sb-bubble-unit)) var(--sb-accent),
-    inset calc(26 * var(--sb-bubble-unit)) calc(-43 * var(--sb-bubble-unit)) calc(76 * var(--sb-bubble-unit)) #000b,
-    0 calc(24 * var(--sb-bubble-unit)) calc(135 * var(--sb-bubble-unit)) color-mix(in srgb, var(--sb-accent) 11%, transparent);
+    var(--vortex-light, radial-gradient(ellipse at 63% 37%, transparent 1%, #08090ae8 12%, var(--sb-surface) 38%, #090b0ff5 63%, transparent 75%)) center/contain no-repeat,
+    radial-gradient(ellipse at 72% 33%, var(--sb-accent), transparent 26%),
+    linear-gradient(145deg, var(--sb-glint), var(--sb-accent) 72%, color-mix(in srgb, var(--sb-accent) 70%, white));
 }
-/* Keep the shaded shape cached. Only deform its transform. */
+/* Tilt the cached texture in perspective. Near edges swell while the far
+   edge recedes. The outline, reflected light and curl stay registered. */
 @keyframes sb-bubble-morph {
-  0%, 100% { transform: rotate(-7deg) skew(0deg,0deg) scale(1.03,.97); }
-  25% { transform: translate(2.45%,-2.8%) rotate(9deg) skew(-7deg,2deg) scale(.94,1.06); }
-  50% { transform: translate(-1.4%,1.57%) rotate(15deg) skew(5deg,-3deg) scale(1.09,.92); }
-  75% { transform: translate(-2.62%,-.87%) rotate(-14deg) skew(6deg,3deg) scale(.95,1.06); }
+  0%, 100% { transform: perspective(min(105vmin, 1360px)) rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(1); }
+  25% { transform: perspective(min(105vmin, 1360px)) rotateX(17deg) rotateY(-12deg) rotateZ(6deg) scale(.98,1.04); }
+  50% { transform: perspective(min(105vmin, 1360px)) rotateX(-8deg) rotateY(-19deg) rotateZ(-4deg) scale(1.07,.97); }
+  75% { transform: perspective(min(105vmin, 1360px)) rotateX(-15deg) rotateY(16deg) rotateZ(-9deg) scale(1.01,1.05); }
 }
 @media (prefers-reduced-motion: no-preference) {
   @container style(--motion-enabled: yes) and style(--motion-reduce: no) and style(--motion-clouds: yes) {

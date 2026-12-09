@@ -114,7 +114,10 @@ body ._2L3s2nzh7yCnNESfI5_dN1 ._3fLo166MlaNqP8r8tTyRz ._3rpUkswF6xc_ste4Ros_xM {
   color: var(--sb-lit-text);
 }
 ._3fLo166MlaNqP8r8tTyRz ._2AzIX5kl9k6JnxLfR5H4kX svg :is(line, polyline) { stroke: var(--sb-lit-text); }
-._3fLo166MlaNqP8r8tTyRz ._3qDWQGB0rtwM3qpXTb11Q-._21hXW2oDD7zvNsoOaW7Yob svg path { fill: var(--sb-accent); }
+body ._3fLo166MlaNqP8r8tTyRz .MenuButton:is(:hover, :focus-visible, .Favorited) svg,
+body ._2l416KfEtI4CL0mCUEmOBw .AchievementSVG svg,
+body ._2l416KfEtI4CL0mCUEmOBw svg.SVGIcon_Patch { color: var(--sb-accent); }
+body ._3fLo166MlaNqP8r8tTyRz .PlaytimeIcon svg { color: var(--sb-muted); }
 
 /* A no-motion mount signal, including when Steam reuses its details page. */
 @keyframes blob-link-ready { from { visibility: inherit; } }

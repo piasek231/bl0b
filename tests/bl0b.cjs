@@ -44,3 +44,14 @@ assert.ok(!listeners.has('click'));
 dispose();
 assert.equal(listeners.size,0);
 console.log('PASS native toolbar labels and event cleanup');
+
+const sheet = require('node:vm').runInNewContext(read('entry/dock.js')+'\n;libraryIcons()', {});
+for (const name of ['SVGIcon_ReadyToPlay','SVGIcon_SortBy','AdvancedSearchButton',
+  'PlaytimeIcon','AchievementSVG','SVGIcon_Settings','InfoIcon','FavoriteButton','SVGIcon_Patch']) {
+  assert.ok(sheet.includes(name),name);
+}
+assert.ok(sheet.includes(encodeURIComponent('stroke-width="1.8"')));
+assert.ok(sheet.includes('._3fLo166MlaNqP8r8tTyRz) .MenuButton svg.InfoIcon'));
+assert.match(toolbar,/:not\(\[hidden\]\):is\(:hover, :focus-visible\)\s*\{[^}]*background: transparent/);
+assert.match(toolbar,/BellSwing[^}]+animation: none/);
+console.log('PASS library line icons and bell hover');

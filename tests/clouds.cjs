@@ -14,11 +14,21 @@ console.log('PASS Bubble Gold palette, motion and routing');
 
 const vm = require("node:vm");
 let style;
-const easing = vm.runInNewContext(read("entry/clouds.js")+"\n;sampledEase", {
+const source = read("entry/clouds.js").replace('import.meta.url', '"file:///entry/clouds.js"');
+const {sampledEase:easing, separateLight} = vm.runInNewContext(source+"\n;({sampledEase,separateLight})", {
   CSS:{supports:()=>true},
   document:{head:{append(node){style=node;}},createElement:()=>({})}
 });
 const css = read("styles/views/clouds.css");
+assert.match(css, /position: fixed;\s*inset: 0;\s*margin: auto;/);
+assert.doesNotMatch(css, /--vortex-offset/);
+assert.ok(fs.statSync("assets/vortex.png").size > 0);
+const pixels = new Uint8ClampedArray([32,41,53,255,202,78,70,255,255,219,182,255]);
+separateLight(pixels);
+assert.deepEqual([...pixels.slice(0,4)],[32,41,53,255]);
+assert.ok(pixels[7] < 30 && pixels[11] > 100 && pixels[11] < 255);
+assert.match(css,/var\(--vortex-light/);
+assert.match(css,/perspective\(min\([^)]+\)\) rotateX\(.+rotateY\(/);
 assert.doesNotMatch(read("entry/clouds.js"),/setInterval|requestAnimationFrame|<animate/);
 assert.match(read("entry/clouds.js"),/--blob-shape/);
 assert.match(css,/sb-bubble-morph 16s/);

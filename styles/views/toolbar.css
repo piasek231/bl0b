@@ -37,6 +37,7 @@ body ._3vCzSrrXZzZjVJFZNg9SGu.sb-hidden-bar > .window_resize_grip {
 ._3cykd-VfN_xBxf3Qxriccm ._3mGEzzp18imtSzGPkduedi { height: 24px; align-items: center; }
 body ._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):not([hidden]):is(:hover, :focus-visible) {
   color: var(--sb-accent);
+  background: transparent;
   box-shadow: none;
 }
 /* Keep queue colours visible at rest. */
@@ -77,7 +78,19 @@ body ._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLO
   ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, ._3mGEzzp18imtSzGPkduedi):not([hidden]) { margin-right: 4px; }
 }
 
-._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm .RtSv39ZoBOySnb8XQ5hJf._3L1c8C0o_xXzPy26aoLBFd {
-  background: radial-gradient(ellipse 40% 24% at 50% 95%, var(--sb-accent), transparent);
-  color: var(--sb-lit-text);
+/* Keep the unread marker independent of the icon's hover colour. */
+._3cykd-VfN_xBxf3Qxriccm ._3mGEzzp18imtSzGPkduedi { position: relative; }
+._3cykd-VfN_xBxf3Qxriccm ._3mGEzzp18imtSzGPkduedi:has(._3L1c8C0o_xXzPy26aoLBFd)::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: calc(50% + 6px);
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--sb-accent);
+  pointer-events: none;
+}
+body ._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm .RtSv39ZoBOySnb8XQ5hJf:not([hidden]) :is(.BellSwing, .BellUvula) {
+  animation: none;
 }

@@ -26,24 +26,55 @@ if (globalThis.CSS?.supports("animation-timing-function", "linear(0, 1)")) {
   document.head.append(timing);
 }
 
-// Two static alpha images share one outline. The rim is lit by the live CSS
-// accent below the ink, so recolouring never rebuilds these images.
+// Extract the warm reflection as coverage. CSS supplies the colour beneath
+// this translucent graphite layer, so palette changes never touch the pixels.
+function separateLight(pixels) {
+  for (let i = 0; i < pixels.length; i += 4) {
+    const r = pixels[i], g = pixels[i+1], b = pixels[i+2];
+    if (r <= g || r <= b) continue;
+    const light = Math.min(1, (r-b)/132, (r-g)/100, r/202, (255-b)/185);
+    const alpha = 1 - light;
+    pixels[i+3] = 255 * alpha;
+    if (alpha < .004) continue;
+    const shade = Math.max(0, (g - light * 78) / alpha);
+    pixels[i] = pixels[i+1] = pixels[i+2] = shade;
+  }
+}
+
+async function vortexTexture(style) {
+  const img = new Image();
+  img.crossOrigin = 'anonymous';
+  img.src = new URL('../assets/vortex.png', import.meta.url).href;
+  await img.decode();
+  const canvas = document.createElement('canvas');
+  const size = canvas.width = canvas.height = 960;
+  const ctx = canvas.getContext('2d', {willReadFrequently:true});
+  if (!ctx) return;
+  ctx.drawImage(img, 0, 0, size, size);
+  const buffer = ctx.getImageData(0,0,size,size);
+  separateLight(buffer.data);
+  ctx.putImageData(buffer,0,0);
+  canvas.toBlob(blob => {
+    if (!blob || !style.isConnected) return;
+    if (!style.sheet) return;
+    const url = URL.createObjectURL(blob);
+    style.sheet.cssRules[0].style.setProperty('--vortex-light', 'url("' + url + '")');
+    window.addEventListener('pagehide', () => URL.revokeObjectURL(url), {once:true});
+  }, 'image/png');
+}
+
 if (typeof document !== "undefined" && document.documentElement) {
-  // Rounded lobes of different sizes, with continuous tangents at each join.
-  const shape = [
-    'M52 266 C20 199 59 127 136 128 S212 20 307 42',
-    'S384 121 476 104 S619 179 579 248',
-    'S647 354 590 417 S495 429 474 514',
-    'S349 624 282 563 S129 616 93 523',
-    'S132 427 65 380 S68 300 52 266Z'
-  ].join(' ');
-  const image = content => 'url("data:image/svg+xml,' + encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">' + content + '</svg>') + '")';
-  const outline = '<path d="' + shape + '"/>';
-  const ink = '<defs><filter id="soft" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="14"/></filter></defs>' +
-    '<g transform="translate(-21 -12)" filter="url(#soft)">' + outline + '</g>';
+  // Contour in the original artwork's coordinate space. The transparent
+  // outside follows the user's library gradient, including inside the waist.
+  const contour = 'M126 672 C126 514 216 407 340 311 C450 227 493 111 701 88 ' +
+    'C872 69 1023 184 1059 309 C1103 458 947 514 941 681 ' +
+    'C938 773 1053 803 1045 957 C1037 1109 783 1200 563 1176 ' +
+    'C392 1157 126 904 126 672Z';
+  const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254"><path d="' + contour + '"/></svg>';
   const style = document.createElement('style');
   style.textContent = 'body ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j::before {' +
-    '--blob-shape:' + image(outline) + ';--blob-ink:' + image(ink) + ';border-radius:0;box-shadow:none;mask:var(--blob-shape) center/contain no-repeat;}';
+    '--blob-shape:url("data:image/svg+xml,' + encodeURIComponent(svg) + '");' +
+    'mask:var(--blob-shape) center/contain no-repeat;border-radius:0;box-shadow:none;}';
   document.head.append(style);
+  vortexTexture(style).catch(error => console.warn('bl0b: using gradient fallback', error));
 }
