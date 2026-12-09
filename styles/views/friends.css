@@ -37,8 +37,9 @@
   text-shadow: none;
 }
 .friendsui-container .friendsListContainer .friend.ingame ._3sxE7F1LV2IcSX68YsH9dI ._1cB0qtF0paHWWyj1XNcnbG {
-  color: var(--sb-on-selection);
-  background: var(--sb-selection);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-rim);
+  background: var(--sb-lit);
   border-radius: var(--sb-pill);
   padding-inline: 6px;
   max-width: fit-content;
@@ -112,7 +113,7 @@ html.friendsui-container .friendsListContainer .currentUserContainer ._2Ri005Wg_
 }
 html.friendsui-container .friendListHeaderContainer .currentUserContainer .labelHolder svg,
 html.friendsui-container .friendsListContainer .friendsListSectionTitle svg {
-  color: var(--sb-accent);
+  color: color-mix(in srgb, var(--sb-accent) 48%, var(--sb-text));
   fill: currentColor;
 }
 html.friendsui-container .friendsListContainer .friendsListSectionTitle {
@@ -136,17 +137,17 @@ html.friendsui-container body .friendsListContainer .socialTabContainer {
   box-sizing: border-box;
 }
 html.friendsui-container .friendsListContainer .socialTabContainer .activeTab {
-  background: var(--sb-raised);
+  background: var(--sb-lit-row);
   box-shadow: var(--sb-edge);
   border-radius: var(--sb-card);
 }
 html.friendsui-container .friendsListContainer .socialTabContainer .activeTab .tabLabel {
-  color: var(--sb-accent);
+  color: var(--sb-lit-text);
   font-weight: 800;
 }
 html.friendsui-container .friendsListContainer .friendsTabButtonsContainer .SVGIcon_MagnifyingGlass,
 html.friendsui-container .friendsListContainer .friendsTabButtonsContainer .SVGIcon_AddFriend :is(.friendHead, .friendBody, .plusCircle) {
-  color: var(--sb-accent);
+  color: color-mix(in srgb, var(--sb-accent) 48%, var(--sb-text));
   fill: currentColor;
 }
 html.friendsui-container .friendsListContainer .friendsTabButtonsContainer :is(.TabSearchButton, .addFriendButton):hover {
@@ -155,8 +156,8 @@ html.friendsui-container .friendsListContainer .friendsTabButtonsContainer :is(.
 }
 
 html.friendsui-container .friendsTabButtonsContainer .TabSearchButton svg :is(path, circle, line) {
-  stroke: var(--sb-accent);
+  stroke: color-mix(in srgb, var(--sb-accent) 48%, var(--sb-text));
 }
 html.friendsui-container .friendsTabButtonsContainer .TabSearchButton svg path:not([fill="none"]) {
-  fill: var(--sb-accent);
+  fill: color-mix(in srgb, var(--sb-accent) 48%, var(--sb-text));
 }

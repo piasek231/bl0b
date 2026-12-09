@@ -5,7 +5,6 @@ html:root:root {
   --sb-selection: var(--sb-accent);
   --sb-on-selection: var(--sb-on-accent);
   --sb-on-accent: var(--sb-active-dark-on-accent, var(--sb-preset-dark-on-accent));
-  --sb-action-shade: linear-gradient(transparent, transparent);
 }
 @supports (color: color(from red srgb-linear r g b)) {
   html:root:root {

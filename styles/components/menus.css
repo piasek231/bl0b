@@ -22,8 +22,9 @@ html body ._2EstNjFIIZm_WUSKm5Wt7n:has(.contextMenuItem),
 :is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) .contextMenuItem:is(.disabled, [aria-disabled="true"]),
 :is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) :is(.contextMenuLabel, ._2Bb4JC5n6anf32WgmTfeMP) { color: var(--sb-muted); }
 :is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) .contextMenuItem:not(.disabled, [aria-disabled="true"]):is(:hover, :focus-visible, ._18z-3vkWndCBO5WJgFldRK, [aria-expanded="true"]) {
-  background: var(--sb-action-shade), var(--sb-selection);
-  color: var(--sb-on-selection);
+  box-shadow: var(--sb-edge);
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
 }
 :is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) .WUOrULWKkGLl3ZUQdDXg8 + .contextMenuItem._1n7Wloe5jZ6fSuvV18NNWI { border-top-color: transparent; }
 :is(body.ContextMenuPopupBody, body ._2EstNjFIIZm_WUSKm5Wt7n) :is(.WUOrULWKkGLl3ZUQdDXg8, .contextMenuItemHR, [role="separator"]) {
@@ -32,8 +33,9 @@ html body ._2EstNjFIIZm_WUSKm5Wt7n:has(.contextMenuItem),
 }
 /* Match the primary action to the library accent. */
 html.MillenniumWindow_MainSteamWindow ._2EstNjFIIZm_WUSKm5Wt7n .contextMenuItem:has(svg):first-child:not(.disabled):not(:hover) {
-  color: var(--sb-on-accent);
-  background: var(--sb-action-shade), var(--sb-accent);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-primary-rim);
+  background: var(--sb-lit-primary);
 }
 body ._2EstNjFIIZm_WUSKm5Wt7n .contextMenuItem svg { color: inherit; }
 
@@ -64,6 +66,7 @@ html body.ContextMenuPopupBody .contextMenuItem:not(.disabled) {
   text-shadow: none;
 }
 html body.ContextMenuPopupBody .contextMenuItem:not(.disabled):is(:hover, :focus-visible, .Focus) {
-  background: var(--sb-selection);
-  color: var(--sb-on-selection);
+  box-shadow: var(--sb-edge);
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
 }

@@ -12,9 +12,10 @@ const seen = new Map();
 const run = (disabled, reduced=false) => {
   let layer, cleanup;
   const host = {appendChild(node){ layer=node; }};
-  vm.runInNewContext(source,{
+  vm.runInNewContext(source.slice(source.indexOf("\n")),{
+    ready:{then:fn=>fn({})},createBubble:()=>({}),
     document:{documentElement:{},body:host,querySelector:()=>host,
-      createElement:()=>({setAttribute(){},addEventListener(){},remove(){layer=null;}})},
+      createElement:()=>({prepend(){},setAttribute(){},addEventListener(){},remove(){layer=null;}})},
     matchMedia:()=>({matches:reduced}),
     getComputedStyle:()=>({getPropertyValue:key=>key===disabled?"no":key==="--motion-reduce"?"no":"yes"}),
     sessionStorage:{getItem:k=>seen.get(k),setItem:(k,v)=>seen.set(k,v)},

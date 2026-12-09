@@ -25,9 +25,6 @@
       ._3SFRZYIb9Y2q7YsVtB3YKb._2hFLgYbxE-5r06ns3QN334 svg { rotate: 90deg; }
     }
     @container style(--motion-glow: yes) {
-      ._3cykd-VfN_xBxf3Qxriccm ._3yD46y5pd3zOGR7CzKs0mC:hover {
-        box-shadow: var(--sb-shadow), 0 0 0 1px var(--sb-selection), 0 3px 14px color-mix(in srgb,var(--sb-accent) 40%, transparent);
-      }
       ._10GdoB3tQXXGFToQ3yY_SK .ga1hyw11cdBVodrCAidPF { animation: sb-online 2.4s ease-in-out infinite alternate; }
     }
     ._2-O4ZG0KrnSrzISHBKctFQ { transition: color 150ms, background-color 150ms, box-shadow 180ms; }

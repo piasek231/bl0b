@@ -13,12 +13,8 @@ assert.doesNotMatch(read('styles/views/shell.css'),/radial-gradient/);
 console.log('PASS Bubble Gold palette, motion and routing');
 
 const vm = require("node:vm");
-let style;
-const source = read("entry/clouds.js").replace('import.meta.url', '"file:///entry/clouds.js"');
-const {sampledEase:easing, separateLight} = vm.runInNewContext(source+"\n;({sampledEase,separateLight})", {
-  CSS:{supports:()=>true},
-  document:{head:{append(node){style=node;}},createElement:()=>({})}
-});
+const source = read("entry/clouds.js").split("export {")[0].replace('import.meta.url', '"file:///entry/clouds.js"');
+const {separateLight, flow} = vm.runInNewContext(source+"\n;({separateLight,flow})");
 const css = read("styles/views/clouds.css");
 assert.match(css, /position: fixed;\s*inset: 0;\s*margin: auto;/);
 assert.doesNotMatch(css, /--vortex-offset/);
@@ -27,31 +23,60 @@ const pixels = new Uint8ClampedArray([32,41,53,255,202,78,70,255,255,219,182,255
 separateLight(pixels);
 assert.deepEqual([...pixels.slice(0,4)],[32,41,53,255]);
 assert.ok(pixels[7] < 30 && pixels[11] > 100 && pixels[11] < 255);
-assert.match(css,/var\(--vortex-light/);
-assert.match(css,/perspective\(min\([^)]+\)\) rotateX\(.+rotateY\(/);
-assert.doesNotMatch(read("entry/clouds.js"),/setInterval|requestAnimationFrame|<animate/);
-assert.match(read("entry/clouds.js"),/--blob-shape/);
-assert.match(css,/sb-bubble-morph 16s/);
-assert.match(css,/linear-gradient\(to top,\s*color-mix\(in srgb, var\(--sb-accent\)/);
-assert.match(css,/linear-gradient\(to bottom,\s*color-mix\(in srgb, var\(--sb-accent\)/);
-assert.match(css,/radial-gradient[^;]*var\(--sb-accent\)/);
-assert.ok(!css.includes("sb-clay") && !css.includes("sb-bead"));
-for (const seconds of [4]) {
-  const curve=easing(seconds,30);
-  assert.ok(style.textContent.includes(curve));
-  const stops=curve.slice(7,-1).split(",").map(s=>s.split(" ").map(parseFloat));
-  assert.equal(stops.length,seconds*30+1);
-  assert.deepEqual(stops[0].slice(0,2),[0,0]);
-  assert.equal(stops.at(-1)[2],100);
-  assert.equal(stops.at(-1)[0],1);
-  assert.equal(stops[seconds*15][0],.5);
-  for(let i=1;i<stops.length;i++){
-    assert.equal(stops[i-1][2],stops[i][1]);
-    assert.ok(stops[i][0]>=stops[i-1][0]);
-    assert.ok(Math.abs(stops[i][0]+stops[stops.length-1-i][0]-1)<.00002);
+assert.doesNotMatch(css,/perspective|rotate[XYZ]?\(/);
+assert.doesNotMatch(read("styles/motion/startup.css").split("@keyframes sb-burst")[0], /rotate|radial-gradient\(ellipse/);
+assert.match(read("entry/startup.js"),/createBubble/);
+for(let i=0;i<64;i++) {
+  const t = i*Math.PI/32;
+  for(let y=0;y<=1;y+=.01) {
+    const a=flow(y,t), b=flow(y,t+2*Math.PI);
+    assert.ok(a.v >= 0 && a.v <= 1 && flow(y+.001,t).v > a.v);
+    assert.ok(Math.abs(a.x-b.x)<1e-8 && Math.abs(a.width-b.width)<1e-8);
+    assert.ok(Math.abs(a.x)<.05 && Math.abs(a.width-1)<.1);
   }
 }
-console.log("PASS Bubble Gold timing, symmetry and continuity of step boundaries");
+assert.notEqual(flow(.2,1).width,flow(.7,1).width);
+console.log("PASS liquid contour, periodicity, shared intro and texture");
 
-assert.doesNotMatch(css.split("@keyframes sb-bubble-morph")[1].split("@media")[0],/border-radius|box-shadow/);
-assert.doesNotMatch(css,/::before\s*\{[^}]*--sb-bubble-ease:/);
+// Steam fixed canvases can be visible even when IntersectionObserver says otherwise.
+let tick, resize, moving = true, draws = 0;
+const listeners = {};
+const ctx = { clearRect(){}, scale(){}, fill(){}, drawImage(){ draws++; } };
+const doc = {
+  createElement:()=>({clientWidth:32, isConnected:true, setAttribute(){}, getContext:()=>ctx,
+    addEventListener(name,fn){ listeners[name]=fn; }, remove(){}}),
+  addEventListener(name,fn){ listeners[name]=fn; },
+  removeEventListener(name){ delete listeners[name]; }
+};
+const make = vm.runInNewContext(source.replace("typeof document === 'undefined'", "true")+"\ncreateBubble", {
+  document:doc, window:{addEventListener(){},removeEventListener(){}},
+  performance, devicePixelRatio:1, Path2D:class {},
+  getComputedStyle:()=>({color:'red',getPropertyValue:()=>moving?'yes':'no'}),
+  ResizeObserver:class {constructor(fn){resize=fn;} observe(){} disconnect(){}},
+  setTimeout(fn){tick=fn;},clearTimeout(){tick=null;}
+});
+const layer = make({width:960});
+resize();
+assert.ok(tick && draws >= 32);
+doc.hidden=true;
+listeners.visibilitychange();
+assert.equal(tick,null);
+doc.hidden=false;
+listeners.visibilitychange();
+assert.ok(tick);
+layer.clientWidth=0;
+resize();
+assert.equal(tick,null);
+layer.clientWidth=32;
+moving=false;
+draws=0;
+resize();
+assert.equal(draws,1);
+assert.equal(tick,null);
+const intro = make({width:960},true);
+resize();
+assert.ok(tick);
+intro.isConnected=false;
+tick();
+assert.equal(tick,null);
+console.log("PASS hidden library, static frame and independent startup");

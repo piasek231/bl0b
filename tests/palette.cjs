@@ -26,7 +26,7 @@ vm.runInNewContext(fs.readFileSync(web.TargetJs, "utf8"), {
     PostMessageToParent(name, value) { events.message(name, value, url); }
   }}}
 });
-assert.equal(props.size,11);
+assert.equal(props.size,12);
 assert.equal(props.get("--sb-background"),color);
 desktop.getComputedStyle = () => ({getPropertyValue: key =>
   key.startsWith("--motion-") ? (key === "--motion-reduce" ? "no" : "yes") : color});
@@ -36,7 +36,7 @@ assert.equal(props.get("--sb-panel"),color);
 events["finished-request"]("https://steamcommunity.com.example.com/");
 events.message("other", "ready", url);
 assert.equal(sent,2);
-assert.equal(props.size,17);
+assert.equal(props.size,18);
 assert.equal(props.get("--motion-reduce"),"no");
 assert.equal(props.get("--motion-pages"),"yes");
 receive("SoftBluePalette", Array(11).fill("invalid").join(","));
@@ -57,6 +57,12 @@ for (const value of ["yes","no"]) {
   assert.equal(props.get("--clouds-profile"),value);
 }
 assert.equal(sent,5);
+const previous = desktop.getComputedStyle();
+desktop.getComputedStyle = () => ({getPropertyValue: key =>
+  key === "--sb-lit-text" ? "#FAEEDD" : previous.getPropertyValue(key)});
+tick();
+assert.equal(props.get("--sb-lit-text"), "#FAEEDD");
+assert.equal(sent,6);
 cleanup();
 assert.deepEqual(events,{});
 console.log("PASS palette delivery, filtering and cleanup");

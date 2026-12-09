@@ -46,8 +46,9 @@ body ._2q70uOe6xM3-c5XIVfBLe6 ._2rqTSCLSSEycEiuCS_OkpX :is(._12pDikfkuNH_o3MHKU1
 }
 body .Ma65KR7z4XhZl4vJvxf4D ._3IWn-2rn7x98o5fDd0rAxb:is(:hover, :focus-within) ._1J1LQ0vGtpM3n0xw7XwQM6,
 body ._2sNr7PFYcJZWNkEMCDVVPR ._1LJqx_qFOC8199RBQO5kU8 {
-  background: var(--sb-selection);
-  color: var(--sb-on-selection);
+  box-shadow: var(--sb-rim);
+  background: var(--sb-lit);
+  color: var(--sb-lit-text);
   border-radius: var(--sb-pill);
 }
 body .Ma65KR7z4XhZl4vJvxf4D ._3IWn-2rn7x98o5fDd0rAxb:is(:hover, :focus-within) ._1J1LQ0vGtpM3n0xw7XwQM6 ._36QQLBgXFUVTOhU9jMkCWD { color: inherit; }
@@ -61,8 +62,9 @@ body ._2sNr7PFYcJZWNkEMCDVVPR .DialogDropDown {
   box-shadow: var(--sb-shadow);
 }
 body ._2sNr7PFYcJZWNkEMCDVVPR .DialogDropDown:is(:hover, :focus-visible) {
-  background: var(--sb-selection);
-  color: var(--sb-on-selection);
+  box-shadow: var(--sb-rim);
+  background: var(--sb-lit);
+  color: var(--sb-lit-text);
 }
 body ._2sNr7PFYcJZWNkEMCDVVPR .DialogDropDown :is(.DialogDropDown_CurrentDisplay, svg) { color: inherit; }
 body ._2sNr7PFYcJZWNkEMCDVVPR .DialogLabel { color: var(--sb-muted); }

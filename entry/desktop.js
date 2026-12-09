@@ -69,7 +69,8 @@ function syncPages() {
       const profile = style.getPropertyValue("--clouds-profile").trim();
       const flags = ["enabled","reduce","pages","shimmer","spring","glow"].map(key =>
         style.getPropertyValue("--motion-" + key).trim());
-      const signature = [...raw, ...flags, profile].join("|");
+      const activeText = style.getPropertyValue("--sb-lit-text").trim();
+      const signature = [...raw, ...flags, profile, activeText].join("|");
       if (signature === last) {
         if (onlyChanges !== true) browser.PostMessage(channel, payload);
         return;
@@ -78,7 +79,7 @@ function syncPages() {
       if (colors.every(c => /^#[0-9a-f]{6}$/i.test(c))) {
         const motion = flags.every(v => v === "yes" || v === "no") ? flags.join(",") : "";
         const preference = ["yes","no"].includes(profile) ? profile : "";
-        payload = [colors.join(","), motion, preference].join("|");
+        payload = [colors.join(","), motion, preference, paletteHex(activeText) || "#ffffff"].join("|");
         browser.PostMessage(channel, payload);
         last = signature;
       }

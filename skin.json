@@ -18,7 +18,7 @@
               ".FullModalOverlay",
               "^(?!https?://).*(?:Menu|Supernav)$",
               "^https://(?:store\\.steampowered\\.com|steamcommunity\\.com)/.*$",
-              "^Steam Big Picture Mode$",
+              "^(?:Steam Big Picture Mode|MainMenu_uid[0-9]+)$",
               ".GamepadMode",
               "^SP Overlay: [0-9]+/[0-9]+/[0-9]+$"
             ],
@@ -43,7 +43,7 @@
               ".FullModalOverlay",
               "^(?!https?://).*(?:Menu|Supernav)$",
               "^https://(?:store\\.steampowered\\.com|steamcommunity\\.com)/.*$",
-              "^Steam Big Picture Mode$",
+              "^(?:Steam Big Picture Mode|MainMenu_uid[0-9]+)$",
               ".GamepadMode",
               "^SP Overlay: [0-9]+/[0-9]+/[0-9]+$"
             ],
@@ -68,7 +68,7 @@
               ".FullModalOverlay",
               "^(?!https?://).*(?:Menu|Supernav)$",
               "^https://(?:store\\.steampowered\\.com|steamcommunity\\.com)/.*$",
-              "^Steam Big Picture Mode$",
+              "^(?:Steam Big Picture Mode|MainMenu_uid[0-9]+)$",
               ".GamepadMode",
               "^SP Overlay: [0-9]+/[0-9]+/[0-9]+$"
             ],
@@ -312,11 +312,13 @@
     },
     {
       "MatchRegexString": ".ModalDialogPopup",
-      "TargetCss": "entry/popup.css"
+      "TargetCss": "entry/popup.css",
+      "TargetJs": "entry/settings-icons.js"
     },
     {
       "MatchRegexString": ".FullModalOverlay",
-      "TargetCss": "entry/popup.css"
+      "TargetCss": "entry/popup.css",
+      "TargetJs": "entry/settings-icons.js"
     },
     {
       "MatchRegexString": "^(?!https?://).*(?:Menu|Supernav)$",
@@ -328,7 +330,7 @@
       "TargetJs": "entry/palette.js"
     },
     {
-      "MatchRegexString": "^Steam Big Picture Mode$",
+      "MatchRegexString": "^(?:Steam Big Picture Mode|MainMenu_uid[0-9]+)$",
       "TargetCss": "entry/game.css"
     },
     {

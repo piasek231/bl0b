@@ -18,15 +18,24 @@ body ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j {
   isolation: isolate;
   /* A fixed decoration must never paint across the resizable sidebar. */
   clip-path: inset(0);
-  --sb-bubble-ease: ease-in-out;
 }
+/* A short marker mounts the canvas even if the library renders after startup. */
+@keyframes sb-mount-blob { from { opacity: 0; } to { opacity: 0; } }
+._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  animation: sb-mount-blob 1ms;
+}
+.sb-liquid { display: none; }
+.sb-liquid, .sb-startup .sb-bubble { color: var(--sb-accent); }
 /* Keep the center relative to the whole Steam window, independent of sidebar width. */
 ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j:has(
   ._2l416KfEtI4CL0mCUEmOBw, ._2gSXCB6PbOlMxslr8hm6dm,
   ._2AUVZlzQq67qe3yhLZsPPB, ._2sNr7PFYcJZWNkEMCDVVPR,
   .u1xD3KJEgksF_J_5TLZzO:not(.In4ZEtd8Fljm15SdSEGXT)
-)::before {
-  content: "";
+) > .sb-liquid {
+  display: block;
   position: fixed;
   inset: 0;
   margin: auto;
@@ -35,33 +44,17 @@ body ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j {
   width: min(74vmin, 960px, 61vw);
   aspect-ratio: 1;
   height: min(74vmin, 960px, 61vw);
-  border-radius: 58% 42% 46% 54% / 56% 37% 63% 44%;
-  transform: perspective(min(105vmin, 1360px)) rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(1);
-  background:
-    var(--vortex-light, radial-gradient(ellipse at 63% 37%, transparent 1%, #08090ae8 12%, var(--sb-surface) 38%, #090b0ff5 63%, transparent 75%)) center/contain no-repeat,
-    radial-gradient(ellipse at 72% 33%, var(--sb-accent), transparent 26%),
-    linear-gradient(145deg, var(--sb-glint), var(--sb-accent) 72%, color-mix(in srgb, var(--sb-accent) 70%, white));
+  transition: color 1ms;
 }
-/* Tilt the cached texture in perspective. Near edges swell while the far
-   edge recedes. The outline, reflected light and curl stay registered. */
-@keyframes sb-bubble-morph {
-  0%, 100% { transform: perspective(min(105vmin, 1360px)) rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(1); }
-  25% { transform: perspective(min(105vmin, 1360px)) rotateX(17deg) rotateY(-12deg) rotateZ(6deg) scale(.98,1.04); }
-  50% { transform: perspective(min(105vmin, 1360px)) rotateX(-8deg) rotateY(-19deg) rotateZ(-4deg) scale(1.07,.97); }
-  75% { transform: perspective(min(105vmin, 1360px)) rotateX(-15deg) rotateY(16deg) rotateZ(-9deg) scale(1.01,1.05); }
-}
+@keyframes sb-flow-enabled { from { opacity: 1; } to { opacity: 1; } }
 @media (prefers-reduced-motion: no-preference) {
   @container style(--motion-enabled: yes) and style(--motion-reduce: no) and style(--motion-clouds: yes) {
-    ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j::before {
-      animation: sb-bubble-morph 16s var(--sb-bubble-ease) infinite;
+    body ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j > .sb-liquid {
+      --sb-flow: yes;
+      animation: sb-flow-enabled 1ms;
     }
     @container style(--motion-pages: yes) {
-      ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j::before {
-        animation-name: sb-bubble-morph, sb-fade;
-        animation-duration: 16s, 600ms;
-        animation-timing-function: var(--sb-bubble-ease), ease-out;
-        animation-iteration-count: infinite, 1;
-      }
+      body ._3BFcmjAaMyP6GTPwc0VyWi ._2Dd4T78PcCTUVgOtDGFY5j > .sb-liquid { animation: sb-fade 600ms ease-out; }
     }
   }
 }

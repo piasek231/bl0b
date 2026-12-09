@@ -68,13 +68,13 @@
   }
   body.profile_page .recent_game .game_info_cap img { border-radius: 10px; }
   body.profile_page .profile_header .btn_profile_action:not(.btn_profile_action_disabled) {
-    background: var(--sb-action-shade), var(--sb-accent);
-    color: var(--sb-on-accent);
-    box-shadow: var(--sb-shadow);
+    background: var(--sb-lit-primary);
+    color: var(--sb-lit-text);
+    box-shadow: var(--sb-primary-rim);
     border-radius: var(--sb-pill);
   }
   body.profile_page .profile_header .btn_profile_action:not(.btn_profile_action_disabled) > span {
-    color: var(--sb-on-accent);
+    color: var(--sb-lit-text);
     border-radius: inherit;
     background: transparent;
   }

@@ -104,8 +104,9 @@ body ._3LE-6w1ItIAB4CKJFCa3Od button {
   border-radius: var(--sb-pill);
 }
 body ._3LE-6w1ItIAB4CKJFCa3Od button:hover {
-  color: var(--sb-on-selection);
-  background: var(--sb-selection);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-rim);
+  background: var(--sb-lit);
 }
 body ._3LE-6w1ItIAB4CKJFCa3Od ._2SAb6geDpe6toA1GaP0GjH {
   background: transparent;
@@ -131,8 +132,9 @@ body .UVeN0kaD3zv1feMj_mMw5._3xi-HLpFVHaakihoqhQ_6C :is(.LibriMVXcLl1HB60ZUp78, 
   box-shadow: none;
 }
 body .UVeN0kaD3zv1feMj_mMw5 ._1WdC0YUP8FT0dYWZ-QIVZL {
-  background: var(--sb-accent);
-  color: var(--sb-on-accent);
+  box-shadow: var(--sb-edge);
+  background: var(--sb-soft);
+  color: var(--sb-text);
   border-radius: var(--sb-card) var(--sb-card) 0 0;
   text-shadow: none;
 }

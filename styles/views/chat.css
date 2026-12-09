@@ -20,14 +20,14 @@
 }
 .friendsui-container .chatTabList ._2XZq-_f6npaQdAgeRzKIkz.Yd-DsWkYiFiYwpci--Yk_,
 .friendsui-container .chatWindow .chatRoomTextChannel.ActiveTextChannel {
-  background: var(--sb-action-shade), var(--sb-selection);
-  color: var(--sb-on-selection);
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
   border-radius: var(--sb-card);
-  box-shadow: var(--sb-shadow);
+  box-shadow: var(--sb-edge);
 }
-.friendsui-container .chatTabList .Yd-DsWkYiFiYwpci--Yk_ ._4ZTzGZ5TTgFyfw1DcXLXS .nOdcT-MoOaXGePXLyPe0H { color: var(--sb-on-selection); }
+.friendsui-container .chatTabList .Yd-DsWkYiFiYwpci--Yk_ ._4ZTzGZ5TTgFyfw1DcXLXS .nOdcT-MoOaXGePXLyPe0H { color: var(--sb-lit-text); }
 .friendsui-container .chatWindow :is(.chatRoomGroupHeaderName, .chatRoomName, .chatRoomTextChannelName, .chatRoomVoiceChannelName, .groupName) { color: var(--sb-text); }
-.friendsui-container .chatWindow .ActiveTextChannel .chatRoomTextChannelName { color: var(--sb-on-selection); }
+.friendsui-container .chatWindow .ActiveTextChannel .chatRoomTextChannelName { color: var(--sb-lit-text); }
 .friendsui-container .chatWindow :is(.chatRoomGroupHeaderTagline, .FriendChatTimeStamp, .msg.timeDivision:not(.new_messages), .FriendChatTypingNotification, .chatRoomTextChannelsGroup, .chatRoomVoiceChannelsGroup) {
   color: var(--sb-muted);
   text-shadow: none;
@@ -62,8 +62,9 @@
 }
 .friendsui-container .chatWindow .chatEntry ._113iuw_HlE_qSgt9cGWCSv::placeholder { color: var(--sb-muted); }
 .friendsui-container .chatWindow .chatEntry .RVIs84dAE6wHcjH9tkinc:not(.jaQN2IyN4P8LZXJ6P11qy, :disabled) {
-  color: var(--sb-on-accent);
-  background: var(--sb-action-shade), var(--sb-accent);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-primary-rim);
+  background: var(--sb-lit-primary);
   border-radius: var(--sb-pill);
 }
 .friendsui-container .chatWindow .chatEntry ._2WfNoLBdfKwyutA6ho4aSH {

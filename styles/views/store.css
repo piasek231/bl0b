@@ -42,7 +42,8 @@ body.v6 .home_page_body_ctn .store_main_capsule .discount_prices {
 }
 body.v6 .home_page_body_ctn .store_main_capsule .discount_original_price { color: var(--sb-muted); }
 body.v6 .home_page_body_ctn .carousel_container .arrow {
-  background-color: var(--sb-accent);
+  background-color: var(--sb-surface);
+  box-shadow: var(--sb-rim);
   border-radius: var(--sb-pill);
 }
 body.v6 .home_page_body_ctn :is(.home_tab_button, .home_section_button a, .tab_see_more a),
@@ -58,8 +59,9 @@ body.v6 .home_page_body_ctn :is(.home_tab_button .tab_content, .home_section_but
   border-radius: inherit;
 }
 body.v6 .home_page_body_ctn .home_tab_button:is(.active, :hover, [aria-selected="true"]) {
-  color: var(--sb-on-selection);
-  background: var(--sb-action-shade), var(--sb-selection);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-rim);
+  background: var(--sb-lit);
 }
 body.v6 .home_page_body_ctn .home_tabs_sections .tab_row_item,
 body.v6.search_page .search_results a.search_result_row {
@@ -123,3 +125,26 @@ body.v6 [data-featuretarget="store-menu-v7"] input[type="text"] {
   box-shadow: var(--sb-shadow);
 }
 body.v6 [data-featuretarget="store-menu-v7"] input[type="text"]::placeholder { color: var(--sb-muted); }
+
+/* Keep the field and the submit control on one surface without clipping suggestions. */
+body.v6 [data-featuretarget="store-menu-v7"] .Tx-rbJxeMFs- {
+  background: var(--sb-surface);
+  border-radius: var(--sb-pill);
+  box-shadow: var(--sb-edge);
+}
+body.v6 [data-featuretarget="store-menu-v7"] .Tx-rbJxeMFs- input[type="text"] {
+  background: transparent;
+  box-shadow: none;
+  border-color: transparent;
+  padding-inline-start: 14px;
+}
+body.v6 [data-featuretarget="store-menu-v7"] .Tx-rbJxeMFs-:focus-within { outline: var(--sb-focus); }
+body.v6 [data-featuretarget="store-menu-v7"] .A42lZ-U1dhI-,
+body.v6 .home_page_body_ctn a.home_gift_card_link {
+  background: var(--sb-lit);
+  box-shadow: var(--sb-rim);
+  border-radius: var(--sb-pill);
+  color: var(--sb-lit-text);
+}
+body.v6 [data-featuretarget="store-menu-v7"] .A42lZ-U1dhI-:hover,
+body.v6 .home_page_body_ctn a.home_gift_card_link:hover { box-shadow: var(--sb-halo); }

@@ -90,6 +90,7 @@ foreach ($useCustom in $false,$true) {
     Route 'https://store.steampowered.com.example.org/' @() ''
     Route 'Steam Big Picture Mode' @('.GamepadMode','.BasicUI') game
     Route 'Steam Big Picture Mode' @() game
+    Route 'MainMenu_uid23' @() game
     Route 'Tryb Big Picture' @('.GamepadMode') game
     Route 'SP Overlay: 1234/12/3' @('.DesktopUI') game
     Route 'SP Overlay: 1234/12/3' @('.GamepadMode') game

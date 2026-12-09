@@ -6,7 +6,7 @@ body ._1FyBL6obxHQ2Z2CsaV2Gbz :is(._3zuICQ63IRympzZ6qgs-5O, .b5YdRXAobg5HWhcfAlI
 body ._1FyBL6obxHQ2Z2CsaV2Gbz :is(.xaKMOMnrD4cxBofrqNxTd, .HxqeaLbjhdRiSTK8ZFwxJ, .t4XYbyKAM5Yz-nmWNHSLB, ._2Dfy8vuNMdABIKGO2KHbVF, ._3sCkhDJ57IT9iI8VuF4bSe, ._3OwCSCZC5BPFq4X7PLVzKp) {
   color: var(--sb-muted);
 }
-body ._1FyBL6obxHQ2Z2CsaV2Gbz :is(.vgVsCDEci0IK6JY9IrT9w, ._3lj3-GDYOlcoIFB3fFo1ko, ._1SKB0Xc7OpWlOlr-wSi8ho, .X3pN_ESh0aoxmm2nK65Hu) {
+body ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody :is(.vgVsCDEci0IK6JY9IrT9w, ._3lj3-GDYOlcoIFB3fFo1ko, ._1SKB0Xc7OpWlOlr-wSi8ho, .X3pN_ESh0aoxmm2nK65Hu) {
   background: var(--sb-lift), var(--sb-panel);
   border-radius: 12px;
   box-shadow: var(--sb-edge);
@@ -24,3 +24,29 @@ body ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody .F0RwwSil7eAxsLls7SH-E ._2Dfy8vuNMdABI
   font-weight: 600;
 }
 
+body ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody .vgVsCDEci0IK6JY9IrT9w {
+  padding: 8px 12px;
+  box-sizing: border-box;
+}
+body ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody .vgVsCDEci0IK6JY9IrT9w .b5YdRXAobg5HWhcfAlIeZ,
+body ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody .vgVsCDEci0IK6JY9IrT9w ._1KmR8MOpvgQ9OO2AmwOCca { color: var(--sb-text); }
+body ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG {
+  background: var(--sb-panel);
+  color: var(--sb-text);
+  border-radius: 10px;
+}
+body ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG:hover { background: var(--sb-hover); }
+body ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG.dB7T-kfL2b2b0jd9Zg9fa {
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-edge);
+}
+body ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG.dB7T-kfL2b2b0jd9Zg9fa ._2d_FE9TOpHt1FsYhLEpjCp {
+  border-color: var(--sb-accent);
+  accent-color: var(--sb-accent);
+}
+
+/* Steam requests zero padding for the introduction above the versions table. */
+body ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody:has(._3jWpi0kJp_piNEvdMufMmy) .eKmEXJCm_lgme24Fp_HWt.kSXF93bSHe9G2fC96Bf8X {
+  padding: 10px 12px;
+}

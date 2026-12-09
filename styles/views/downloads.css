@@ -26,7 +26,7 @@ body ._1bq4x9pa4-9RLY-dXWUZTp {
   color: var(--sb-muted);
   text-shadow: none;
 }
-._1bq4x9pa4-9RLY-dXWUZTp ._1CTr1yKRkOXnJ4gSS1-1A3 { background: var(--sb-border); }
+._1bq4x9pa4-9RLY-dXWUZTp ._1CTr1yKRkOXnJ4gSS1-1A3 { background: transparent; height: 0; }
 ._1bq4x9pa4-9RLY-dXWUZTp ._1VNuYHM6BPBOJspC6zPf5r:not(._3-SbBb63lDnu6LzKV-q3Cg, ._2m6Q3ca-wXeLIVShFCO51T) {
   background: var(--sb-raised);
   color: var(--sb-text);
@@ -45,8 +45,9 @@ body ._1bq4x9pa4-9RLY-dXWUZTp {
   box-shadow: var(--sb-shadow);
 }
 ._1bq4x9pa4-9RLY-dXWUZTp :is(._25orrwWG_3Sxt7Cez3seLV, ._1GdR5LbENV7LOGROJBxohI, .wLQrwye_1FusReFo2MyGF):hover {
-  background: var(--sb-selection);
-  color: var(--sb-on-selection);
+  box-shadow: var(--sb-rim);
+  background: var(--sb-lit);
+  color: var(--sb-lit-text);
 }
 ._1bq4x9pa4-9RLY-dXWUZTp :is(button, [tabindex]):focus-visible {
   outline: var(--sb-focus);

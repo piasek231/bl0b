@@ -52,9 +52,9 @@ body.responsive_page:has(#AppHubCards) .apphub_sectionTabs .apphub_sectionTab {
   box-shadow: var(--sb-edge);
 }
 body.responsive_page:has(#AppHubCards) .apphub_sectionTabs .apphub_sectionTab:is(.active, :hover) {
-  background: var(--sb-action-shade), var(--sb-selection);
-  color: var(--sb-on-selection);
-  box-shadow: var(--sb-shadow);
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-edge);
 }
 body.responsive_page #AppHubCards .apphub_Card,
 body.responsive_page #AppHubCards .apphub_Card .apphub_CardBG {
@@ -89,8 +89,9 @@ body.responsive_page .community_home_sort_options .community_home_sort_buttons a
   box-shadow: var(--sb-shadow);
 }
 body.responsive_page .community_home_sort_options .community_home_sort_buttons a:is(.btn_darkblue_white_innerfade, :hover) {
-  background: var(--sb-selection);
-  color: var(--sb-on-selection);
+  box-shadow: var(--sb-edge);
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
 }
 body.responsive_page .community_home_sort_options .community_home_sort_buttons a > span {
   color: var(--sb-text);
@@ -99,7 +100,7 @@ body.responsive_page .community_home_sort_options .community_home_sort_buttons a
   text-shadow: none;
 }
 body.responsive_page .community_home_sort_buttons a:is(.btn_darkblue_white_innerfade, :hover) > span {
-  -webkit-text-fill-color: var(--sb-on-selection);
+  -webkit-text-fill-color: var(--sb-lit-text);
 }
 body.responsive_page #AppHubCards .apphub_Card .apphub_CardContentMain :is(.apphub_CardContentGuideTitle, .apphub_CardContentGuideDesc, .apphub_CardContentGuideForApp, .apphub_CardContentType.guide, .apphub_CardContentDiscussionText, .apphub_CardContentNewsDesc, .apphub_CardTextContent, .apphub_CardContentTitle, .apphub_CardTextContent a, .apphub_CardContentGuideTitle a, .whiteLink) {
   color: var(--sb-text);
@@ -136,4 +137,101 @@ body.apphub_blue.responsive_page:has(#AppHubCards) .apphub_HeaderTop {
   padding-inline: 10px;
 }
 
+/* Legacy forum and workshop directories. Keep cover art and activity indicators. */
+html body:has(.discussions_page, #BG_top_workshop),
+body .discussions_page, body:has(#BG_top_workshop) .responsive_page_template_content {
+  background: var(--sb-background);
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+}
+body .discussions_page :is(.discussions_forum_row, .recent_game_discussion, .rightbox, .forum_list_right, .discussionSearchTextContainer),
+body:has(#BG_top_workshop) :is(.browseApps, .browseAppsTitleContainer, .searchApps, .workshopAppsSort, .appItem) {
+  background: var(--sb-raised);
+  color: var(--sb-text);
+  border-radius: 12px;
+  box-shadow: var(--sb-edge);
+}
+body .discussions_page :is(.large_title, .discussion_primary_header, .discussions_forumlist_forumname, .recent_game_discussion_name, h1, h2, a),
+body:has(#BG_top_workshop) :is(.browseAppsTitle, .mainSectionHeader, .rightbox_list_option_content) {
+  color: var(--sb-text);
+  text-shadow: none;
+}
+body .discussions_page :is(.recent_game_discussion_count, .steam_discussions_intro, .discussions_forumlist_topiccount, .discussions_forumlist_lastpost),
+body:has(#BG_top_workshop) :is(.subtitle, .workshopAppsSortTitle, .appNumItems),
+body #AppHubCards .apphub_Card :is(.apphub_CardContentViewers, .apphub_CardContentMore, .found_helpful, .date_posted) {
+  color: var(--sb-muted);
+}
+body .discussions_page .discussionSearchText, body #workshopSearchText {
+  color: var(--sb-text);
+  background: var(--sb-surface);
+  border-color: var(--sb-border);
+  border-radius: 10px;
+}
+body .discussions_page .discussionSearchText::placeholder, body #workshopSearchText::placeholder {
+  color: var(--sb-muted);
+  opacity: 1;
+}
+body .discussions_page :is(.recent_game_discussion, .discussions_forum_row):hover,
+body:has(#BG_top_workshop) .workshopAppsSort .browseOption:hover { background: var(--sb-hover); }
+body .discussions_page .group_tab, body .sharedfiles_tabs_ctn a.sectionTab,
+body:has(#BG_top_workshop) .workshopAppsSort .browseOption {
+  background: var(--sb-panel);
+  border-radius: var(--sb-pill);
+  color: var(--sb-text);
+  border-color: transparent;
+}
+body .sharedfiles_tabs_ctn a.sectionTab { padding-inline: 9px; }
+body .discussions_page .group_tab:is(.active, :hover),
+body .sharedfiles_tabs_ctn a.sectionTab:is(.active, :hover),
+body:has(#BG_top_workshop) .workshopAppsSort .browseOption.selected {
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-edge);
+}
+body .sharedfiles_tabs_ctn a.sectionTab > span,
+body .discussions_page .group_tab > span,
+body:has(#BG_top_workshop) .workshopAppsSort .browseOption .rightbox_list_selection_background {
+  background: transparent;
+  border-color: transparent;
+  color: inherit;
+}
+body .discussions_page .responsive_tab_baseline,
+body .sharedfiles_tabs_ctn .responsive_tab_baseline { background: transparent; }
 
+/* Community Market uses its own React shell. Leave all transaction controls intact. */
+body .MCrEfjh4wsk-:has(.SxMdVrGe9aY- > h1) :is(.CDvHbFA-ong-, .NukVMmfB1P8-, .Cq7FQuRHhs0-) {
+  background: var(--sb-background);
+  color: var(--sb-text);
+}
+/* Valve paints the full-width banner on the capped inner column's pseudo-element. */
+body .FNhAUA3fabk-:has(.SxMdVrGe9aY- > h1) {
+  background: var(--sb-panel);
+}
+body .FNhAUA3fabk- .oezn6J72GJQ-:has(.SxMdVrGe9aY- > h1)::before {
+  background: linear-gradient(110deg, var(--sb-soft), var(--sb-panel));
+  opacity: 1;
+}
+body .FNhAUA3fabk- .oezn6J72GJQ-:has(.SxMdVrGe9aY- > h1) {
+  background: transparent;
+  color: var(--sb-text);
+}
+body .FNhAUA3fabk- .PwGZnF9BFA8-:has(input[role="combobox"]),
+body .MCrEfjh4wsk-:has(.SxMdVrGe9aY- > h1) .MPozSm4qVFY- .ekE5QEU9qis- {
+  background-color: var(--sb-panel);
+  border-radius: var(--sb-card);
+  box-shadow: var(--sb-edge);
+}
+body .FNhAUA3fabk- .oezn6J72GJQ- .vPhrHDFfH0U- { background: transparent; opacity: .14; }
+body .FNhAUA3fabk- .GbL3w9xoEuc- > span { color: var(--sb-muted); }
+body .discussions_page :is(.global_discussion_search_ctn, #GlobalDiscussionSearchForm, .discussionSearchTextContainer) {
+  background: var(--sb-surface);
+  border-radius: 12px;
+  box-shadow: none;
+}
+body .discussions_page .discussionSearchTextSubmitImg { filter: grayscale(1); }
+body .discussions_page :is(.discussion_tab_content_area, .group_content.bottomless, .grouppage_content_area, #discussions_tab_contents) {
+  border-top-color: transparent;
+  background: transparent;
+}
+body .discussions_page .rightbox_content_header { color: var(--sb-muted); }
+body:has(#BG_top_workshop) .workshopAppsSort .browseOption { margin-block: 3px; }

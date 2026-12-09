@@ -24,6 +24,7 @@ function libraryIcons() {
   // Steam mounts the sticky action bar outside the scrolling game page.
   const game = ':is(._2l416KfEtI4CL0mCUEmOBw, ._3fLo166MlaNqP8r8tTyRz)';
   const clock = 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2';
+  const gear = 'M10 2h4l.7 2.6 2 .9 2.5-1.1 2 3.5-2 2.1v4l2 2.1-2 3.5-2.5-1.1-2 .9L14 22h-4l-.7-2.6-2-.9-2.5 1.1-2-3.5 2-2.1v-4l-2-2.1 2-3.5 2.5 1.1 2-.9ZM15.5 12a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0';
   const shapes = [
     [list, 'svg.SVGIcon_SortBy', clock, 18],
     [list, 'svg.SVGIcon_ReadyToPlay', 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M10 8l6 4-6 4Z', 18],
@@ -31,7 +32,9 @@ function libraryIcons() {
     [list, '.MenuHeader svg.SVGIcon_DownArrowContextMenu', 'M5 9l7 7 7-7', 14],
     [game, '.PlaytimeIcon svg', clock, 22],
     [game, '.AchievementSVG svg', 'M6 3h12v5a6 6 0 0 1-12 0ZM6 5H2q0 7 5 7m11-7h4q0 7-5 7M12 14v6m-5 1h10', 23],
-    [game, '.MenuButton svg.SVGIcon_Settings', 'M10 2h4l.7 2.6 2 .9 2.5-1.1 2 3.5-2 2.1v4l2 2.1-2 3.5-2.5-1.1-2 .9L14 22h-4l-.7-2.6-2-.9-2.5 1.1-2-3.5 2-2.1v-4l-2-2.1 2-3.5 2.5 1.1 2-.9ZM15.5 12a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0', 19],
+    [game, '.MenuButton svg.SVGIcon_Settings', gear, 19],
+    ['._1bq4x9pa4-9RLY-dXWUZTp', ':is(.lzk4zNVWG2zPV5Mk_o5GL, ._25orrwWG_3Sxt7Cez3seLV) svg', gear, 18],
+    ['._2gSXCB6PbOlMxslr8hm6dm', '._1eFe5VbyACJE4RVGpOWKMC svg', gear, 17],
     [game, '.MenuButton svg.InfoIcon', 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 11v6m0-10v.4', 19],
     [game, '.FavoriteButton svg', 'M12 21 3.8 13C-2 6 7 0 12 6 17 0 26 6 20.2 13Z', 19],
     [game, '.PlayButton svg.SVGIcon_Play', 'M6 3l14 9-14 9Z', 19],

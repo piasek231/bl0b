@@ -19,10 +19,10 @@
 }
 :is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(.fi6UDkxJq66MLo2z9wabQ, ._28dkcmodlp5Ooe1EJDdzUs) :is(._2uM3ouyTdzAtXR3ffa7oRg, ._2b5Wr4EPgFV-0TlrAIea5-) :is(._2LJMRr1_5XUK4wlt7YMyPi, .XBOPCwP2Bo8up1QjGtUiI) :is(._2EuLvYoO3iAtbpE0XEao8d, ._2d2K4JcSjCS62tnxvjSvfi) { color: var(--sb-muted); }
 :is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(.fi6UDkxJq66MLo2z9wabQ, ._28dkcmodlp5Ooe1EJDdzUs) :is(._2uM3ouyTdzAtXR3ffa7oRg, ._2b5Wr4EPgFV-0TlrAIea5-) :is(._2LJMRr1_5XUK4wlt7YMyPi, .XBOPCwP2Bo8up1QjGtUiI) :is(.mh8m9p4PBg_Qrev1bfTzc, ._15gxV6Q8_KW_-utK740dEf) {
-  background: var(--sb-action-shade), var(--sb-accent);
-  color: var(--sb-on-accent);
+  background: var(--sb-lit-primary);
+  color: var(--sb-lit-text);
   border-radius: var(--sb-pill);
-  box-shadow: var(--sb-shadow);
+  box-shadow: var(--sb-primary-rim);
 }
 :is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(._3OzkVrQFFPv0aV41N4MrHV, ._10T2j3nynZSKnIKIRrTLr4) :is(.fbu3l7kPiBeb3EKCjIb8n, ._33DvvaAAsKaD30JrKzcL38) {
   background: var(--sb-lift), var(--sb-panel);
@@ -37,9 +37,9 @@
 }
 :is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(._3OzkVrQFFPv0aV41N4MrHV, ._10T2j3nynZSKnIKIRrTLr4) :is(.fbu3l7kPiBeb3EKCjIb8n, ._33DvvaAAsKaD30JrKzcL38) :is(._3ZLaTxSHxeGcoKlIy_-Z0L, ._2xqwHms_kkW3jPhfsUTa8):is(:hover, :focus-visible, :is(._1BXjK5v8XI_SEhGola5ftn, ._2quMUWhcxOFUv7Y8RS2rQe)),
 :is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(.fi6UDkxJq66MLo2z9wabQ, ._28dkcmodlp5Ooe1EJDdzUs) :is(._2uM3ouyTdzAtXR3ffa7oRg, ._2b5Wr4EPgFV-0TlrAIea5-) :is(._2LJMRr1_5XUK4wlt7YMyPi, .XBOPCwP2Bo8up1QjGtUiI) :is(.mh8m9p4PBg_Qrev1bfTzc, ._15gxV6Q8_KW_-utK740dEf):hover {
-  background: var(--sb-action-shade), var(--sb-selection);
-  color: var(--sb-on-selection);
-  box-shadow: var(--sb-shadow);
+  background: var(--sb-lit);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-rim);
 }
 :is(._3b_pllMxcr_an1aQ5goWvB, ._1MJgF2zv_IeXtUgZ6fU9H7) :is(.fi6UDkxJq66MLo2z9wabQ, ._28dkcmodlp5Ooe1EJDdzUs) :is(.vCykYvbW9JAoUuOZK3L8M, ._2zlbGoXRHz18T14H50qQZa) {
   height: fit-content;

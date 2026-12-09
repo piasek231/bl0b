@@ -26,11 +26,6 @@
       position: absolute;
       width: clamp(104px, 22vmin, 240px);
       aspect-ratio: 1;
-      border-radius: 54% 46% 42% 58% / 60% 41% 59% 40%;
-      background: radial-gradient(ellipse at 68% 16%, var(--sb-accent), transparent 28%),
-        radial-gradient(at 32% 24%, var(--sb-surface), var(--sb-panel) 48%, var(--sb-background) 82%);
-      box-shadow: inset -5px 9px 15px var(--sb-accent), inset 8px -12px 24px rgb(0 0 0 / 65%),
-        0 12px 50px color-mix(in srgb, var(--sb-accent) 15%, transparent);
       animation: sb-inflate 910ms ease-in-out both;
     }
     .sb-startup i {
@@ -45,10 +40,10 @@
 }
 @keyframes sb-inflate {
   0% { transform: translateY(9vmin) scale(.15); opacity: 0; }
-  28% { transform: translateY(-2vmin) rotate(-20deg) scale(1.06,.93); opacity: 1; }
-  52% { transform: translateY(1vmin) rotate(18deg) scale(.91,1.07); border-radius: 38% 62% 65% 35% / 42% 52% 48% 58%; }
-  73% { transform: rotate(-7deg) scale(1.14,.91); }
-  87% { transform: scale(1.35); border-radius: 50%; opacity: 1; }
+  28% { transform: translateY(-2vmin) scale(1.06,.93); opacity: 1; }
+  52% { transform: translateY(1vmin) scale(.91,1.07); }
+  73% { transform: scale(1.14,.91); }
+  87% { transform: scale(1.35); opacity: 1; }
   100% { transform: scale(1.68); opacity: 0; }
 }
 @keyframes sb-reveal {

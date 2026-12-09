@@ -42,18 +42,16 @@ body ._2gSXCB6PbOlMxslr8hm6dm, body ._2AUVZlzQq67qe3yhLZsPPB, body ._2AUVZlzQq67
 }
 ._2gSXCB6PbOlMxslr8hm6dm ._23SnllqT_AqZ1C_QHcNQ4Z .DialogDropDown:hover,
 ._2gSXCB6PbOlMxslr8hm6dm ._3SkuN_ykQuWGF94fclHdhJ ._2aw5aUUo3lrK6wxJb4_ms5:hover {
-  color: var(--sb-on-selection);
-  background: var(--sb-selection);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-rim);
+  background: var(--sb-lit);
 }
 ._2gSXCB6PbOlMxslr8hm6dm ._17uEBe5Ri8TMsnfELvs8-N ._1p4KV0LZCs0tnDlcOahdCN,
 ._2gSXCB6PbOlMxslr8hm6dm ._23SnllqT_AqZ1C_QHcNQ4Z ._30PVtUudUBJBzac0vEncl_ .DialogLabel {
   color: var(--sb-text);
   font-weight: 600;
 }
-._2gSXCB6PbOlMxslr8hm6dm ._23SnllqT_AqZ1C_QHcNQ4Z ._30PVtUudUBJBzac0vEncl_ .DialogDropDown {
-  background: var(--sb-surface);
-  color: var(--sb-text);
-}
+
 body ._2gSXCB6PbOlMxslr8hm6dm ._17uEBe5Ri8TMsnfELvs8-N ._2o5c89vAnrXN8C60QTSMqO ._2hfibYuzyMOQ0sj2egsHh0,
 body ._2gSXCB6PbOlMxslr8hm6dm ._23SnllqT_AqZ1C_QHcNQ4Z ._30PVtUudUBJBzac0vEncl_ > :first-child {
   color: var(--sb-text);
@@ -89,3 +87,21 @@ body ._3xRRJfD2xy95i9NhJxLTp0 :is(._1MYMREA5xYFsdsMnorH64r, ._3pJqXMYgfG8Emi3vn6
   visibility: hidden;
 }
 body ._2Nq6ov7A1hGcHXVOXNt_OE:has(._2gSXCB6PbOlMxslr8hm6dm, ._2AUVZlzQq67qe3yhLZsPPB, ._2sNr7PFYcJZWNkEMCDVVPR, .u1xD3KJEgksF_J_5TLZzO) { border-top: 0; }
+
+/* Shelf and collection selectors share a compact native input wrapper. */
+body :is(._2gSXCB6PbOlMxslr8hm6dm, ._2sNr7PFYcJZWNkEMCDVVPR) :is(._30PVtUudUBJBzac0vEncl_, ._1tBzypb5E2AwNuBuVns9Hl) ._DialogInputContainer.DialogDropDown {
+  background: var(--sb-raised);
+  border-radius: var(--sb-pill);
+  color: var(--sb-text);
+  box-shadow: var(--sb-edge);
+}
+body :is(._2gSXCB6PbOlMxslr8hm6dm, ._2sNr7PFYcJZWNkEMCDVVPR) :is(._30PVtUudUBJBzac0vEncl_, ._1tBzypb5E2AwNuBuVns9Hl) ._DialogInputContainer.DialogDropDown:is(:hover, :focus-visible) {
+  background: var(--sb-lit);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-rim);
+}
+body :is(._2gSXCB6PbOlMxslr8hm6dm, ._2sNr7PFYcJZWNkEMCDVVPR) ._DialogInputContainer.DialogDropDown :is(.DialogDropDown_CurrentDisplay, .DialogDropDown_Arrow) {
+  background: transparent;
+  color: inherit;
+  border-radius: inherit;
+}

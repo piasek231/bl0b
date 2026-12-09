@@ -45,10 +45,12 @@ body ._3vCzSrrXZzZjVJFZNg9SGu {
 ._3vCzSrrXZzZjVJFZNg9SGu ._1KrJ3sFAqPBN9mfpaNTU5F { color: var(--sb-muted); }
 
 ._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm ._3yD46y5pd3zOGR7CzKs0mC {
-  background: var(--sb-raised);
+  background: transparent;
   color: var(--sb-text);
-  box-shadow: var(--sb-shadow);
-  border-radius: 14px;
+  box-shadow: none;
+}
+._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm ._3yD46y5pd3zOGR7CzKs0mC:is(:hover, :focus-visible) {
+  color: var(--sb-accent);
 }
 ._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm ._11phBiBefcVQdzrnrezkKa { color: var(--sb-text); font-weight: 700; }
 

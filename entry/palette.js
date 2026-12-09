@@ -12,7 +12,7 @@
   view.RegisterForMessageFromParent((name, payload) => {
     if (name !== channel || typeof payload !== "string") return;
     if (last === payload && root === document.documentElement) return;
-    const [palette, motion, profile] = payload.split("|");
+    const [palette, motion, profile, activeText] = payload.split("|");
     const colors = palette.split(",");
     const flags = motion?.split(",");
     if (colors.length !== roles.length || !colors.every(c => /^#[0-9a-f]{6}$/i.test(c))) return;
@@ -23,6 +23,7 @@
     if (flags?.length === keys.length && flags.every(v => v === "yes" || v === "no")) {
       keys.forEach((key,i) => apply("--motion-" + key, flags[i]));
     }
+    if (/^#[0-9a-f]{6}$/i.test(activeText)) apply("--sb-lit-text", activeText);
     roles.forEach((role,i) => apply("--sb-" + role, colors[i]));
     last = payload;
   });

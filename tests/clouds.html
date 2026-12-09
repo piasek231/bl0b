@@ -10,19 +10,21 @@
 <pre style="position:absolute;top:110px;left:0;z-index:5;background:white;color:black;font-size:15px" id="report"></pre>
 <script type="module" src="../entry/clouds.js"></script>
 <script>
-window.onload = () => {
+window.onload = async () => {
+  await (await import("../entry/clouds.js")).ready;
   document.querySelector("#custom").disabled = true;
   document.querySelector("#windows").disabled = true;
   const root = document.documentElement.style;
   const css = selector => getComputedStyle(document.querySelector(selector));
   let previous = [];
-  const check = (label, expected, ink) => {
+  const check = async (label, expected, ink) => {
+    await new Promise(resolve => setTimeout(resolve, 70));
     const pane=document.querySelector('._2Dd4T78PcCTUVgOtDGFY5j');
-    const bubble=getComputedStyle(pane,'::before');
-    const surfaces=[css('._3Z7VQ1IMk4E3HsHvrkLNgo').backgroundImage,getComputedStyle(pane).backgroundImage,bubble.backgroundImage];
+    const bubble=css('.sb-liquid');
+    const surfaces=[css('._3Z7VQ1IMk4E3HsHvrkLNgo').backgroundImage,getComputedStyle(pane).backgroundImage,bubble.color];
     const accent=getComputedStyle(pane).getPropertyValue('--sb-accent').trim();
     const actual = [css('#probe').backgroundColor];
-    const active = surfaces.every((x,i)=>x!=='none' && x!==previous[i]) && bubble.content!=='none' && accent;
+    const active = surfaces.every((x,i)=>x!=='none' && x!==previous[i]) && bubble.display==='block' && accent;
     previous = surfaces;
     const fg = css('#probe').color;
     const ctx = document.createElement('canvas').getContext('2d');
@@ -31,18 +33,18 @@ window.onload = () => {
     document.querySelector('#report').textContent += (valid?'PASS ':'FAIL ')+label+' '+actual.join(' / ')+' '+fg+'\n';
   };
   root.setProperty('--motion-reduce','yes');
-  check('gold','rgb(246, 191, 88)',17);
+  await check('gold','rgb(246, 191, 88)',17);
   root.setProperty('--sb-clouds-accent','#b08aff');
   document.querySelector('#custom').disabled = false;
   
-  check('custom','rgb(176, 138, 255)',17);
+  await check('custom','rgb(176, 138, 255)',17);
   root.setProperty('--SystemAccentColor','#001133');
   document.querySelector('#windows').disabled = false;
   
-  check('system dark','rgb(0, 17, 51)',255);
+  await check('system dark','rgb(0, 17, 51)',255);
   root.setProperty('--SystemAccentColor','#42e4bf');
-  check('system bright','rgb(66, 228, 191)',0);
-  document.querySelector('#report').textContent += getComputedStyle(document.querySelector('._2Dd4T78PcCTUVgOtDGFY5j'),'::before').animationName === 'none'?'PASS reduced':'FAIL reduced';
+  await check('system bright','rgb(66, 228, 191)',0);
+  document.querySelector('#report').textContent += css('.sb-liquid').animationName === 'none'?'PASS reduced':'FAIL reduced';
 };
 </script>
 

@@ -45,29 +45,30 @@
 }
 .GamepadMode ._19z_50-qWZWxcgXfWNtSWb ._3eEbSktrstBdLk0dVpnKVI :is(._1nq0ibcuVEbRv0z_wk9pIQ, ._1ui4IlLDo2hf32UFCezr1t) { color: inherit; }
 .GamepadMode ._19z_50-qWZWxcgXfWNtSWb ._3eEbSktrstBdLk0dVpnKVI:is(._3Gp1bACHx__POxmy6Gd3kG, .gpfocus, :hover) {
-  color: var(--sb-on-selection);
-  background: var(--sb-action-shade), var(--sb-selection);
-  box-shadow: var(--sb-shadow);
+  color: var(--sb-lit-text);
+  background: var(--sb-lit);
+  box-shadow: var(--sb-rim);
 }
-.GamepadMode .s1FCUcjnu-HHPONgHERgk,
+body .s1FCUcjnu-HHPONgHERgk,
 .GamepadMode .V0cr-SAnDhzAWmPZdrJQJ {
   background: var(--sb-lift), var(--sb-panel);
   border-radius: var(--sb-card);
   color: var(--sb-text);
   box-shadow: var(--sb-shadow);
 }
-.GamepadMode .s1FCUcjnu-HHPONgHERgk .o4dc4YuFACmgE_eLORMo1 {
+body .s1FCUcjnu-HHPONgHERgk .o4dc4YuFACmgE_eLORMo1 {
   border-radius: var(--sb-pill);
   color: var(--sb-text);
 }
-.GamepadMode .s1FCUcjnu-HHPONgHERgk .o4dc4YuFACmgE_eLORMo1 :is(.j1fPwA0STDiBrqrWB1APC, ._2V7aUmIJkMuVFY_gKYFuJf) {
+body .s1FCUcjnu-HHPONgHERgk .o4dc4YuFACmgE_eLORMo1 :is(.j1fPwA0STDiBrqrWB1APC, ._2V7aUmIJkMuVFY_gKYFuJf) {
   color: inherit;
   font-family: var(--sb-font);
 }
-.GamepadMode .s1FCUcjnu-HHPONgHERgk .o4dc4YuFACmgE_eLORMo1:is(.gpfocus, :hover, ._1U3OjZG3cOt5OhO_lKAXI0),
+body .s1FCUcjnu-HHPONgHERgk .o4dc4YuFACmgE_eLORMo1:is(.gpfocus, :hover, ._1U3OjZG3cOt5OhO_lKAXI0),
 .GamepadMode ._3rjuhFM0LL6GjUamku12u6 ._1S76C3gQf4oOTbLdTMVH0m:is(._2QHMua1-KysYKpszTPAW_O, .gpfocus) {
-  background: var(--sb-action-shade), var(--sb-selection);
-  color: var(--sb-on-selection);
+  box-shadow: var(--sb-rim);
+  background: var(--sb-lit);
+  color: var(--sb-lit-text);
   border-radius: var(--sb-pill);
 }
 .GamepadMode ._3fp5y6tdU77MdrCQZt_aS9 ._2Gj21aHb49txPLFed_iV9M {
@@ -122,4 +123,31 @@
   fill: currentColor;
 }
 
+body .s1FCUcjnu-HHPONgHERgk:not(.DYcT9Hk_Qd-MbERu69fdN) .o4dc4YuFACmgE_eLORMo1._1U3OjZG3cOt5OhO_lKAXI0:focus {
+  animation: none;
+  transform: none;
+}
 
+/* The menu can live in a separate BasicUI portal, outside .GamepadMode. */
+body :is(.BasicUI, .GamepadMode) :is(.s1FCUcjnu-HHPONgHERgk, ._23IDiI-F_FxXotrgpY71r8, [role="menu"]) {
+  background: var(--sb-raised);
+  box-shadow: var(--sb-shadow);
+  border-radius: var(--sb-card);
+}
+body :is(.BasicUI, .GamepadMode) [role="menu"] [role="menuitem"]:not([aria-disabled="true"]) {
+  color: var(--sb-text);
+  background: transparent;
+  border-radius: 12px;
+}
+body :is(.BasicUI, .GamepadMode) :is(.s1FCUcjnu-HHPONgHERgk, ._23IDiI-F_FxXotrgpY71r8, [role="menu"])
+  :is(.o4dc4YuFACmgE_eLORMo1, ._2w9TpQwxU7vcwaAbf3KGv_, [role="menuitem"]):is(.gpfocus, :hover, ._1U3OjZG3cOt5OhO_lKAXI0, ._10bq5BppQ3fcLqTNXms8yA):not([aria-disabled="true"]) {
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-rim);
+  border-radius: var(--sb-card);
+}
+body .s1FCUcjnu-HHPONgHERgk :is(._3Il1BD4p9lccpjISQKhR1X, ._1uLVHdiiCg78BRnhqLxUID) { background: var(--sb-accent); }
+body :is(.BasicUI, .GamepadMode) [role="menu"] [role="menuitem"].gpfocus {
+  outline: var(--sb-focus);
+  outline-offset: -3px;
+}

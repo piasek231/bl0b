@@ -22,8 +22,9 @@ body :is(#blotter_page .blotter_block, #blotter_page .blotter_status_entry,
 }
 body :is(#blotter_page, .friends_container, #BG_top_sharedfiles, #mainContents_sharedfiles, .profile_badges_header, .profile_xp_block, .badge_row, .games_list_tabs_ctn, #tabcontent_inventory)
   :is(.btn_darkblue_white_innerfade, .btn_grey_white_innerfade, .btn_blue_white_innerfade, .btn_green_white_innerfade, .manage_link, .filter_tag_button, .pagebtn, #blotter_statuspost_submit) {
-  background: var(--sb-accent);
-  color: var(--sb-on-accent);
+  box-shadow: var(--sb-primary-rim);
+  background: var(--sb-lit-primary);
+  color: var(--sb-lit-text);
   border-radius: var(--sb-pill);
   text-shadow: none;
 }
@@ -84,8 +85,8 @@ body.v6 .friends_container .friends_nav a.icon_item .title::before {
   width: 24px;
   height: 24px;
   border-radius: 8px;
-  box-shadow: inset 0 0 0 5px var(--sb-accent);
-  background: var(--sb-accent);
+  box-shadow: var(--sb-edge);
+  background: var(--sb-surface);
   background-image: inherit;
   background-size: inherit;
   background-position: inherit;
@@ -96,11 +97,12 @@ body.v6 .friends_container .friends_nav a.icon_item .title::before {
   padding: 4px;
 }
 body .friends_container :is(.friend_block_v2, .group_block):hover { background: var(--sb-hover); }
-body .friends_container .friends_nav a:is(.active, :hover),
-body .friends_container .friends_nav a:is(.active, :hover) :is(.title, .count) {
-  background-color: var(--sb-selection);
-  color: var(--sb-on-selection);
+body .friends_container .friends_nav a:is(.active, :hover) {
+  box-shadow: var(--sb-edge);
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
 }
+body .friends_container .friends_nav a:is(.active, :hover) :is(.title, .count) { color: inherit; }
 body .friends_container .friends_nav .hr { border-color: var(--sb-border); }
 
 /* Content tabs and image wall. Do not recolor user images. */
@@ -140,7 +142,7 @@ body .games_list_tabs :is(a.games_list_tab, .games_list_tab) {
   border-radius: 12px;
   box-shadow: var(--sb-edge);
 }
-body .games_list_tabs .games_list_tab:is(.active, :hover) { background: var(--sb-selection); color: var(--sb-on-selection); }
+body .games_list_tabs .games_list_tab:is(.active, :hover) { box-shadow: var(--sb-edge); background: var(--sb-lit-row); color: var(--sb-lit-text); }
 body .games_list_tabs .games_list_tab :is(.games_list_tab_name, .games_list_tab_number) { color: inherit; text-shadow: none; }
 body #tabcontent_inventory :is(.filter_ctn, .filter_label, .filter_tag_options, .filter_search_box, .econ_tag_filter_category_label, .inventory_msg_content, #contextselect_trigger) {
   color: var(--sb-text);
@@ -150,7 +152,7 @@ body #tabcontent_inventory :is(.filter_ctn, .filter_label, .filter_tag_options, 
 body #tabcontent_inventory :is(.view_inventory_logo, .clienthoverpage, .item, .inventory_page_right) {
   border-radius: 10px;
 }
-body #tabcontent_inventory .view_inventory_logo { background-color: var(--sb-accent); padding-block: 16px; }
+body #tabcontent_inventory .view_inventory_logo { background-color: var(--sb-panel); padding-block: 16px; }
 
 /* Replay keeps its annual artwork and chart palette. */
 body.v6 .gIuYhaWQ4fc- {
@@ -159,8 +161,9 @@ body.v6 .gIuYhaWQ4fc- {
 }
 body.v6 .gIuYhaWQ4fc-:is(:hover, :focus-visible) { outline: var(--sb-focus); outline-offset: -3px; }
 html:has(link[href*="yearinreview"], meta[content*="store.steampowered.com/replay/"], .gIuYhaWQ4fc-) body.v6 :is(button, [role="button"], [role="combobox"], .DialogDropDown):not(:disabled, [aria-disabled="true"], input, [data-featuretarget="store-menu-v7"] *) {
-  background: var(--sb-accent);
-  color: var(--sb-on-accent);
+  box-shadow: var(--sb-primary-rim);
+  background: var(--sb-lit-primary);
+  color: var(--sb-lit-text);
   border-radius: var(--sb-pill);
   font-family: var(--sb-font);
   text-shadow: none;
@@ -211,3 +214,44 @@ body #tabcontent_inventory :is(#inventories, .inventory_ctn, .inventory_page) {
   background-color: var(--sb-soft);
   border-radius: 12px;
 }
+
+body #BG_top_sharedfiles input[type="radio"] { accent-color: var(--sb-accent); }
+body #mainContents_sharedfiles :is(#ScreenshotManagementToggle, #ScreenshotUploadLink, #VideoUploadLink, .ScreenshotManagementButton:not(.ScreenshotManagementButtonInactive)) {
+  background: var(--sb-raised);
+  box-shadow: var(--sb-edge);
+  border-radius: var(--sb-pill);
+  color: var(--sb-text);
+  text-shadow: none;
+}
+body #mainContents_sharedfiles :is(#ScreenshotManagementToggle, #ScreenshotUploadLink, #VideoUploadLink, .ScreenshotManagementButton:not(.ScreenshotManagementButtonInactive)) > span {
+  color: inherit;
+  background: transparent;
+}
+body #mainContents_sharedfiles :is(#ScreenshotManagementToggle, #ScreenshotUploadLink, #VideoUploadLink, .ScreenshotManagementButton:not(.ScreenshotManagementButtonInactive)):hover {
+  background: var(--sb-lit);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-rim);
+}
+body.v6 .friends_container .title_bar :is(.manage_link, .btn_medium) > span,
+body.v6 .friends_container .title_bar .btn_medium { color: var(--sb-lit-text); }
+html:has(.gIuYhaWQ4fc-) body.v6 [role="combobox"] svg { color: currentColor; fill: currentColor; }
+body #mainContents_sharedfiles #ScreenshotManagementToggle {
+  position: relative;
+  padding-inline: 12px 26px;
+}
+body #mainContents_sharedfiles #ScreenshotManagementToggle::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: 11px;
+  top: 34%;
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+body #mainContents_sharedfiles #ScreenshotManagementToggle.screenshotManagementToggleUp::after {
+  transform: rotate(225deg);
+  top: 44%;
+}
+body #mainContents_sharedfiles :is(#ScreenshotUploadLink, #VideoUploadLink) { padding-inline: 12px; }

@@ -18,6 +18,8 @@ Przyciski Play i Library oraz wybrana gra mają ciemne tło i podświetloną kra
 
 ## Animacja
 
+Tło i animacja startowa korzystają ze wspólnej tekstury `assets/vortex.png` oraz akcentu RootColors lub Windows. Dwie fale deformują kontur wraz z odbiciami światła. Środek pozostaje na miejscu. Animacja ma limit 30 klatek na sekundę i zatrzymuje się po ukryciu dokumentu lub zmniejszeniu warstwy do zera. Poniższe historyczne pomiary dotyczą poprzednich animacji.
+
 Na Home, w kolekcjach i w szczegółach gry blob pozostaje na środku okna. W ciągu 16 sekund obraca się, rozciąga i pochyla. Cienie i gradienty pozostają statyczne. Skrypt motywu jednorazowo wyznacza krzywą ruchu dla 30 zmian na sekundę. Bez skryptów lub obsługi CSS `linear()` działa standardowe łagodzenie ruchu.
 
 **Disable background animations** zatrzymuje tło niezależnie od przycisków. **Page transitions** steruje pojawianiem się bloba. Wyłączenie **Enable animations**, włączenie **Reduced motion** lub systemowe ograniczenie ruchu zatrzymuje też animację startową.
@@ -38,7 +40,7 @@ Na Home, w kolekcjach i w szczegółach gry blob pozostaje na środku okna. W ci
 
 ## Instalacja
 
-Skopiuj `skin.json` oraz katalogi `entry`, `styles`, `colors`, `options` do folderu motywu. Zastępując starsze wydanie, zachowaj jego kopię i usuń z instalacji nieużywany plik `options/light.css`. Poprzednie specyfikacje dotyczą wersji 0.x.
+Skopiuj `skin.json` oraz katalogi `assets`, `entry`, `styles`, `colors`, `options` do folderu motywu. Zastępując starsze wydanie, zachowaj jego kopię i usuń z instalacji nieużywany plik `options/light.css`. Poprzednie specyfikacje dotyczą wersji 0.x.
 
 ## Ustawienia wersji 1.1
 

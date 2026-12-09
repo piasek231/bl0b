@@ -28,8 +28,9 @@
   box-shadow: var(--sb-shadow);
 }
 :is(.ModalDialogPopup, .FullModalOverlay) .DialogContent button.DialogButton.Primary:enabled {
-  background: var(--sb-action-shade), var(--sb-accent);
-  color: var(--sb-on-accent);
+  box-shadow: var(--sb-primary-rim);
+  background: var(--sb-lit-primary);
+  color: var(--sb-lit-text);
   border-radius: var(--sb-pill);
 }
 :is(.ModalDialogPopup, .FullModalOverlay) .DialogContent :is(button.DialogButton.Secondary:enabled, .DialogDropDown):hover {
@@ -88,7 +89,29 @@ body :is(.ModalPosition_Content, [role="dialog"], .ModalDialogPopup) button.Dial
   text-shadow: none;
 }
 body :is(.ModalPosition_Content, [role="dialog"], .ModalDialogPopup) button.DialogButton:enabled:not(.Destructive, .Danger):hover {
-  background: var(--sb-selection);
-  color: var(--sb-on-selection);
+  box-shadow: var(--sb-rim);
+  background: var(--sb-lit);
+  color: var(--sb-lit-text);
 }
 body .ModalPosition_Content .ModalPosition_DismissButton svg { color: var(--sb-muted); }
+
+/* New Collection uses its own pair of cards inside the library modal. */
+body .z-cTLiR329QSsE3P9rkR ._33bWWYKdaxI_uMvK0TPjm4 {
+  background: var(--sb-background);
+  border-radius: var(--sb-card);
+}
+body .z-cTLiR329QSsE3P9rkR ._33bWWYKdaxI_uMvK0TPjm4 ._3uOErrMLSNVM7v6C3zKSJh {
+  background: var(--sb-panel);
+  border-radius: 12px;
+  color: var(--sb-muted);
+  line-height: 1.45;
+}
+body .z-cTLiR329QSsE3P9rkR ._33bWWYKdaxI_uMvK0TPjm4 ._3vDq3loNLE6O8iHtj6rOfX:not(._3Jmn39gWVcTTHWXW-ydfWy) ._25n_zgE_sgrYzl4G-YE8VN {
+  color: var(--sb-lit-text);
+  background: var(--sb-lit);
+  box-shadow: var(--sb-rim);
+  border-radius: var(--sb-pill);
+}
+body :is(.ModalPosition_Content, [role="dialog"], .ModalDialogPopup) button.DialogButton:enabled:not(.Destructive, .Danger):active {
+  box-shadow: var(--sb-press);
+}
