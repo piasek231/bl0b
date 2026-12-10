@@ -16,6 +16,15 @@ assert.ok(iconFor('Some future link'));
 console.log('PASS bl0b controls and library links');
 
 const actions = read('styles/views/actions.css');
+assert.match(actions,/\._2q-gZ3XJzlvSGHSF-GvSmi\s*\{[^}]*width: 36px;[^}]*padding-inline: 5px 16px;/);
+for (const view of ['friends','social']) {
+  const statuses = read('styles/views/'+view+'.css').match(/[^{}]*_(?:1cB0qt|2Ri005)[^{}]*\{[^}]*\}/g);
+  assert.ok(statuses?.length);
+  for (const rule of statuses) assert.doesNotMatch(rule,/--sb-(?:rim|lit|soft|pill)|padding-inline: [1-9]/);
+}
+const menuCss = read('styles/components/menus.css');
+assert.match(menuCss,/\.EDl_mzaY3WxkgmYVD8W4d[^{}]*\{[^}]*--sb-panel/);
+assert.match(menuCss,/\.EDl_mzaY3WxkgmYVD8W4d [^{]*\.DialogCheckbox[^{}]*\{[^}]*--sb-accent/);
 assert.doesNotMatch(read('styles/views/games.css'),/text-decoration:\s*underline/);
 assert.match(actions,/\._2q-gZ3XJzlvSGHSF-GvSmi\s*\{[^}]*border: 0;[^}]*box-shadow: none;/);
 assert.match(actions,/\._1FnJ6dPuknQFQ2RTpKTI16[^{}]*\{[^}]*background: var\(--sb-lit-primary\)/);

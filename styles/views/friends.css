@@ -36,14 +36,6 @@
   color: var(--sb-muted);
   text-shadow: none;
 }
-.friendsui-container .friendsListContainer .friend.ingame ._3sxE7F1LV2IcSX68YsH9dI ._1cB0qtF0paHWWyj1XNcnbG {
-  color: var(--sb-lit-text);
-  box-shadow: var(--sb-rim);
-  background: var(--sb-lit);
-  border-radius: var(--sb-pill);
-  padding-inline: 6px;
-  max-width: fit-content;
-}
 .friendsui-container .friendsListContainer input.friendSearchInput {
   background: var(--sb-surface);
   color: var(--sb-text);
@@ -64,12 +56,11 @@
 }
 .friendsui-container .friendsListContainer .friendGroup .friend :is(._2Ri005Wg_uXDTa71kdRbcN, .status),
 .friendsui-container .friendsListContainer .currentUserContainer ._2Ri005Wg_uXDTa71kdRbcN { color: var(--sb-muted); }
-.friendsui-container .friendsListContainer .friendGroup .friend.ingame ._2Ri005Wg_uXDTa71kdRbcN:not(._1cB0qtF0paHWWyj1XNcnbG) {
-  background: var(--sb-soft);
-  border-radius: var(--sb-pill);
-  color: var(--sb-text);
-  padding-inline: 5px;
-  max-width: fit-content;
+.friendsui-container .friendsListContainer .friend.ingame ._3sxE7F1LV2IcSX68YsH9dI :is(._2Ri005Wg_uXDTa71kdRbcN, ._1cB0qtF0paHWWyj1XNcnbG) {
+  color: var(--sb-muted);
+  background: transparent;
+  box-shadow: none;
+  padding-inline: 0;
 }
 .friendsui-container body .friendsListContainer .friendGroup:is(.onlineFriends, .offlineFriends) .groupName,
 .friendsui-container body .friendsListContainer .friendGroup .groupName .groupNameLabel {
