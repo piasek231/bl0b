@@ -9,6 +9,41 @@ body.responsive_page .responsive_page_template_content :is(.home_page_body_ctn, 
   outline: var(--sb-focus);
   outline-offset: -2px;
 }
+/* Legacy Steam flyouts and React Select keep their own visibility and geometry. */
+body.responsive_page :is(.popup_block_new .popup_body.popup_menu, .dropcontainer ul,
+  .react-select__menu, .blotter_appselect_options, .sharedfiles_filterselect_options, #contextselect_options) {
+  background: var(--sb-lift), var(--sb-panel);
+  color: var(--sb-text);
+  border: 0;
+  border-radius: 9px;
+  box-shadow: var(--sb-shadow), inset 0 0 0 1px var(--sb-border);
+  font-family: var(--sb-font);
+}
+body.responsive_page :is(.popup_menu .popup_menu_item, .dropcontainer ul a,
+  .react-select__option, .sharedfiles_filterselect_option, .blotter_appselect_option) {
+  color: var(--sb-text);
+  background: transparent;
+  border-radius: 7px;
+  text-shadow: none;
+}
+body.responsive_page :is(.popup_menu .popup_menu_item, .dropcontainer ul a,
+  .react-select__option, .sharedfiles_filterselect_option, .blotter_appselect_option):not(.disabled, [aria-disabled="true"]):is(:hover, :focus-visible, .focus, .highlighted_selection, .react-select__option--is-focused, .react-select__option--is-selected) {
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
+}
+body.responsive_page :is(.popup_menu .popup_menu_subheader, .popup_menu .popup_menu_hint) { color: var(--sb-muted); }
+body.responsive_page .popup_menu .hr { background: var(--sb-border); }
+body.responsive_page select:not([multiple]) {
+  color-scheme: dark;
+  color: var(--sb-text);
+  background-color: var(--sb-panel);
+  border-color: var(--sb-border);
+  border-radius: 7px;
+}
+body.responsive_page select:not([multiple]) option {
+  color: var(--sb-text);
+  background-color: var(--sb-panel);
+}
 ::selection {
   color: var(--sb-on-selection);
   background-color: var(--sb-selection);

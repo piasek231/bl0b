@@ -46,6 +46,25 @@ body.v6 .home_page_body_ctn .carousel_container .arrow {
   box-shadow: var(--sb-rim);
   border-radius: var(--sb-pill);
 }
+/* The inner div carries the arrow sprite. Keep the wide click targets. */
+body.v6 #home_maincap_v7 .carousel_container.maincap .arrow {
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+}
+body.v6 [data-featuretarget="store-menu-v7"] :is(.XLbP8xOkCYw-, .O2jUvAs3OiU-) {
+  background: var(--sb-lift), var(--sb-panel);
+  color: var(--sb-text);
+  box-shadow: var(--sb-edge);
+}
+body.v6 [data-featuretarget="store-menu-v7"] :is(.O2jUvAs3OiU-, .RZQWX-64UNU-) {
+  border-radius: 0 0 9px 9px;
+}
+body.v6 [data-featuretarget="store-menu-v7"] :is(button[aria-expanded="true"], .U67bdWLTNEo-:hover, .JhiIqI-S0Js-:hover) {
+  color: var(--sb-lit-text);
+  background: var(--sb-lit-row);
+  border-radius: 7px;
+}
 body.v6 .home_page_body_ctn :is(.home_tab_button, .home_section_button a, .tab_see_more a),
 body.v6.search_page .page_content :is(.pagebtn, .searchtag) {
   color: var(--sb-text);

@@ -1,0 +1,60 @@
+/* Steam renders option lists in the current document or a detached menu.
+   Keep native measurements, section labels and scrolling in both cases. */
+html body :is(._30wJO3MC4x-I1OWpy1TAeE._DialogInputContainer, .DialogDropDownMenu,
+  .bEY2j4LBFVv4rCwEfxS64, ._1CewBTRfw0excEQTv17oBF, [role="listbox"]:has([role="option"])) {
+  background: var(--sb-lift), var(--sb-panel);
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+  border-radius: 9px;
+  box-shadow: inset 0 0 0 1px var(--sb-border);
+}
+html body :is(._30wJO3MC4x-I1OWpy1TAeE, .DialogDropDownMenu, [role="listbox"])
+  :is(button._2oAiZidGyUxL-hfupFDQ2m, .DialogDropDownMenu_Item, [role="option"]):not(hr) {
+  background: transparent;
+  border-radius: 7px;
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+  text-shadow: none;
+}
+html body :is(._30wJO3MC4x-I1OWpy1TAeE, .DialogDropDownMenu, [role="listbox"])
+  :is([role="option"], .DialogDropDownMenu_Item):not(:disabled, .disabled, .Disabled, [aria-disabled="true"])
+  :is(._3g-QHB82IGz91Hsk1Hw4lh, .DialogDropDownLabelTitle) { color: inherit; }
+html body :is(._30wJO3MC4x-I1OWpy1TAeE, .DialogDropDownMenu, [role="listbox"], .bEY2j4LBFVv4rCwEfxS64)
+  :is([role="option"], .DialogDropDownMenu_Item, .contextMenuItem):not(:disabled, .disabled, .Disabled, [aria-disabled="true"]):is(:hover, :focus, .gpfocus, [aria-selected="true"]) {
+  background: var(--sb-lit-row);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-edge);
+  border-radius: 7px;
+}
+html body :is(._30wJO3MC4x-I1OWpy1TAeE, .DialogDropDownMenu, [role="listbox"])
+  :is([role="option"], .DialogDropDownMenu_Item):focus-visible {
+  outline: var(--sb-focus);
+  outline-offset: -2px;
+}
+html body :is(._30wJO3MC4x-I1OWpy1TAeE, .DialogDropDownMenu, [role="listbox"])
+  :is([role="option"], .DialogDropDownMenu_Item):is(:disabled, .disabled, .Disabled, [aria-disabled="true"]),
+html body ._30wJO3MC4x-I1OWpy1TAeE :is(._2fl-TfpJcuSi88OkNwGOCb, .cbinvNOoQE045ZV5gCk_N) {
+  color: var(--sb-muted);
+}
+body ._30wJO3MC4x-I1OWpy1TAeE hr._1Sa12sphmVOOs0on58tDn7 {
+  background: var(--sb-border);
+  border-color: transparent;
+}
+/* A native popup already owns the outer edge. */
+html body .PP7LM0Ow1K5qkR8WElLpt:has(._30wJO3MC4x-I1OWpy1TAeE, .bEY2j4LBFVv4rCwEfxS64) {
+  background: var(--sb-panel);
+  box-shadow: none;
+  border-radius: 9px;
+}
+
+/* Valve forces a grey background on the sorting and collection lists.
+   Paint inside the border so long lists still scroll on their native element. */
+html body .DialogMenuPosition:is(._1ZpBQtDqcKBbfIIv01Vs1R, ._2Sj4-UDM-dHSxtxwQ_Pwwz) ._DialogInputContainer._30wJO3MC4x-I1OWpy1TAeE {
+  border-image: linear-gradient(var(--sb-surface), var(--sb-panel)) fill 0;
+  clip-path: inset(0 round 9px);
+  padding: 4px;
+}
+html body .DialogMenuPosition._2Sj4-UDM-dHSxtxwQ_Pwwz ._DialogInputContainer button.lYnGtW6EEZqmYUVJH2wLC[role="option"]:is(:hover, :focus, [aria-selected="true"]):not(:disabled, [aria-disabled="true"]) {
+  color: var(--sb-lit-text);
+  background: var(--sb-lit-row);
+}

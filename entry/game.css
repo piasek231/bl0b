@@ -1,4 +1,5 @@
 @import "../options/dark.css";
+@import "../styles/components/dropdowns.css";
 @import "../styles/views/bigpicture.css";
 @import "../styles/views/overlay.css";
 @import "../styles/views/overlay-panels.css";

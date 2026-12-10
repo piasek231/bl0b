@@ -1,4 +1,5 @@
 @import "../options/dark.css";
+@import "../styles/components/dropdowns.css";
 @import "../styles/components/panels.css";
 @import "../styles/views/friends.css";
 @import "../styles/views/chat.css";

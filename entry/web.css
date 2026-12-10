@@ -1,4 +1,5 @@
 @import "../options/dark.css";
+@import "../styles/components/dropdowns.css";
 @import "../styles/views/web.css";
 @import "../styles/views/store.css";
 @import "../styles/views/community.css";

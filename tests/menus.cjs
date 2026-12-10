@@ -30,3 +30,15 @@ assert.notEqual(host.open, original);
 dispose();
 assert.equal(host.open, original);
 console.log('PASS native menu flags and unchanged unrelated windows');
+
+const css = file => fs.readFileSync(file, 'utf8');
+for (const view of ['main','friends','popup','game','web']) {
+  assert.ok(css('entry/'+view+'.css').includes('components/dropdowns.css'), view);
+}
+const lists = css('styles/components/dropdowns.css');
+assert.match(lists, /\.DialogMenuPosition:is\(\._1ZpBQtDqcKBbfIIv01Vs1R, \._2Sj4-UDM-dHSxtxwQ_Pwwz\)[^{]*\{[^}]*border-image: [^;]*fill 0;/);
+for (const part of ['_30wJO3MC4x-I1OWpy1TAeE','_2oAiZidGyUxL-hfupFDQ2m','bEY2j4LBFVv4rCwEfxS64',
+  '[aria-selected="true"]','[aria-disabled="true"]',':focus-visible','--sb-lit-row']) assert.ok(lists.includes(part), part);
+assert.match(css('styles/views/games.css'), /\._1PgAonvorr0o_NMxNKiDFU\s*\{[^}]*column-gap: 6px/);
+assert.match(css('styles/views/store.css'), /#home_maincap_v7 [^{]*\.arrow\s*\{[^}]*background: transparent;[^}]*box-shadow: none;/);
+console.log('PASS dropdown coverage, filter spacing and featured arrows');
