@@ -144,3 +144,60 @@ body .z-cTLiR329QSsE3P9rkR ._33bWWYKdaxI_uMvK0TPjm4 ._3vDq3loNLE6O8iHtj6rOfX:not
 body :is(.ModalPosition_Content, [role="dialog"], .ModalDialogPopup) button.DialogButton:enabled:not(.Destructive, .Danger):active {
   box-shadow: var(--sb-press);
 }
+
+.bl0b-profiles {
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+  margin-bottom: 12px;
+  background: var(--sb-lift), var(--sb-panel);
+  border: 1px solid var(--sb-border);
+  border-radius: 14px;
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+}
+.bl0b-profiles header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.bl0b-profiles strong { font-size: 15px; }
+.bl0b-profiles header small, .bl0b-profiles label span { font-size: 12px; color: var(--sb-muted); }
+.bl0b-profiles label { display: grid; gap: 4px; min-width: 0; }
+.bl0b-profiles :is(button,input,select) {
+  box-sizing: border-box;
+  min-width: 0;
+  color: var(--sb-text);
+  background: var(--sb-surface);
+  border: 1px solid var(--sb-border);
+  border-radius: 8px;
+  padding: 7px 10px;
+  font: inherit;
+  font-size: 13px;
+  color-scheme: dark;
+}
+.bl0b-profiles :is(input,select) { width: 100%; }
+.bl0b-profiles button { cursor: pointer; }
+.bl0b-profile-actions { display: flex; gap: 6px; }
+.bl0b-profiles button.bl0b-profile-primary {
+  flex: 1;
+  background: var(--sb-lit-primary);
+  color: var(--sb-lit-text);
+  box-shadow: var(--sb-primary-rim);
+  border-radius: var(--sb-pill);
+  font-weight: 650;
+}
+.bl0b-profile-secondary { display: flex; flex-wrap: wrap; gap: 3px; border-top: 1px solid var(--sb-border); padding-top: 6px; }
+.bl0b-profile-secondary button { flex: auto; padding: 6px 4px; background: transparent; border-color: transparent; color: var(--sb-muted); }
+.bl0b-profiles button:hover { background: var(--sb-lit-row); color: var(--sb-lit-text); }
+.bl0b-profiles :focus-visible { outline: var(--sb-focus); outline-offset: 1px; }
+.bl0b-profiles button:disabled { cursor: wait; opacity: .7; }
+.bl0b-profile-status, .bl0b-profile-prompt {
+  padding: 8px 10px;
+  background: var(--sb-surface);
+  border-inline-start: 2px solid var(--sb-accent);
+  border-radius: 4px 8px 8px 4px;
+  font-size: 12px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.bl0b-profile-status[data-kind="success"]::before { content: "✓"; color: var(--sb-accent); margin-inline-end: 6px; }
+.bl0b-profile-status[data-kind="error"], .bl0b-profiles input[aria-invalid="true"] { border-color: color-mix(in srgb, salmon 70%, var(--sb-text)); }
+.bl0b-profiles [hidden] { display: none; }
+:is(.DialogBody, .MillenniumDesktopSidebar_EditorContent):not(:has(input[type="color"])) > .bl0b-profiles { display: none; }

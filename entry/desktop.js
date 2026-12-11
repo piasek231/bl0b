@@ -276,6 +276,7 @@ function toolbar() {
 if (typeof document !== "undefined") {
   import("./startup.js");
   import("./clouds.js");
+  import("./profiles.js");
   import("./dock.js");
   toolbar();
   syncPages();

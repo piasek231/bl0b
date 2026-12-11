@@ -5,12 +5,12 @@ assert.equal(opts['Use Windows accent'].default,'no');
 assert.deepEqual(opts['Use Windows accent'].values.yes.TargetCss.affects,m.Patches.map(p=>p.MatchRegexString));
 const read=p=>fs.readFileSync(p,'utf8');
 assert.match(read('options/windows.css'),/--SystemAccentColor/);
-assert.match(read('colors/presets.css'),/--sb-preset-dark-accent: #F6BF58/);
+assert.match(read('colors/presets.css'),/--sb-preset-dark-accent: #8858E1/);
 assert.doesNotMatch(read(m.RootColors),/Light Blue|-light-/i);
 assert.ok(read('styles/views/clouds.css').includes("var(--sb-accent)"));
 assert.match(read('styles/views/clouds.css'),/prefers-reduced-motion: no-preference/);
 assert.doesNotMatch(read('styles/views/shell.css'),/radial-gradient/);
-console.log('PASS Bubble Gold palette, motion and routing');
+console.log('PASS bl0b palette, motion and routing');
 
 const vm = require("node:vm");
 const source = read("entry/clouds.js").split("export {")[0].replace('import.meta.url', '"file:///entry/clouds.js"');

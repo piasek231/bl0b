@@ -32,3 +32,4 @@
   }).join("");
   (document.head || document.documentElement).append(style);
 })();
+if (document.defaultView) import("./profiles.js");

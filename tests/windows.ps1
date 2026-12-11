@@ -14,7 +14,7 @@ foreach ($entry in $modules.Keys) {
         $css = Get-Content $path -Raw
         if (($css -split '{').Count -ne ($css -split '}').Count -or
             $css -match '#[0-9a-f]{3,8}\b|--sb-(preset|custom|active)-|!important') { throw $path }
-        foreach ($m in [regex]::Matches($css, '\.[\w-]{19,24}(?![\w-])')) {
+        foreach ($m in [regex]::Matches($css, '\.(?!bl0b-)[\w-]{19,24}(?![\w-])')) {
             if (!$native.Contains($m.Value)) { throw "Unknown Steam selector $m in $path" }
         }
     }

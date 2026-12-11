@@ -38,22 +38,22 @@
    * @name bl0b - Accent
    * @description Buttons, selected items, the central bubble and both gradients.
    */
-  --sb-clouds-accent: #F6BF58;
+  --sb-clouds-accent: #8858E1;
   /*
    * @name bl0b - Text on accent
    * @description Choose a readable color for action labels.
    */
-  --sb-clouds-on-accent: #110E09;
+  --sb-clouds-on-accent: #FFFFFF;
   /*
    * @name bl0b - Selection
    * @description Optional separate color for selected items and presence badges.
    */
-  --sb-clouds-selection: #F6BF58;
+  --sb-clouds-selection: #8858E1;
   /*
    * @name bl0b - Text on selection
    * @description Choose a readable color for selected items.
    */
-  --sb-clouds-on-selection: #110E09;
+  --sb-clouds-on-selection: #FFFFFF;
   /*
    * @name bl0b - Active text
    * @description Labels and icons on dark illuminated controls, including Play, navigation and selected games. Also works with the Windows accent.

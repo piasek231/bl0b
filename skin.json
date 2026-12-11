@@ -1,10 +1,10 @@
 {
   "name": "bl0b",
   "version": "1.4.0",
-  "description": "bl0b — dark graphite with a gold, custom or Windows accent.",
+  "description": "bl0b — dark graphite with a violet, custom or Windows accent.",
   "Conditions": {
     "Use custom colors": {
-      "description": "Apply your bl0b palette from Colors. Turn off to restore graphite and gold.",
+      "description": "Apply your bl0b palette from Colors. Turn off to restore graphite and violet.",
       "tab": "General",
       "default": "no",
       "values": {

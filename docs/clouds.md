@@ -1,6 +1,6 @@
 # bl0b 1.4
 
-W Millennium wybierz **Themes → bl0b → Configure → General**. Domyślny motyw ma grafitowe tło i złoty akcent `#F6BF58`. Wersja 1.4 obsługuje tylko ciemną paletę. Identyfikator folderu `soft-blue` pozostał bez zmian.
+W Millennium wybierz **Themes → bl0b → Configure → General**. Domyślny motyw ma grafitowe tło i fioletowy akcent `#8858E1`. Wersja 1.4 obsługuje tylko ciemną paletę. Identyfikator folderu `soft-blue` pozostał bez zmian.
 
 ## Biblioteka
 
@@ -13,7 +13,11 @@ Przyciski Play i Library oraz wybrana gra mają ciemne tło i podświetloną kra
 - Włącz **Use custom colors** i w zakładce **Colors** ustaw **bl0b - Accent**. Jeden kolor steruje przyciskami, zaznaczeniem, podświetleniem centralnego bloba oraz gradientami na górze nawigacji i u dołu biblioteki. Przy ciemnym akcencie wybierz jasny **Text on accent**.
 - **Separate selection color** pozwala przy włączonych własnych kolorach oddzielnie ustawić **Selection** oraz **Text on selection**.
 - **Use Windows accent** ma pierwszeństwo dla akcentu i zaznaczenia. Millennium udostępnia kolor Windows przez `--SystemAccentColor`. Jeżeli w samym Millennium ustawiono globalny kolor, przywróć tam domyślny akcent systemowy. Pozostałe własne kolory działają nadal.
-- Wyłączenie własnej palety i akcentu systemowego przywraca złoto bez usuwania zapisanych ustawień. Klucze RootColors z Clouds pozostają bez zmian.
+- Wyłączenie własnej palety i akcentu systemowego przywraca domyślny fiolet bez usuwania zapisanych ustawień. Klucze RootColors z Clouds pozostają bez zmian.
+
+W **Millennium → Themes → bl0b → Configure → Colors** możesz zachować pięć lokalnych profili. Wybierz wolne miejsce, wpisz nazwę i kliknij **Save**. **Load** przywraca 12 próbek oraz ustawienia **Use custom colors**, **Separate selection color** i **Use Windows accent**. Profil z włączonym akcentem Windows używa aktualnego koloru systemowego. Millennium może poprosić o przeładowanie Steam po zmianie przełączników.
+
+**Rename** zmienia nazwę wybranego profilu. **Overwrite** i **Delete** wymagają drugiego kliknięcia. Usunięcie profilu pozostawia bieżące kolory w edytorze. Profile są przechowywane lokalnie w danych przeglądarki klienta Steam.
 - Po zmianie ustawień zaakceptuj przeładowanie interfejsu, jeśli Millennium o nie poprosi.
 
 ## Animacja

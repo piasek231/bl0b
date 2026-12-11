@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="../options/windows.css" id="windows">
 <div class="_3Z7VQ1IMk4E3HsHvrkLNgo" style="height:82px"></div>
 <div class="_3BFcmjAaMyP6GTPwc0VyWi"><div class="_2Dd4T78PcCTUVgOtDGFY5j" style="position:relative;height:600px"><div class="_2l416KfEtI4CL0mCUEmOBw"></div></div></div>
-<div id="probe" style="color:var(--sb-on-accent);background-color:var(--sb-selection)">Bubble Gold</div>
+<div id="probe" style="color:var(--sb-on-accent);background-color:var(--sb-selection)">bl0b</div>
 <pre style="position:absolute;top:110px;left:0;z-index:5;background:white;color:black;font-size:15px" id="report"></pre>
 <script type="module" src="../entry/clouds.js"></script>
 <script>
@@ -33,8 +33,9 @@ window.onload = async () => {
     document.querySelector('#report').textContent += (valid?'PASS ':'FAIL ')+label+' '+actual.join(' / ')+' '+fg+'\n';
   };
   root.setProperty('--motion-reduce','yes');
-  await check('gold','rgb(246, 191, 88)',17);
+  await check('violet','rgb(136, 88, 225)',255);
   root.setProperty('--sb-clouds-accent','#b08aff');
+  root.setProperty('--sb-clouds-on-accent','#110e09');
   document.querySelector('#custom').disabled = false;
   
   await check('custom','rgb(176, 138, 255)',17);
