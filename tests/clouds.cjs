@@ -14,7 +14,8 @@ console.log('PASS bl0b palette, motion and routing');
 
 const vm = require("node:vm");
 const source = read("entry/clouds.js").split("export {")[0].replace('import.meta.url', '"file:///entry/clouds.js"');
-const {separateLight, flow} = vm.runInNewContext(source+"\n;({separateLight,flow})");
+const {separateLight, waveRow, sampleRow} = vm.runInNewContext(source+"\n;({separateLight,waveRow,sampleRow})");
+const flow = (y,t) => sampleRow(waveRow(y), Math.sin(2*t), Math.cos(2*t), Math.sin(3*t), Math.cos(3*t), {});
 const css = read("styles/views/clouds.css");
 assert.match(css, /position: fixed;\s*inset: 0;\s*margin: auto;/);
 assert.doesNotMatch(css, /--vortex-offset/);
@@ -30,6 +31,10 @@ for(let i=0;i<64;i++) {
   const t = i*Math.PI/32;
   for(let y=0;y<=1;y+=.01) {
     const a=flow(y,t), b=flow(y,t+2*Math.PI);
+    const d = y - .5;
+    assert.ok(Math.abs(a.x - (.026*Math.sin(2*t+8*d)*Math.sin(6*d)+.012*Math.sin(3*t)*d)) < 1e-12);
+    assert.ok(Math.abs(a.v - (y+.019*Math.sin(2*Math.PI*y)*Math.sin(2*t+4*d))) < 1e-12);
+    assert.ok(Math.abs(a.width - (1+.052*Math.sin(2*t-7*d)+.026*Math.sin(3*t+11*d))) < 1e-12);
     assert.ok(a.v >= 0 && a.v <= 1 && flow(y+.001,t).v > a.v);
     assert.ok(Math.abs(a.x-b.x)<1e-8 && Math.abs(a.width-b.width)<1e-8);
     assert.ok(Math.abs(a.x)<.05 && Math.abs(a.width-1)<.1);

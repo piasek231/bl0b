@@ -156,6 +156,10 @@ body :is(.ModalPosition_Content, [role="dialog"], .ModalDialogPopup) button.Dial
   color: var(--sb-text);
   font-family: var(--sb-font);
 }
+@keyframes bl0b-profile-editor-ready { from { outline-offset: 0; } to { outline-offset: 0; } }
+:is(.MillenniumDesktopSidebar_EditorContent, .MillenniumSettings .DialogBody):has(input[class~="MillenniumColorPicker"]) {
+  animation: bl0b-profile-editor-ready 1ms;
+}
 .bl0b-profiles header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
 .bl0b-profiles strong { font-size: 15px; }
 .bl0b-profiles header small, .bl0b-profiles label span { font-size: 12px; color: var(--sb-muted); }

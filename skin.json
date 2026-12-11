@@ -1,5 +1,12 @@
 {
   "name": "bl0b",
+  "author": "piasek231",
+  "github": {
+    "owner": "piasek231",
+    "repo_name": "bl0b"
+  },
+  "header_image": "https://raw.githubusercontent.com/piasek231/bl0b/main/assets/header.png",
+  "splash_image": "https://raw.githubusercontent.com/piasek231/bl0b/main/assets/splash.png",
   "version": "1.4.0",
   "description": "bl0b — dark graphite with a violet, custom or Windows accent.",
   "Conditions": {

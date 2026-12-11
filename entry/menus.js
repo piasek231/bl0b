@@ -24,7 +24,27 @@
         return "about:blank?createflags=" + ((flags & ~noCorners) | roundCorners | composited);
       });
     }
-    return Reflect.apply(open, this, args);
+    const popup = Reflect.apply(open, this, args);
+    if (popup && typeof url === "string" && url.startsWith("about:blank?createflags=") &&
+        /^friendslist(?:_uid\d+)?$/.test(name)) {
+      // CreatePopup writes and closes the initial document before this microtask.
+      // Install before painting, while Millennium is still resolving its CSS imports.
+      queueMicrotask(() => {
+        if (popup.closed) return;
+        const doc = popup.document;
+        if (!doc.head || !doc.documentElement.classList.contains("friendsui-container")) return;
+        const color = getComputedStyle(document.documentElement).getPropertyValue("--sb-background").trim();
+        const guard = doc.createElement("style");
+        guard.textContent = "html.friendsui-container{background-color:" +
+          (CSS.supports("color", color) ? color : "#07090c") +
+          "}html.friendsui-container #popup_target{opacity:var(--bl0b-friends-ready,0)}";
+        doc.head.append(guard);
+        // The CSS readiness flag reveals the content immediately. If styling is
+        // disabled or fails, restore the native UI even without that flag.
+        popup.setTimeout(() => guard.remove(), 1500);
+      });
+    }
+    return popup;
   }
   Object.defineProperty(openWithMenuCorners, installed, { value: true });
   host.open = openWithMenuCorners;

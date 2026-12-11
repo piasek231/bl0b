@@ -20,14 +20,23 @@ const contour = 'M126 672 C126 514 216 407 340 311 C450 227 493 111 701 88 ' +
 
 // Two independent waves squeeze the waist and redistribute volume along the rim.
 // The centre stays anchored and the highlights travel with their source rows.
-function flow(y, t) {
+function waveRow(y) {
   const d = y - .5;
+  const bend = .026 * Math.sin(6*d);
+  const vertical = .019 * Math.sin(2*Math.PI*y);
   return {
-    x: .026 * Math.sin(2*t + 8*d) * Math.sin(6*d) + .012 * Math.sin(3*t) * d,
-    // Sample a continuous vertical wave with pinned edges and centre.
-    v: y + .019 * Math.sin(2*Math.PI*y) * Math.sin(2*t + 4*d),
-    width: 1 + .052 * Math.sin(2*t - 7*d) + .026 * Math.sin(3*t + 11*d)
+    y, bendSin: bend*Math.cos(8*d), bendCos: bend*Math.sin(8*d), drift: .012*d,
+    vSin: vertical*Math.cos(4*d), vCos: vertical*Math.sin(4*d),
+    wSin: .052*Math.cos(7*d), wCos: -.052*Math.sin(7*d),
+    rimSin: .026*Math.cos(11*d), rimCos: .026*Math.sin(11*d)
   };
+}
+// sin(t+d) = sin(t)cos(d) + cos(t)sin(d). Cache the spatial terms on resize.
+function sampleRow(row, s2, c2, s3, c3, out) {
+  out.x = row.bendSin*s2 + row.bendCos*c2 + row.drift*s3;
+  out.v = row.y + row.vSin*s2 + row.vCos*c2;
+  out.width = 1 + row.wSin*s2 + row.wCos*c2 + row.rimSin*s3 + row.rimCos*c3;
+  return out;
 }
 
 async function prepare() {
@@ -67,6 +76,8 @@ function createBubble(texture, intro = false) {
   canvas.className = intro ? 'sb-bubble' : 'sb-liquid';
   canvas.setAttribute('aria-hidden','true');
   const ctx = canvas.getContext('2d');
+  let rows = [];
+  const sample = {};
   let moving = intro, timer, elapsed = 0, previous, nextCheck = 0, source;
   function paint() {
     clearTimeout(timer);
@@ -91,10 +102,12 @@ function createBubble(texture, intro = false) {
       return;
     }
     const t = elapsed * 2*Math.PI / (intro ? 4800 : 16000);
+    if (rows.length !== n) rows = Array.from({length:n}, (_, i) => waveRow((i+1)/n));
+    const s2 = Math.sin(2*t), c2 = Math.cos(2*t), s3 = Math.sin(3*t), c3 = Math.cos(3*t);
     // Integer destination rows meet exactly. No readback or pixel loop per frame.
     let top = 0;
     for (let row=0; row<n; row++) {
-      const {x,width,v} = flow((row+1)/n,t);
+      const {x,width,v} = sampleRow(rows[row], s2, c2, s3, c3, sample);
       const bottom = v * source.height;
       ctx.drawImage(source,0,top,source.width,bottom-top,
         n*(.5-width/2+x),row,n*width,1);

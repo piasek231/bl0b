@@ -26,8 +26,9 @@ function swatches(editor) {
   for (const input of editor.querySelectorAll("input.MillenniumColorPicker")) {
     let field = input.parentElement;
     while (field && field !== editor && field.querySelectorAll("input.MillenniumColorPicker").length === 1) {
-      const label = names.find(n => [...field.querySelectorAll("*")].some(el =>
-        !el.childElementCount && el.textContent.trim() === "bl0b - " + n));
+      const labels = [...field.querySelectorAll("*")].filter(el => !el.childElementCount)
+        .map(el => el.textContent.trim());
+      const label = names.find(n => labels.includes("bl0b - " + n));
       if (label) { result[label] = input; break; }
       field = field.parentElement;
     }
@@ -239,13 +240,9 @@ function refresh() {
     if (inputs) mount(editor, inputs);
   }
 }
-let queued = false;
-const observer = new MutationObserver(records => {
-  if (queued || busy || !records.some(r => [...r.addedNodes].some(n => n.nodeType === 1 &&
-    (n.matches("input.MillenniumColorPicker") || n.querySelector("input.MillenniumColorPicker"))))) return;
-  queued = true;
-  queueMicrotask(() => { queued = false; refresh(); });
+// The editor can mount after theme injection. Its CSS marker avoids watching
+// unrelated React updates throughout the whole library and every settings popup.
+document.addEventListener("animationstart", event => {
+  if (event.animationName === "bl0b-profile-editor-ready") refresh();
 });
-observer.observe(document.documentElement, {subtree:true,childList:true});
 refresh();
-window.addEventListener("pagehide", () => observer.disconnect(), {once:true});
