@@ -1,41 +1,66 @@
-# bl0b
+![bl0b — a graphite Steam theme for Millennium](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/cover.webp)
 
-![bl0b in graphite and violet](https://raw.githubusercontent.com/piasek231/bl0b/main/assets/header.png)
+[Download the theme](https://github.com/piasek231/bl0b/archive/refs/heads/main.zip) · [Install in Steam](#install-in-steam) · [Get the wallpaper](#the-wallpaper)
 
-**A dark Steam theme for Millennium.** A liquid graphite shape sits behind the library. Its edge catches the same accent as the Play button, selected games and scrollbars. The default is violet (`#8858E1`), and the palette is yours to change.
+I built bl0b around the shape you see behind the library shelves. Its edge moves slowly, and the same sliver of color runs along the Play button. It starts violet. Change one swatch and the light changes across Steam.
 
-[Install](#installation) · [See the library](#inside-steam) · [Customize colors and motion](#make-it-yours)
+## The library
 
-## Inside Steam
+![Library Home with the graphite blob visible between the Favorites and Recent Games shelves](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/shelves.webp)
 
-![Counter-Strike 2 in the Steam library with a violet Play button, game list and links over the banner](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/library.webp)
+Open a game and its artwork gets the full width. Store, DLC and Community links sit on the banner. Installed games have brighter titles in the sidebar, so you can pick out something to play at a glance.
 
-The game artwork spans the detail view. Store, DLC and community links sit in a compact icon strip on the banner. Installed titles use brighter text in the sidebar, so you can see which games are ready to play.
+![Counter-Strike 2 game page with the action bar, sidebar and links on the artwork](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/library.webp)
 
-| Liquid motion | Accent colors |
+## Windows and menus
+
+| Steam Settings · Library | Steam menu and library filter |
 | --- | --- |
-| ![A graphite blob gently changing shape as a violet reflection follows its edge](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/liquid.gif) | ![The same graphite surface shown with violet, mint and amber edge lighting](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/accents.gif) |
-| The contour deforms around a fixed center. The startup reveal uses the same shape. | The reflection follows the accent you choose in Millennium. |
+| ![Standalone Steam Settings window with Library selected and violet switches](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/settings.webp) | ![Steam application menu and Games and Software dropdown with checked categories](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/menus.webp) |
 
-**Around the client.** The top toolbar brings together News, Add a Game, Downloads, Notifications and Friends. The theme also covers Friends & Chat, menus and dialogs, downloads, game properties, Store and Community pages, Big Picture and the in-game overlay.
-
-## Installation
-
-1. Install [Millennium](https://steambrew.app/), then [download bl0b from main](https://github.com/piasek231/bl0b/archive/refs/heads/main.zip).
-2. Extract the archive. Rename the folder containing `skin.json` to `bl0b` and place it in your Steam installation under `millennium/themes/`. The final path should be `<Steam>/millennium/themes/bl0b/skin.json`.
-3. Open **Steam → Millennium → Themes**, select **bl0b** and apply the change. Enable theme scripts for the animated background, toolbar actions and color profiles. Reload the Steam interface if Millennium prompts you.
-
-## Make it yours
-
-Open **Millennium → Themes → bl0b → Configure**.
-
-| To change | Where to go |
+| Portal 2 · Store details | Filtering the library |
 | --- | --- |
-| Backgrounds, text and accent | Enable **General → Use custom colors**, then open **Colors** to edit the swatches. |
-| Active controls | Edit the foreground color in **Colors**. Enable **Separate selection color** if selected rows should use their own palette. |
-| System accent | Enable **General → Use Windows accent** to use the Windows accent for controls and the blob while keeping your other custom colors. |
-| Saved palettes | In **Colors → Color profiles**, pick one of five slots. Save, load, rename, overwrite or delete a profile. Profiles remember the Windows accent setting. |
-| Motion | In **Motion**, turn off the background animation or startup reveal independently. Choose **Reduced motion** for a quieter interface, or enable **3D card tilt** for library covers. |
-| Community profiles | Enable **General → Style user profiles** to extend bl0b to profile pages. By default, Steam displays the owner's background and showcases. |
+| <img src="https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/shop.webp" alt="Portal 2 store page showing the capsule, game details and tags" width="270"> | <img src="https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/filter.gif" alt="Games and Software opening to show categories and Group by Collection" width="235"> |
 
-Tested in the Windows desktop Steam client. For a reproducible visual issue, [open an issue](https://github.com/piasek231/bl0b/issues) with the affected view, your Steam and Millennium versions, and a screenshot.
+Friends & Chat, Downloads, game properties, Big Picture and the in-game overlay also use the theme. Community profiles keep their original backgrounds and showcases unless you turn on **Style user profiles**.
+
+## Color and motion
+
+| Change the accent | Keep a palette for later |
+| --- | --- |
+| ![Violet, mint and amber swatches applied to the blob and Play button](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/accents.gif) | ![The actual color profile panel renaming an example palette from Violet to After hours](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/profiles.gif) |
+
+In **Millennium → Themes → bl0b → Configure**, turn on **Use custom colors**, then open **Colors**. You can change the accent, active text, panels and selection independently. There are **five named profile slots**. Save a palette there to load, rename, replace or delete it later. **Use Windows accent** follows your system color and is saved with the profile.
+
+| Opening Steam | Hover and press |
+| --- | --- |
+| ![The startup blob inflates and pops to reveal the library shelves](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/startup.gif) | ![A library cover lifts under the pointer, presses in on click and settles back](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/card-hover.gif) |
+
+Under **Motion**, you can keep the moving background and skip the startup reveal, freeze the background, or enable 3D tilt on covers. **Reduced motion** is there when you want the library to stay still.
+
+<details>
+<summary>Watch the background loop on its own</summary>
+
+![The graphite surface deforming around a fixed center over one full cycle](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/liquid.gif)
+
+</details>
+
+## Install in Steam
+
+1. Install [Millennium](https://steambrew.app/) and [download bl0b](https://github.com/piasek231/bl0b/archive/refs/heads/main.zip).
+2. Extract the ZIP. Rename the folder containing `skin.json` to `bl0b` and put it in your Steam folder under `millennium/themes/`.
+3. In **Steam → Millennium → Themes**, select **bl0b** and enable theme scripts for the background, toolbar and color profiles. Apply the change and reload the interface when prompted.
+
+## The wallpaper
+
+[![Open the matching bl0b wallpaper in Steam Workshop](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/wallpaper.webp)](https://steamcommunity.com/sharedfiles/filedetails/?id=3854488796)
+
+The same blob lives on the desktop in **Wallpaper Engine**. Run the pointer across its edge to send a ripple through it, or let the bass in your music move the surface.
+
+To match the wallpaper and Steam, set **Wallpaper Engine → Settings → General → Adjust Windows color** to **Accent color**. Then enable **Use Windows accent** in bl0b. The wallpaper project also has [manual installation and sync instructions](https://github.com/piasek231/bl0b-wallpaper#sync-the-accent-with-windows-and-steam).
+
+## Feedback and support
+
+[![Report a bug or suggest an improvement on GitHub Issues](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/issues.webp)](https://github.com/piasek231/bl0b/issues)
+
+[![Buy piasek a coffee](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/coffee.webp)](https://buymeacoffee.com/piasek)
