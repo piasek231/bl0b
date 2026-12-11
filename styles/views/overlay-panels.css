@@ -1,4 +1,3 @@
-/* The game overview can live in a separate ModalDialogPopup. Respect pinning. */
 body :is(.C9tvuqqEXGcrkcAtHrQ_R, ._1xNredcxcE1iZp2rY7-d22):not(:is(._2OoAjT3o0Ieng7ycuy86vZ, ._35HCrHzAPB7Un9xInLe1QP)) {
   background: var(--sb-background);
   color: var(--sb-text);

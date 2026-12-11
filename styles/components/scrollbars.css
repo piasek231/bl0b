@@ -1,4 +1,3 @@
-/* Chromium ignores thumb radii when the standard scrollbar-color is non-auto. */
 @supports selector(::-webkit-scrollbar-thumb) {
   html:root, html:root body, html:root body * { scrollbar-color: auto; }
   html:root::-webkit-scrollbar, html:root body ::-webkit-scrollbar, html:root body::-webkit-scrollbar {

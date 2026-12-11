@@ -1,4 +1,3 @@
-/* Only the overlay is masked. Steam stays visible and interactive underneath. */
 .sb-startup { display: none; }
 @media (prefers-reduced-motion: no-preference) {
   @container style(--motion-enabled: yes) and style(--motion-reduce: no) and style(--motion-startup: yes) {

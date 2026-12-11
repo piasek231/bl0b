@@ -1,4 +1,3 @@
-/* Preserve the native overlay, drag region, sizing and dismissal controls. */
 html body ._1UgM1Pm8SbTWX7_2f-crGt {
   background: var(--sb-lift), var(--sb-panel);
   color: var(--sb-text);
@@ -92,7 +91,6 @@ html body ._1UgM1Pm8SbTWX7_2f-crGt {
 }
 .ModalDialogPopup .DialogContent .friend .labelHolder .nickNamedAs { color: var(--sb-muted); }
 
-/* In-window confirmations (including Millennium) also live in the main document. */
 body .ModalPosition_Content:has(.DialogContent),
 body .ModalPosition_Content > .DialogContent,
 body [role="dialog"].DialogContent,
@@ -124,7 +122,6 @@ body :is(.ModalPosition_Content, [role="dialog"], .ModalDialogPopup) button.Dial
 }
 body .ModalPosition_Content .ModalPosition_DismissButton svg { color: var(--sb-muted); }
 
-/* New Collection uses its own pair of cards inside the library modal. */
 body .z-cTLiR329QSsE3P9rkR ._33bWWYKdaxI_uMvK0TPjm4 {
   background: var(--sb-background);
   border-radius: var(--sb-card);

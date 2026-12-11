@@ -1,4 +1,3 @@
-/* Big Picture. Only paint opaque routes, keeping overlay and movie layers clear. */
 .GamepadMode ._3LYP1SIxyoky-yW9Ug_1fq.b084mAvY8rgVMr3H04g9g,
 .GamepadMode .ZBBhezbBR4VJYysmVhF3_ {
   background: radial-gradient(ellipse at top left, var(--sb-soft), var(--sb-background) 72%);
@@ -76,7 +75,6 @@ body .s1FCUcjnu-HHPONgHERgk .o4dc4YuFACmgE_eLORMo1:is(.gpfocus, :hover, ._1U3OjZ
   border-radius: var(--sb-card);
   box-shadow: var(--sb-shadow);
 }
-/* Native title and playtime set their own white foreground over artwork. */
 .GamepadMode .ZkD6We6MqGbOsa9K3yiY3 ._3CKjiR7-fuBPyKZKpPI6UZ {
   flex-grow: 0;
   max-width: 92%;
@@ -91,7 +89,6 @@ body .s1FCUcjnu-HHPONgHERgk .o4dc4YuFACmgE_eLORMo1:is(.gpfocus, :hover, ._1U3OjZ
 .GamepadMode .WYgDg9NyCcMIVuMyZ_NBC img {
   border-radius: var(--sb-card);
 }
-/* The gamepad feed has its own capsules in sp.css. Keep white summaries over dimmed art. */
 .GamepadMode .B1DxY2t9t_oR_fXgqs7Dj ._3FDPeEvssr8wktS3dWB-RO,
 .GamepadMode ._3OC7iN2ubQiHWLB7r6Bugz {
   background: var(--sb-panel);
@@ -128,7 +125,6 @@ body .s1FCUcjnu-HHPONgHERgk:not(.DYcT9Hk_Qd-MbERu69fdN) .o4dc4YuFACmgE_eLORMo1._
   transform: none;
 }
 
-/* The menu can live in a separate BasicUI portal, outside .GamepadMode. */
 body :is(.BasicUI, .GamepadMode) :is(.s1FCUcjnu-HHPONgHERgk, ._23IDiI-F_FxXotrgpY71r8, [role="menu"]) {
   background: var(--sb-raised);
   box-shadow: var(--sb-shadow);

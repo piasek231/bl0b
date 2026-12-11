@@ -1,4 +1,3 @@
-/* Preserve separate hit targets for the main action and streaming menu. */
 ._2l416KfEtI4CL0mCUEmOBw ._3Yf8b2v5oOD8Wqsxu04ar ._3fLo166MlaNqP8r8tTyRz,
 ._2L3s2nzh7yCnNESfI5_dN1 ._3Yf8b2v5oOD8Wqsxu04ar ._3fLo166MlaNqP8r8tTyRz {
   background: color-mix(in srgb, var(--sb-panel) 92%, transparent);
@@ -87,7 +86,6 @@ body ._3fLo166MlaNqP8r8tTyRz ._1FnJ6dPuknQFQ2RTpKTI16._1hhB2Wf7iExA15zh_lDQ_y ._
   ._2l416KfEtI4CL0mCUEmOBw ._3-V8vjmrwuJM6Ws3tsjFJj ._1b6LYWVijW-9E4YV0keDWZ { padding-inline: 4px; }
 }
 
-/* The floating version shares the outer element with the sticky container. */
 body ._2L3s2nzh7yCnNESfI5_dN1 ._3fLo166MlaNqP8r8tTyRz {
   background: color-mix(in srgb, var(--sb-panel) 92%, transparent);
   box-shadow: var(--sb-shadow);
@@ -95,7 +93,6 @@ body ._2L3s2nzh7yCnNESfI5_dN1 ._3fLo166MlaNqP8r8tTyRz {
   border-radius: 0 0 var(--sb-card) var(--sb-card);
 }
 body ._2L3s2nzh7yCnNESfI5_dN1 ._3fLo166MlaNqP8r8tTyRz ._3rpUkswF6xc_ste4Ros_xM { color: var(--sb-text); }
-/* Steam sets strokes on the individual SVG shapes. */
 ._3fLo166MlaNqP8r8tTyRz ._1aKegVl9_lSdNAyWYZQlr9 :is(._1GZdosVXnfrf69yU8DWASl, ._1UXbBdCvbg9tyZhc4owO4W) svg :is(polyline, path, circle),
 ._3fLo166MlaNqP8r8tTyRz ._3qDWQGB0rtwM3qpXTb11Q- svg polyline {
   stroke: var(--sb-muted);
@@ -109,7 +106,6 @@ body ._2L3s2nzh7yCnNESfI5_dN1 ._3fLo166MlaNqP8r8tTyRz ._3rpUkswF6xc_ste4Ros_xM {
   border-radius: var(--sb-card) var(--sb-card) 0 0;
   box-shadow: var(--sb-shadow);
 }
-/* Share the active label color with the action glyph. */
 ._3fLo166MlaNqP8r8tTyRz ._1FnJ6dPuknQFQ2RTpKTI16:not(._1Pb6PMh_3L5p5NzuUz0Pp9) ._2AzIX5kl9k6JnxLfR5H4kX svg,
 ._3fLo166MlaNqP8r8tTyRz ._2AzIX5kl9k6JnxLfR5H4kX svg :is(path, polygon):not([fill="none"]) {
   fill: var(--sb-lit-text);
@@ -121,7 +117,6 @@ body ._2l416KfEtI4CL0mCUEmOBw .AchievementSVG svg,
 body ._2l416KfEtI4CL0mCUEmOBw svg.SVGIcon_Patch { color: var(--sb-accent); }
 body ._3fLo166MlaNqP8r8tTyRz .PlaytimeIcon svg { color: var(--sb-muted); }
 
-/* A no-motion mount signal, including when Steam reuses its details page. */
 @keyframes blob-link-ready { from { visibility: inherit; } }
 .LinksSection .Link { animation: blob-link-ready 1ms; }
 @container library (min-width: 440px) {

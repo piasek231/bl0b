@@ -1,4 +1,3 @@
-/* Keep the native window frame and resize handles. */
 html.friendsui-container:not(.HoverPopup) body :is(.friendsListContainer, .chatDialogs, .chat_main, .popup_chat_frame) {
   font-family: var(--sb-font);
   background: var(--sb-background);

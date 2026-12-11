@@ -43,7 +43,6 @@ for(let i=0;i<64;i++) {
 assert.notEqual(flow(.2,1).width,flow(.7,1).width);
 console.log("PASS liquid contour, periodicity, shared intro and texture");
 
-// Steam fixed canvases can be visible even when IntersectionObserver says otherwise.
 let tick, resize, moving = true, draws = 0;
 const listeners = {};
 const ctx = { clearRect(){}, scale(){}, fill(){}, drawImage(){ draws++; } };

@@ -1,5 +1,3 @@
-// Extract the warm reflection as coverage. CSS supplies the colour beneath
-// this translucent graphite layer, so palette changes never touch the pixels.
 function separateLight(pixels) {
   for (let i = 0; i < pixels.length; i += 4) {
     const r = pixels[i], g = pixels[i+1], b = pixels[i+2];
@@ -18,8 +16,6 @@ const contour = 'M126 672 C126 514 216 407 340 311 C450 227 493 111 701 88 ' +
   'C938 773 1053 803 1045 957 C1037 1109 783 1200 563 1176 ' +
   'C392 1157 126 904 126 672Z';
 
-// Two independent waves squeeze the waist and redistribute volume along the rim.
-// The centre stays anchored and the highlights travel with their source rows.
 function waveRow(y) {
   const d = y - .5;
   const bend = .026 * Math.sin(6*d);
@@ -31,7 +27,6 @@ function waveRow(y) {
     rimSin: .026*Math.cos(11*d), rimCos: .026*Math.sin(11*d)
   };
 }
-// sin(t+d) = sin(t)cos(d) + cos(t)sin(d). Cache the spatial terms on resize.
 function sampleRow(row, s2, c2, s3, c3, out) {
   out.x = row.bendSin*s2 + row.bendCos*c2 + row.drift*s3;
   out.v = row.y + row.vSin*s2 + row.vCos*c2;
@@ -104,7 +99,6 @@ function createBubble(texture, intro = false) {
     const t = elapsed * 2*Math.PI / (intro ? 4800 : 16000);
     if (rows.length !== n) rows = Array.from({length:n}, (_, i) => waveRow((i+1)/n));
     const s2 = Math.sin(2*t), c2 = Math.cos(2*t), s3 = Math.sin(3*t), c3 = Math.cos(3*t);
-    // Integer destination rows meet exactly. No readback or pixel loop per frame.
     let top = 0;
     for (let row=0; row<n; row++) {
       const {x,width,v} = sampleRow(rows[row], s2, c2, s3, c3, sample);
@@ -115,7 +109,6 @@ function createBubble(texture, intro = false) {
     }
     timer = setTimeout(paint, Math.max(8, Math.ceil(1000/30 - (performance.now()-now))));
   }
-  // Steam reports fixed layers as non-intersecting. A hidden view instead has zero size.
   const refresh = () => { nextCheck = 0; paint(); };
   const resize = new ResizeObserver(refresh);
   resize.observe(canvas);

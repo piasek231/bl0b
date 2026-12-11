@@ -65,7 +65,6 @@
   }
 }
 
-/* The highlight moves inward on press. Keep every click target stationary. */
 @container style(--motion-glow: yes) {
   body ._3Z3ohQ8-1NKnCZkbS6fvy ._2D64jIEK7wpUR_NlObDW76 ._7AlhCx3XGzBeIrQaCneUD:hover ._19axKcqYRuaJ8vdYKYmtTQ,
   body ._3fLo166MlaNqP8r8tTyRz :is(._1FnJ6dPuknQFQ2RTpKTI16,._3qDWQGB0rtwM3qpXTb11Q-):hover,

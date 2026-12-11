@@ -1,5 +1,3 @@
-// Profiles are edited in Millennium's desktop theme editor. Drive its controls so
-// its color picker, persistent configuration and live RootColors CSS stay in sync.
 const storageKey = "bl0b.color-profiles.v1";
 const names = ["Background", "Navigation", "Panels", "Raised surfaces", "Primary text", "Secondary text",
   "Borders", "Accent", "Text on accent", "Selection", "Text on selection", "Active text"];
@@ -88,7 +86,7 @@ async function palette(editor, desired) {
       inputs[n].dispatchEvent(new Event("change", {bubbles:true}));
     }
   }
-  await wait(500); // Millennium debounces each color write for 300 ms.
+  await wait(500);
   await navigate("General");
   const settings = {};
   try {
@@ -240,8 +238,6 @@ function refresh() {
     if (inputs) mount(editor, inputs);
   }
 }
-// The editor can mount after theme injection. Its CSS marker avoids watching
-// unrelated React updates throughout the whole library and every settings popup.
 document.addEventListener("animationstart", event => {
   if (event.animationName === "bl0b-profile-editor-ready") refresh();
 });

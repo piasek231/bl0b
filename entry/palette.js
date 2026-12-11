@@ -1,4 +1,3 @@
-// Receive only resolved colors and motion switches, never markup or configuration.
 (() => {
   const view = window.SteamClient?.BrowserView;
   if (!view?.RegisterForMessageFromParent) return;

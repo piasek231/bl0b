@@ -23,7 +23,6 @@ assert.equal(writes,0);
 receive("SoftBluePalette",payload.replace("#F6BF58","#111111"));
 assert.equal(writes,1);
 
-// Desktop pollers must resume immediately and release all listeners on teardown.
 const context={window,setInterval(fn){tick=fn;},clearInterval(){tick=null;}};
 const poll=vm.runInNewContext(read("desktop")+"\n;whileVisible",context);
 context.document=document;
@@ -41,7 +40,6 @@ stop();
 assert.equal(tick,null);
 assert.ok(!handlers.visibilitychange);
 
-// Mixed React fragments must retain both the stagger limit and loading shimmer.
 let inspect, traversals=0, animated=0, pending=0;
 class Element {
   isConnected=true;

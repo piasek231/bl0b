@@ -6,7 +6,6 @@ foreach ($name in 'shell','home','collections','news','games','details','actions
     if (!$entry.Contains("../$path")) { throw "Missing $name" }
     $css = Get-Content $path -Raw
     if ($name -eq 'games') {
-        # Plain titles are bare spans. Only titles with status include GameListEntryName.
         if ($css -notmatch '\._2-O4ZG0KrnSrzISHBKctFQ\._5YTBr7WwIfzVU_3nUtAph\s*\{\s*color:\s*color-mix') {
             throw 'Missing uninstalled row color for plain game titles'
         }

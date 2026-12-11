@@ -1,4 +1,3 @@
-/* Direct and group conversations use the same history and composer. */
 .friendsui-container body .chatWindow {
   background: var(--sb-background);
   color: var(--sb-text);
@@ -46,7 +45,6 @@
   background-color: var(--sb-soft);
   border-radius: 10px;
 }
-/* Steam chatEntryControls, chatTextarea and chatSubmitButton. */
 .friendsui-container .chatWindow .chatEntry ._3Ule3rolhZJiBN4yNNtk1s {
   background: var(--sb-raised);
   color: var(--sb-text);

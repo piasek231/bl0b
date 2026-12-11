@@ -1,4 +1,3 @@
-/* Limit shared rules to the supported desktop views. Leave other Steam forms alone. */
 body.responsive_page:is(.search_page, .game_bg, :has(.home_page_body_ctn, .apphub_background)) {
   background-color: var(--sb-background);
 }
@@ -9,7 +8,6 @@ body.responsive_page .responsive_page_template_content :is(.home_page_body_ctn, 
   outline: var(--sb-focus);
   outline-offset: -2px;
 }
-/* Legacy Steam flyouts and React Select keep their own visibility and geometry. */
 body.responsive_page :is(.popup_block_new .popup_body.popup_menu, .dropcontainer ul,
   .react-select__menu, .blotter_appselect_options, .sharedfiles_filterselect_options, #contextselect_options) {
   background: var(--sb-lift), var(--sb-panel);

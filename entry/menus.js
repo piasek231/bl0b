@@ -1,8 +1,5 @@
-// Steam desktop 1794536281, CreatePopup and EWindowCreationFlags.
-// A CSS radius alone reveals the opaque corners of native popup windows.
 (() => {
   const installed = Symbol.for("soft-blue.menu-corners");
-  // The shared Steam UI opens these windows on behalf of the desktop.
   let host = window;
   try {
     if (window.opener?.webpackChunksteamui && window.opener.SteamClient) host = window.opener;
@@ -27,8 +24,6 @@
     const popup = Reflect.apply(open, this, args);
     if (popup && typeof url === "string" && url.startsWith("about:blank?createflags=") &&
         /^friendslist(?:_uid\d+)?$/.test(name)) {
-      // CreatePopup writes and closes the initial document before this microtask.
-      // Install before painting, while Millennium is still resolving its CSS imports.
       queueMicrotask(() => {
         if (popup.closed) return;
         const doc = popup.document;
@@ -39,8 +34,6 @@
           (CSS.supports("color", color) ? color : "#07090c") +
           "}html.friendsui-container #popup_target{opacity:var(--bl0b-friends-ready,0)}";
         doc.head.append(guard);
-        // The CSS readiness flag reveals the content immediately. If styling is
-        // disabled or fails, restore the native UI even without that flag.
         popup.setTimeout(() => guard.remove(), 1500);
       });
     }

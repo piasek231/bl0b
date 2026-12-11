@@ -4,7 +4,6 @@
     font-family: var(--sb-font);
   }
   body.profile_page .profile_content :is(a, button, input, textarea):focus-visible { outline: var(--sb-focus); }
-  /* Keep profile art, video, frame, level ring and badge images owned by Steam. */
   body.profile_page.responsive_page:has(.profile_header_bg_texture) {
     --gradient-background: var(--sb-panel);
     --gradient-background-left: var(--sb-soft);

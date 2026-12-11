@@ -1,4 +1,3 @@
-// Steam rebuilds the tab list. Match stable route fragments, never translated labels or positions.
 (() => {
   if (document.getElementById("bl0b-settings-icons")) return;
   const paths = {

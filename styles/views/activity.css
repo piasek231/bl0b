@@ -1,4 +1,3 @@
-/* Activity composer, date labels and text-only patch notes. */
 ._1sZgBDTw5NH-yuVDZK1SUU ._3NofiExBJn85uwEhca2dy7 { width: 100%; }
 ._1sZgBDTw5NH-yuVDZK1SUU :is(._1JlC29Ic6L-QvL-39X_d-X, ._10oyYsgiC5Hvnoieb7sHLI),
 ._1sZgBDTw5NH-yuVDZK1SUU ._3x31AgESSlUqX3D4MTHv2m ._1JlC29Ic6L-QvL-39X_d-X:focus {
@@ -46,7 +45,6 @@
 }
 ._1sZgBDTw5NH-yuVDZK1SUU ._1wJJQwnV-ssGrL0xveFujy:hover { background: var(--sb-hover); }
 
-/* Steam reserves space for the second column inside the feed as well. */
 .OhSdLYuggDtBcWjYP0j_9 ._1sZgBDTw5NH-yuVDZK1SUU ._3yTl3RiWfo-Itg-xp967wP {
   max-width: 100%;
   width: 100%;
@@ -86,7 +84,6 @@
   outline: var(--sb-focus);
   border-radius: var(--sb-card);
 }
-/* Review prompt and post-game report. */
 body ._3LE-6w1ItIAB4CKJFCa3Od,
 body ._1OMmVJHDgNwOt0Wqn0hrf9 ._2MKO5j24KqDdD-92hH5FXi {
   background: var(--sb-raised);
@@ -117,7 +114,6 @@ body ._1OMmVJHDgNwOt0Wqn0hrf9 ._1iO7MC6rgUjbDf49AE6hCm :is(._1hCng1RGOB0Usr_3Uz2
   text-shadow: none;
   opacity: 1;
 }
-/* Featured updates can sit outside the timeline day container. */
 body .UVeN0kaD3zv1feMj_mMw5._3xi-HLpFVHaakihoqhQ_6C,
 body .UVeN0kaD3zv1feMj_mMw5 .NEMXhMlqXOCJwfgWlHXhT,
 body .UVeN0kaD3zv1feMj_mMw5 :is(.LibriMVXcLl1HB60ZUp78, ._1HZy7BvOZuPT8feUwadL4W) {
@@ -151,7 +147,6 @@ body .UVeN0kaD3zv1feMj_mMw5 :is(.LibriMVXcLl1HB60ZUp78, ._1HZy7BvOZuPT8feUwadL4W
 }
 body ._1OMmVJHDgNwOt0Wqn0hrf9 ._2MKO5j24KqDdD-92hH5FXi::after { box-shadow: none; }
 body ._1OMmVJHDgNwOt0Wqn0hrf9 ._2dB1oJFsqNThak1cFya2-q svg line { stroke: var(--sb-muted); }
-/* Desktop post-game items render the compact Featured component. */
 body ._1OMmVJHDgNwOt0Wqn0hrf9 ._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH :is(._39Y01uSRcLiDg5DneTTR0m, ._2gLHbXukQBdrIKhqEYVvOe, .VKo9pLPbwpF3xIzL8Wnou) {
   color: var(--sb-text);
   font-weight: 500;
@@ -161,7 +156,6 @@ body ._1OMmVJHDgNwOt0Wqn0hrf9 ._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH 
   font-weight: var(--sb-weight);
 }
 
-/* Activity and the post-game carousel mount separate achievement trees. */
 body .S2Fu9HxHCA5MaCLGrN2ib .NEMXhMlqXOCJwfgWlHXhT ._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH :is(._39Y01uSRcLiDg5DneTTR0m, ._2gLHbXukQBdrIKhqEYVvOe, .VKo9pLPbwpF3xIzL8Wnou),
 body .S2Fu9HxHCA5MaCLGrN2ib .UVeN0kaD3zv1feMj_mMw5 :is(.mOVI23WkMUOarmtr_sCGY, ._3Jcr-Z5xp4fy3VmiMJYIIl, ._2ByGWwAeLjYzi1tvvrLIJq, ._1VRbHxLijhTmcTQek51pUt, ._2RUcF1-JMRE4g9HBz6tJV8),
 body .S2Fu9HxHCA5MaCLGrN2ib .UVeN0kaD3zv1feMj_mMw5 .QCKBqF2k_sRLcXJ5qQIEl ._1t1iyV4uBG9M9tTM7rCFNu :is(a, span, .playerName) {

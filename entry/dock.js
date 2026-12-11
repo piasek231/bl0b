@@ -1,4 +1,3 @@
-// Preserve native links, keyboard focus, translated names and Steam's routing.
 const icons = [
   [/store page|strona w sklepie|shopseite|page du magasin|tienda|negozio|loja/i, "M2 4h3l3 12h11l3-9H6M10 20h.1M18 20h.1"],
   [/dlc|zawartość do pobrania/i, "M4 4h6a3 3 0 1 1 6 0h4v6a3 3 0 1 0 0 6v4h-6a3 3 0 1 0-6 0H4Z"],
@@ -18,10 +17,8 @@ function mask(path) {
   const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path stroke="white" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="'+path+'"/></svg>';
   return 'url("data:image/svg+xml,'+encodeURIComponent(svg)+'")';
 }
-// Paint the native SVG boxes in place. Steam retains focus, hit areas and state.
 function libraryIcons() {
   const list = '._3x1HklzyDs4TEjACrRO2tB';
-  // Steam mounts the sticky action bar outside the scrolling game page.
   const game = ':is(._2l416KfEtI4CL0mCUEmOBw, ._3fLo166MlaNqP8r8tTyRz)';
   const clock = 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2';
   const gear = 'M10 2h4l.7 2.6 2 .9 2.5-1.1 2 3.5-2 2.1v4l2 2.1-2 3.5-2.5-1.1-2 .9L14 22h-4l-.7-2.6-2-.9-2.5 1.1-2-3.5 2-2.1v-4l-2-2.1 2-3.5 2.5 1.1 2-.9ZM15.5 12a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0';

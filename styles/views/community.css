@@ -1,4 +1,3 @@
-/* Community activity and game hubs. Steam positions the cards, including lazy loads. */
 body.responsive_page:not(.v6):has(.apphub_background),
 body.responsive_page:not(.v6) .apphub_background,
 body.responsive_page .apphub_background .community_home_header_bg {
@@ -78,7 +77,6 @@ body.responsive_page .apphub_Cards .apphub_Card :is(.apphub_CardContentAuthorBlo
   color: var(--sb-muted);
 }
 body.responsive_page .apphub_Cards .apphub_Card .apphub_CardContentPreviewImageBorder { border-radius: 13px; overflow: hidden; }
-/* Steam assigns the page art inline after load. Tint it below the text. */
 body.responsive_page #ModalContentContainer .apphub_background:has(.community_home_header) {
   box-shadow: inset 0 0 0 100vmax color-mix(in srgb, var(--sb-background) 96%, transparent);
 }
@@ -137,7 +135,6 @@ body.apphub_blue.responsive_page:has(#AppHubCards) .apphub_HeaderTop {
   padding-inline: 10px;
 }
 
-/* Legacy forum and workshop directories. Keep cover art and activity indicators. */
 html body:has(.discussions_page, #BG_top_workshop),
 body .discussions_page, body:has(#BG_top_workshop) .responsive_page_template_content {
   background: var(--sb-background);
@@ -198,12 +195,10 @@ body:has(#BG_top_workshop) .workshopAppsSort .browseOption .rightbox_list_select
 body .discussions_page .responsive_tab_baseline,
 body .sharedfiles_tabs_ctn .responsive_tab_baseline { background: transparent; }
 
-/* Community Market uses its own React shell. Leave all transaction controls intact. */
 body .MCrEfjh4wsk-:has(.SxMdVrGe9aY- > h1) :is(.CDvHbFA-ong-, .NukVMmfB1P8-, .Cq7FQuRHhs0-) {
   background: var(--sb-background);
   color: var(--sb-text);
 }
-/* Valve paints the full-width banner on the capped inner column's pseudo-element. */
 body .FNhAUA3fabk-:has(.SxMdVrGe9aY- > h1) {
   background: var(--sb-panel);
 }

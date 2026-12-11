@@ -16,8 +16,6 @@ for (const [percent, queue, state, fill] of [
 console.log('PASS download states');
 
 const css = fs.readFileSync('styles/views/toolbar.css','utf8');
-// Steam derives the size of its native resize target from the grip's
-// left/top coordinates. display:none would return (0,0) on restore.
 assert.doesNotMatch(css,/\.sb-hidden-bar\s*\{[^}]*display:\s*none/);
 assert.match(css,/\.sb-hidden-bar\s*\{[^}]*pointer-events:\s*none/);
 assert.match(css,/\.sb-hidden-bar > :not\(\.window_resize_grip\)/);

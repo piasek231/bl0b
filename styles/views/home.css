@@ -1,4 +1,3 @@
-/* Library Home. Keep Steam's virtual shelf metrics. */
 body ._2gSXCB6PbOlMxslr8hm6dm, body ._2AUVZlzQq67qe3yhLZsPPB, body ._2AUVZlzQq67qe3yhLZsPPB ._3Sb2o_mQ30IDRh0C72QUUu {
   background: transparent;
   color: var(--sb-text);
@@ -73,7 +72,6 @@ body ._2gSXCB6PbOlMxslr8hm6dm ._23SnllqT_AqZ1C_QHcNQ4Z ._30PVtUudUBJBzac0vEncl_ 
 
 
 
-/* Keep the draggable shelf spacer, but place it before the sort control. */
 body ._23SnllqT_AqZ1C_QHcNQ4Z ._1PhK8scyztOxjJwWUpkiLJ {
   background: transparent;
 }
@@ -88,7 +86,6 @@ body ._3xRRJfD2xy95i9NhJxLTp0 :is(._1MYMREA5xYFsdsMnorH64r, ._3pJqXMYgfG8Emi3vn6
 }
 body ._2Nq6ov7A1hGcHXVOXNt_OE:has(._2gSXCB6PbOlMxslr8hm6dm, ._2AUVZlzQq67qe3yhLZsPPB, ._2sNr7PFYcJZWNkEMCDVVPR, .u1xD3KJEgksF_J_5TLZzO) { border-top: 0; }
 
-/* Shelf and collection selectors share a compact native input wrapper. */
 body :is(._2gSXCB6PbOlMxslr8hm6dm, ._2sNr7PFYcJZWNkEMCDVVPR) :is(._30PVtUudUBJBzac0vEncl_, ._1tBzypb5E2AwNuBuVns9Hl) ._DialogInputContainer.DialogDropDown {
   background: var(--sb-raised);
   border-radius: var(--sb-pill);

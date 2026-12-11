@@ -1,4 +1,3 @@
-/* Low priority defaults also apply before Millennium saves new conditions. */
 :where(html) {
   --motion-enabled: yes;
   --motion-clouds: yes;

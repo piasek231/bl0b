@@ -1,6 +1,3 @@
-/* Steam measures the fixed grip on restore to set its native resize region.
-   Hiding an ancestor gives it a (0,0) origin and makes the whole window a grip.
-   Remove only the footer box and controls, keeping the native 24px corner. */
 body ._3vCzSrrXZzZjVJFZNg9SGu.sb-hidden-bar {
   display: contents;
   pointer-events: none;
@@ -30,7 +27,6 @@ body ._3vCzSrrXZzZjVJFZNg9SGu.sb-hidden-bar > .window_resize_grip {
   color: var(--sb-text);
   cursor: pointer;
 }
-/* The bell has its own wrapper. Only the wrapper gets the outer gap. */
 ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, ._3mGEzzp18imtSzGPkduedi):not([hidden]) {
   margin-right: 8px;
 }
@@ -40,7 +36,6 @@ body ._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLO
   background: transparent;
   box-shadow: none;
 }
-/* Keep queue colours visible at rest. */
 ._3cykd-VfN_xBxf3Qxriccm .sb-tool:is(:hover, :focus-visible) svg { color: inherit; }
 ._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm :is(._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf):not([hidden]) ._34bQcTHo5QKzuujoEyU1tm {
   width: 19px;
@@ -62,7 +57,6 @@ body ._3Z7VQ1IMk4E3HsHvrkLNgo ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLO
   border-radius: 9px;
   box-shadow: var(--sb-shadow);
 }
-/* Store and Community embed a native web view below the navigation bar. */
 #sb-add-game-menu:popover-open { display: flex; max-width: calc(100vw - 12px); }
 body:has(#sb-add-game-menu:popover-open) .sb-tool[data-tool="add"]::after { display: none; }
 #sb-add-game-menu a {
@@ -107,7 +101,6 @@ body:has(#sb-add-game-menu:popover-open) .sb-tool[data-tool="add"]::after { disp
   ._3cykd-VfN_xBxf3Qxriccm :is(.sb-tool, ._5wILZhsLODVwGfcJ0hKmJ, ._3mGEzzp18imtSzGPkduedi):not([hidden]) { margin-right: 4px; }
 }
 
-/* Keep the unread marker independent of the icon's hover colour. */
 ._3cykd-VfN_xBxf3Qxriccm ._3mGEzzp18imtSzGPkduedi { position: relative; }
 ._3cykd-VfN_xBxf3Qxriccm ._3mGEzzp18imtSzGPkduedi:has(._3L1c8C0o_xXzPy26aoLBFd)::before {
   content: "";

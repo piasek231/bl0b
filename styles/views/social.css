@@ -1,4 +1,3 @@
-/* Friends who play: keep native avatars, presence and profile actions. */
 ._2aor4XVOYzN1PBSREk0UbO .qGJMO0uQwngYsOvMwgGWa {
   padding: 15px 13px;
   border-radius: var(--sb-panel-radius);
@@ -48,7 +47,6 @@
 }
 .qGJMO0uQwngYsOvMwgGWa :is(._34gmVq6C3FNtdHqDLa3-XR, ._2svsyHbl5BVVIsPeW8HLpN, ._2EspjUGvVbAC5UqXtS_G8F) { color: var(--sb-muted); }
 .qGJMO0uQwngYsOvMwgGWa ._2EspjUGvVbAC5UqXtS_G8F { background: var(--sb-surface); }
-/* Leave room for the status inside compact friend rows. */
 @container library (max-width: 850px) {
   ._2aor4XVOYzN1PBSREk0UbO .qGJMO0uQwngYsOvMwgGWa { padding-inline: 9px; }
   .qGJMO0uQwngYsOvMwgGWa ._1GCZAht_W2I3Elndk5cU0- { gap: 0; }
@@ -103,7 +101,6 @@ body .qGJMO0uQwngYsOvMwgGWa button.TextButton { color: var(--sb-muted); opacity:
 ._2aor4XVOYzN1PBSREk0UbO .jxCcU5aX7DFL0b4qkxrtw :is(._39Y01uSRcLiDg5DneTTR0m, ._3jC8om-5Sci_dkUB-6VYiU, .uoFNFZ7Hs5cF1IjP2fvPw) { color: var(--sb-text); }
 ._2aor4XVOYzN1PBSREk0UbO .jxCcU5aX7DFL0b4qkxrtw :is(.VKo9pLPbwpF3xIzL8Wnou, ._2gLHbXukQBdrIKhqEYVvOe, ._14kZVEyaz7WX57N47z4Yr1) { color: var(--sb-muted); }
 
-/* My Review, including long localized game titles. */
 body ._3ii4EUZ1oF_rrhxGNbOcXO :is(.BDa6lbTAdR4RwtqgRNUnO, ._2ID9U4dgdadY74FJ3YHhbB, ._1jdWxpdZEMzN3naR75fLCY, [role="link"]) {
   color: var(--sb-text);
   opacity: 1;
@@ -126,7 +123,6 @@ body ._3ii4EUZ1oF_rrhxGNbOcXO .RUbAGv1s1BwO1TsvA3tnm > :is(button, [role="button
   outline-offset: 2px;
 }
 
-/* The sidebar reuses Featured outside the progress summary. */
 body ._2aor4XVOYzN1PBSREk0UbO ._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH :is(._39Y01uSRcLiDg5DneTTR0m, ._2gLHbXukQBdrIKhqEYVvOe, .VKo9pLPbwpF3xIzL8Wnou),
 body ._2aor4XVOYzN1PBSREk0UbO ._2gISWIeEzZ9PNuAzVuMaWd ._1-H7tKj_QcGHLUbx5wVsGg,
 body ._2aor4XVOYzN1PBSREk0UbO :is(.uoFNFZ7Hs5cF1IjP2fvPw, ._1F8RyqHWE1uz9fWgUhyN59, ._3212ro0onZQImzF7Z-DBnV),
@@ -138,7 +134,6 @@ body ._2aor4XVOYzN1PBSREk0UbO ._31ptFGGMZrSQc5BCX1e5lm :is(.TextButton, .QO0udpE
   text-shadow: none;
 }
 body ._2aor4XVOYzN1PBSREk0UbO ._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH ._39Y01uSRcLiDg5DneTTR0m { font-weight: var(--sb-weight); }
-/* Steam's adaptive grid renders +N as a text box after the icons. */
 body ._2aor4XVOYzN1PBSREk0UbO [style*="--icon-size"] > :last-child:not(img, :has(img)):has(> :only-child) {
   border-color: var(--sb-border);
   background: var(--sb-soft);

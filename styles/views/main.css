@@ -1,9 +1,7 @@
-/* Steam CLSTAMP 11229305: SuperNavBar, BottomBar and library containers. */
 body ._3Z3ohQ8-1NKnCZkbS6fvy,
 body ._3vCzSrrXZzZjVJFZNg9SGu {
   background: var(--sb-chrome);
 }
-/* BottomBar: Add Game, Friends and the download queue. */
 body ._3vCzSrrXZzZjVJFZNg9SGu :is(._2foCkpRXhqq0UGVE50BWqj, ._1TdaAqMFadi0UTqilrkelR):not(._2Sdix9OOEHP6z_b4W2oaU9) ._3OhUxFVlQYr9W5ThxstR8k,
 body ._3vCzSrrXZzZjVJFZNg9SGu .ip-YZhijAMZcuRoXBGiye :is(._1sCy-pm412Smb0wJx0W-4, ._3wJnTtcTLEp0R7eQj_mK8Y) {
   color: var(--sb-text);

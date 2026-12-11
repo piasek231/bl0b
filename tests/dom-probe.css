@@ -1,4 +1,3 @@
-/* Temporary visual integration test. Keep outside the shipping import graph. */
 html.MillenniumWindow_MainSteamWindow { --probe-main: " main"; }
 html:has(body ._3Z3ohQ8-1NKnCZkbS6fvy) { --probe-nav: " nav"; }
 html:has(._2D64jIEK7wpUR_NlObDW76 ._7AlhCx3XGzBeIrQaCneUD._1gqEjB5QsKT_NftD1dEsdZ ._19axKcqYRuaJ8vdYKYmtTQ) { --probe-tab: " tab"; }

@@ -31,7 +31,6 @@ dispose();
 assert.equal(host.open, original);
 console.log('PASS native menu flags and unchanged unrelated windows');
 
-// Model Steam's popup document after CreatePopup returns and before first paint.
 let pending, timeout, guard;
 const friendsDoc = {
   documentElement: {classList: {contains: name => name === 'friendsui-container'}},
@@ -43,7 +42,6 @@ const friendsPopup = {
   setTimeout(fn, delay) { assert.equal(delay, 1500); timeout = fn; }
 };
 const opener = {open: () => friendsPopup, addEventListener() {}};
-// In Steam the desktop entry imports its companion module after installing the hook.
 const context = {window: opener, queueMicrotask: fn => { pending = fn; },
   CSS: {supports: () => true}, getComputedStyle: () => ({getPropertyValue: () => '#123456'})};
 vm.runInNewContext(src, context);

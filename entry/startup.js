@@ -1,5 +1,4 @@
 import {ready, createBubble} from "./clouds.js";
-// The main document may load before its first React render and condition CSS.
 (() => {
   const key = "clouds.startup.v1";
   let attempts = 0;
@@ -16,7 +15,7 @@ import {ready, createBubble} from "./clouds.js";
     try {
       if (sessionStorage.getItem(key)) return;
       sessionStorage.setItem(key, "1");
-    } catch { /* Restricted storage still allows a single run per module. */ }
+    } catch {}
     const intro = document.createElement("div");
     intro.className = "sb-startup";
     intro.setAttribute("aria-hidden", "true");

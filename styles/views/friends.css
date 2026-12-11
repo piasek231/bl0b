@@ -1,4 +1,3 @@
-/* Keep row metrics intact for scrolling, compact mode and drag targets. */
 .friendsui-container body .friendsListContainer :is(.friendlistListContainer, .chatRoomListContainer) {
   background: var(--sb-panel);
   border-radius: var(--sb-card);
@@ -25,7 +24,6 @@
   background: var(--sb-hover);
 }
 .friendsui-container .friendsListContainer .ChatRoomListGroupItem.expanded { background: var(--sb-soft); }
-/* Persona labels. Steam's avatar status bars and notification badges retain their colors. */
 .friendsui-container :is(.friendsListContainer, .chatWindow, .ChatTabs) ._4ZTzGZ5TTgFyfw1DcXLXS .nOdcT-MoOaXGePXLyPe0H {
   color: var(--sb-text);
   font-weight: 650;
@@ -71,7 +69,6 @@
   color: var(--sb-muted);
 }
 .friendsui-container .friendsListContainer .friendGroup .friend:hover { background: var(--sb-hover); }
-/* Current user card. The avatar frame, status marker and drag strip stay native. */
 html.friendsui-container body .friendListHeaderContainer {
   background: radial-gradient(ellipse at 0 90%, color-mix(in srgb, var(--sb-accent) 18%, transparent), transparent 75%), var(--sb-panel);
   border-radius: 0 0 var(--sb-card) var(--sb-card);
@@ -117,7 +114,6 @@ html.friendsui-container .friendsListContainer .friendsListSectionTitle {
 html.friendsui-container .friendsListContainer .friendGroup .groupName hr {
   visibility: hidden;
 }
-/* Steam uses a social tab above the roster and a separate title for group chats. */
 html.friendsui-container body .friendListHeaderContainer .AvatarAndUser {
   padding-inline-start: 14px;
   padding-bottom: 12px;

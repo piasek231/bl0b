@@ -3,8 +3,6 @@ const fs = require("node:fs");
 const vm = require("node:vm");
 const manifest = require("../skin.json");
 
-// Inline masks are scoped to known settings routes. A second popup match
-// must not inject another copy or replace a new, unknown Steam category.
 const nodes = [];
 const document = {
   getElementById: id => nodes.find(node => node.id === id),
@@ -22,7 +20,6 @@ assert.equal(new Set(routes).size, 19);
 assert.equal((rules.match(/mask:url/g) || []).length, 19);
 assert.doesNotMatch(rules, /nth-child|nth-of-type/);
 
-// Solid fills remain appropriate for status indicators, not text controls.
 for (const dir of ["styles/components", "styles/views"]) {
   for (const file of fs.readdirSync(dir).filter(f => f.endsWith(".css"))) {
     const css = fs.readFileSync(dir + "/" + file, "utf8");

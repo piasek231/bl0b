@@ -10,8 +10,6 @@ function downloadState(percent, queue, overview, item) {
     ? {state: "complete", fill: 100} : {state: "idle", fill: 0};
 }
 
-// Keep the web bridge hex-only even when Millennium supplies rgb() or
-// the foreground is a CSS relative color. Resolve only changed values.
 let paletteContext;
 function paletteHex(value) {
   if (/^#[0-9a-f]{6}$/i.test(value)) return value;
@@ -31,7 +29,6 @@ function paletteHex(value) {
   return "#" + [r,g,b].map(c => c.toString(16).padStart(2,"0")).join("");
 }
 
-// Recheck Steam-owned objects after a React remount, but never poll a hidden window.
 function whileVisible(fn, delay) {
   let timer;
   function resume() {
@@ -104,8 +101,6 @@ function syncPages() {
   }, {once:true});
 }
 
-// Steam delegates tooltip entry to mouseover/out on the React root.
-// Only suppress entry into these two controls. Leave clicks and menu events intact.
 function toolbarTips(header) {
   const polish = new URLSearchParams(location.search).get("LANGUAGE") === "polish";
   const native = "._5wILZhsLODVwGfcJ0hKmJ, .RtSv39ZoBOySnb8XQ5hJf";

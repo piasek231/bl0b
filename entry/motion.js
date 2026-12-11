@@ -1,4 +1,3 @@
-// Desktop-only interactions. Steam retains its layout, hit targets and scroll positions.
 const root = document.documentElement;
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const flag = key => getComputedStyle(root).getPropertyValue("--motion-" + key).trim() === "yes";
@@ -20,7 +19,6 @@ function animate(node, frames, duration, delay = 0) {
   return effect;
 }
 
-// Transient painted layers never clone interactive controls or receive input.
 function layer(box, css, frames, duration) {
   const el = document.createElement("div");
   el.setAttribute("aria-hidden","true");
@@ -149,7 +147,6 @@ function start(attempt = 0) {
       const direct = show && index < 10 && el.matches(selector);
       if (direct) enter(el);
       if (!el.childElementCount) return;
-      // One traversal for both loading art and newly mounted cards.
       const findCards = show && !direct && index < 10;
       if (!findCards && !shimmer) return;
       for (const item of el.querySelectorAll(findCards ? targets : art)) {

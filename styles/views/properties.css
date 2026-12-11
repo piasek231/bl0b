@@ -1,4 +1,3 @@
-/* AppProperties. Preserve Steam's validation, warnings and disabled states. */
 body ._1FyBL6obxHQ2Z2CsaV2Gbz :is(._3zuICQ63IRympzZ6qgs-5O, .b5YdRXAobg5HWhcfAlIeZ, ._1ZX8p4hKneOBDiOe7DXSDY, ._117yWVAiYag3hN6KkovMci, .a19KifKnB2YZP_hYoFsar, .WEjcU-Zvpzye9I-5xpf0L) {
   color: var(--sb-text);
   font-family: var(--sb-font);
@@ -46,7 +45,6 @@ body ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZ
   accent-color: var(--sb-accent);
 }
 
-/* Steam requests zero padding for the introduction above the versions table. */
 body ._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody:has(._3jWpi0kJp_piNEvdMufMmy) .eKmEXJCm_lgme24Fp_HWt.kSXF93bSHe9G2fC96Bf8X {
   padding: 10px 12px;
 }

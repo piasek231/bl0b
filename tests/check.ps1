@@ -39,7 +39,6 @@ function Route($title,$classes,$want) {
     $customMatches = @($source.values.yes.TargetCss.affects | Where-Object { MatchesWindow $_ $title $classes })
     if ($customMatches.Count -ne $affects.Count) { throw "Color routing $title" }
     if (!$want) { if ($patches.Count + $affects.Count) { throw $title }; return }
-    # Dispatch.ts deduplicates links by href when more than one class matches.
     $targets = @($patches.TargetCss | Sort-Object -Unique)
     if ($targets.Count -ne 1 -or $targets[0] -ne "entry/$want.css" -or !$affects.Count) { throw "Route $title" }
     $seen = @{}; $vars = @{}; $refs = New-Object 'Collections.Generic.List[string]'

@@ -1,5 +1,3 @@
-/* Steam renders option lists in the current document or a detached menu.
-   Keep native measurements, section labels and scrolling in both cases. */
 html body :is(._30wJO3MC4x-I1OWpy1TAeE._DialogInputContainer, .DialogDropDownMenu,
   .bEY2j4LBFVv4rCwEfxS64, ._1CewBTRfw0excEQTv17oBF, [role="listbox"]:has([role="option"])) {
   background: var(--sb-lift), var(--sb-panel);
@@ -40,15 +38,12 @@ body ._30wJO3MC4x-I1OWpy1TAeE hr._1Sa12sphmVOOs0on58tDn7 {
   background: var(--sb-border);
   border-color: transparent;
 }
-/* A native popup already owns the outer edge. */
 html body .PP7LM0Ow1K5qkR8WElLpt:has(._30wJO3MC4x-I1OWpy1TAeE, .bEY2j4LBFVv4rCwEfxS64) {
   background: var(--sb-panel);
   box-shadow: none;
   border-radius: 9px;
 }
 
-/* Valve forces a grey background on the sorting and collection lists.
-   Paint inside the border so long lists still scroll on their native element. */
 html body .DialogMenuPosition:is(._1ZpBQtDqcKBbfIIv01Vs1R, ._2Sj4-UDM-dHSxtxwQ_Pwwz) ._DialogInputContainer._30wJO3MC4x-I1OWpy1TAeE {
   border-image: linear-gradient(var(--sb-surface), var(--sb-panel)) fill 0;
   clip-path: inset(0 round 9px);

@@ -8,5 +8,4 @@
 @import "../styles/motion/social.css";
 @import "../styles/components/scrollbars.css";
 
-/* Rules following @import take effect with the completed stylesheet. */
 html.friendsui-container { --bl0b-friends-ready: 1; }

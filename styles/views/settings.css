@@ -1,4 +1,3 @@
-/* Desktop PagedSettingsDialog, shared with game properties. */
 body ._2sssIwe0duyIrFvat2oXzH {
   background: var(--sb-background);
   color: var(--sb-text);
@@ -107,7 +106,6 @@ body ._2sssIwe0duyIrFvat2oXzH ._2hegSJLw7cDEDv9fKZj8xS ._2SNqCkeOL0u8yOzul4tJuI 
 ._2sssIwe0duyIrFvat2oXzH .eKmEXJCm_lgme24Fp_HWt :is(._1W1to_azoBRG95oNAFpf9Q, .TlSg5YiFT0KKv6hj9YlKm, .xaKMOMnrD4cxBofrqNxTd) {
   color: var(--sb-muted);
 }
-/* The download timing group uses a custom wrapper instead of a Field. */
 ._2sssIwe0duyIrFvat2oXzH .DialogBody ._3Vl2zkYPoCpw1q_1n28D3z {
   border-radius: 14px;
   background: var(--sb-raised);
@@ -125,7 +123,6 @@ body ._2sssIwe0duyIrFvat2oXzH ._2hegSJLw7cDEDv9fKZj8xS ._2SNqCkeOL0u8yOzul4tJuI 
   min-width: 175px;
 }
 
-/* Native segmented choices share the label and keyboard behavior of a radio group. */
 body ._2sssIwe0duyIrFvat2oXzH .Shared_Radio_Group {
   background: var(--sb-panel);
   border-radius: var(--sb-card);

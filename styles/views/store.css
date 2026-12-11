@@ -1,4 +1,3 @@
-/* Retain the live takeover, videos and artwork above the first carousel. */
 body.v6.responsive_page:has(.home_page_body_ctn),
 body.v6.search_page.responsive_page,
 body.v6 .home_page_body_ctn .main_content_ctn,
@@ -46,7 +45,6 @@ body.v6 .home_page_body_ctn .carousel_container .arrow {
   box-shadow: var(--sb-rim);
   border-radius: var(--sb-pill);
 }
-/* The inner div carries the arrow sprite. Keep the wide click targets. */
 body.v6 #home_maincap_v7 .carousel_container.maincap .arrow {
   background: transparent;
   box-shadow: none;
@@ -105,7 +103,6 @@ body.v6.search_page .search_collapse_block :is(.block_header, .tab_filter_contro
   color: var(--sb-text);
   background: transparent;
 }
-/* Game page. Keep the purchase controls, prices, review colors and age gates native. */
 body.v6.game_bg .game_page_background:has(.game_area_purchase) :is(.game_header_ctn, .game_area_purchase_game, .game_area_details_specs_ctn, .game_area_features_list_ctn) {
   background: var(--sb-lift), var(--sb-panel);
   color: var(--sb-text);
@@ -145,7 +142,6 @@ body.v6 [data-featuretarget="store-menu-v7"] input[type="text"] {
 }
 body.v6 [data-featuretarget="store-menu-v7"] input[type="text"]::placeholder { color: var(--sb-muted); }
 
-/* Keep the field and the submit control on one surface without clipping suggestions. */
 body.v6 [data-featuretarget="store-menu-v7"] .Tx-rbJxeMFs- {
   background: var(--sb-surface);
   border-radius: var(--sb-pill);
