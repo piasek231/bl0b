@@ -125,13 +125,64 @@ function toolbarTips(header) {
   return () => events.forEach(type => header.removeEventListener(type, label));
 }
 
+function addGameMenu(button) {
+  const polish = new URLSearchParams(location.search).get("LANGUAGE") === "polish";
+  const menu = document.createElement("div");
+  menu.id = "sb-add-game-menu";
+  menu.popover = "auto";
+  menu.setAttribute("role", "menu");
+  menu.setAttribute("aria-label", button.getAttribute("aria-label"));
+  for (const [route, en, pl] of [
+    ["open/addnonsteamgame", "Add a Non-Steam Game…", "Dodaj grę spoza Steam…"],
+    ["open/activateproduct", "Activate a Product…", "Aktywuj produkt…"],
+    ["url/StoreFrontPage", "Browse the Store", "Przeglądaj sklep"]
+  ]) {
+    const item = document.createElement("a");
+    item.href = "steam://" + route;
+    item.setAttribute("role", "menuitem");
+    item.textContent = polish ? pl : en;
+    item.onclick = event => {
+      menu.hidePopover();
+      const api = window.SteamClient?.URL;
+      if (api?.ExecuteSteamURL) {
+        event.preventDefault();
+        api.ExecuteSteamURL(item.href);
+      }
+    };
+    menu.append(item);
+  }
+  document.body.append(menu);
+  button.setAttribute("popovertarget", menu.id);
+  button.setAttribute("aria-haspopup", "menu");
+  button.onclick = () => {
+    const rect = button.getBoundingClientRect();
+    menu.style.top = rect.bottom + 5 + "px";
+    menu.style.right = Math.max(4, Math.min(document.documentElement.clientWidth - rect.right,
+      document.documentElement.clientWidth - 420)) + "px";
+  };
+  menu.addEventListener("toggle", () => {
+    if (menu.matches(":popover-open")) menu.firstElementChild.focus();
+  });
+  menu.onkeydown = event => {
+    const items = Array.from(menu.children);
+    const index = items.indexOf(document.activeElement);
+    const forward = (index + 1) % items.length, back = (index + items.length - 1) % items.length;
+    const next = {ArrowDown: forward, ArrowRight: forward, ArrowUp: back, ArrowLeft: back,
+      Home: 0, End: items.length - 1}[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    items[next].focus();
+  };
+  return () => menu.remove();
+}
+
 function toolbar() {
   const icons = {
     add: "M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M6 10h8M10 6v8",
     download: "M10 1v12m-5-5 5 5 5-5M2 14v4h16v-4",
     friends: "M10 6a3 3 0 1 1-6 0 3 3 0 1 1 6 0M1 17v-2c0-5 12-5 12 0v2M13 3a3 3 0 0 1 0 6M15 12q4 0 4 4v1"
   };
-  let bar, bell, watch, removeTips, clearCheck, buttons = [];
+  let bar, bell, watch, removeTips, removeAddMenu, clearCheck, buttons = [];
   function mount() {
     if (bar?.isConnected && bell?.isConnected && buttons.length &&
         buttons.every(b => b.parentElement === bell.parentElement)) return;
@@ -142,6 +193,7 @@ function toolbar() {
     clearTimeout(clearCheck);
     watch?.disconnect();
     removeTips?.();
+    removeAddMenu?.();
     bar?.classList.remove("sb-hidden-bar");
     buttons.forEach(b => b.remove());
     buttons = [];
@@ -159,7 +211,7 @@ function toolbar() {
       button.setAttribute("aria-label", source()?.textContent.trim() || fallback);
       button.onclick = () => {
         const box = button.getBoundingClientRect();
-        source()?.dispatchEvent(new MouseEvent("click", {bubbles:true, view:window,
+        source()?.dispatchEvent(new MouseEvent("click", {bubbles:true, cancelable:true, view:window,
           clientX:box.left + box.width/2, clientY:box.bottom}));
       };
       buttons.push(button);
@@ -170,6 +222,7 @@ function toolbar() {
     const friends = make("friends", "._1TdaAqMFadi0UTqilrkelR", "Friends & Chat");
     download.append(download.firstChild.cloneNode(true));
     bell.before(add, download);
+    removeAddMenu = addGameMenu(add);
     bell.after(friends);
     let lastApp, lastFill, lastLabel;
     const update = () => {
@@ -214,6 +267,7 @@ function toolbar() {
     clearTimeout(clearCheck);
     watch?.disconnect();
     removeTips?.();
+    removeAddMenu?.();
     buttons.forEach(b => b.remove());
     bar?.classList.remove("sb-hidden-bar");
   }, {once:true});

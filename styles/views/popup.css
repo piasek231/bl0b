@@ -1,4 +1,33 @@
 /* Preserve the native overlay, drag region, sizing and dismissal controls. */
+html body ._1UgM1Pm8SbTWX7_2f-crGt {
+  background: var(--sb-lift), var(--sb-panel);
+  color: var(--sb-text);
+  font-family: var(--sb-font);
+  border: 1px solid var(--sb-border);
+  border-radius: 9px;
+  box-shadow: none;
+}
+._1UgM1Pm8SbTWX7_2f-crGt .MCa4RMSvWJwwWjcZP2wTT {
+  align-items: center;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--sb-border);
+}
+._1UgM1Pm8SbTWX7_2f-crGt .MCa4RMSvWJwwWjcZP2wTT button._1oERP7bVictkby2hP4BBva {
+  color: var(--sb-text);
+  background: var(--sb-raised);
+  box-shadow: var(--sb-edge);
+  border-radius: var(--sb-pill);
+}
+._1UgM1Pm8SbTWX7_2f-crGt .MCa4RMSvWJwwWjcZP2wTT button:is(:hover, :focus-visible),
+._1UgM1Pm8SbTWX7_2f-crGt ._3zfQA8bEKpisPtsyT4SovP:is(:hover, :focus-within) {
+  color: var(--sb-lit-text);
+  background: var(--sb-lit-row);
+}
+._1UgM1Pm8SbTWX7_2f-crGt :focus-visible {
+  outline: var(--sb-focus);
+  outline-offset: -2px;
+}
+._1UgM1Pm8SbTWX7_2f-crGt .p2CKe5nuC_8YgWL_lZbNn .cam5nVZiJHP17RZlbXzmE { color: var(--sb-muted); }
 :is(.ModalDialogPopup, .FullModalOverlay) .DialogContent {
   background: var(--sb-lift), var(--sb-panel);
   color: var(--sb-text);
