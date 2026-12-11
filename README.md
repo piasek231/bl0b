@@ -59,6 +59,10 @@ The same blob lives on the desktop in **Wallpaper Engine**. Run the pointer acro
 
 To match the wallpaper and Steam, set **Wallpaper Engine → Settings → General → Adjust Windows color** to **Accent color**. Then enable **Use Windows accent** in bl0b. The wallpaper project also has [manual installation and sync instructions](https://github.com/piasek231/bl0b-wallpaper#sync-the-accent-with-windows-and-steam).
 
+## In development
+
+I'm working on two more pieces of bl0b: a browser extension and a Discord theme. Both are still in development.
+
 ## Feedback and support
 
 [![Report a bug or suggest an improvement on GitHub Issues](https://raw.githubusercontent.com/piasek231/bl0b/main/docs/media/issues.webp)](https://github.com/piasek231/bl0b/issues)
